@@ -4,8 +4,8 @@
 name: gemini-guest
 display_name: pluginNames.guest-gemini
 kind: guest-surface
-version: 1.2.0
-description: 在客席设置里挂上 Gemini（统一插件，支持 ACP / CLI / GUI 三腿并存，首席可按需选腿并自动回退）。
+version: 2.0.0
+description: Google Gemini 统一客席入口（保留 gemini-cli 供 API Key / 企业版 / Vertex AI 使用；个人与 Pro/Ultra 账号建议同时启用 guest-agy 走 Antigravity CLI，并声明 gemini-api、Gemini Notebook、Stitch、Jules、gwscli 等官方配套 CLI/MCP，仅对无官方接口的消费端侧边栏保留 GUI 兜底）。
 developer: Plobi
 author: Plobi
 software_id: gemini
@@ -15,7 +15,11 @@ guest:
   binary_name: gemini
   command_env: PLOBI_OFFLOAD_GEMINI_COMMAND
   extra_args_env: PLOBI_OFFLOAD_GEMINI_EXTRA_ARGS
-  blurb: Google Gemini（单插件支持 ACP / CLI / 桌面与网页 GUI 三腿并存；ACP 自动匹配本机 OAuth / API Key / Vertex AI，GUI 腿支持通过 cua-driver 发现并续聊浏览器/桌面侧边栏已有对话）。
+  blurb: Google Gemini（ACP / CLI 面向 API Key、企业版与 Vertex AI；个人/Pro/Ultra 账号已于 2026-06-18 迁至 Antigravity CLI，请配合 guest-agy 使用；无官方接口的消费端对话侧边栏保留 GUI 腿兜底）。
+  account_migration:
+    effective_date: '2026-06-18'
+    personal_and_pro_ultra_guest: agy
+    note: Google 已停止通过 @google/gemini-cli 服务个人免费及 Google AI Pro / Ultra 账号，相关账号请使用 guest-agy（Antigravity CLI）。
   install:
     command: npm i -g @google/gemini-cli
     package: '@google/gemini-cli'
@@ -33,15 +37,15 @@ guest:
   - '{flags}'
   - '{extra}'
   login_hints:
-  - json-field:~/.gemini/settings.json#auth.selectedType=oauth-personal
   - json-field:~/.gemini/settings.json#auth.selectedType=gemini-api-key
   - env:GEMINI_API_KEY
   - env:GOOGLE_GENAI_USE_VERTEXAI
   - env:GOOGLE_GENAI_USE_GCA
+  - json-field:~/.gemini/settings.json#auth.selectedType=oauth-personal
   acp_registry_id: gemini
   acp_args:
   - --acp
-  acp_note: 已补齐 ACP initialize 后的 authenticate 自动握手（支持 oauth-personal / gemini-api-key / vertex-ai，并支持 session/new 鉴权报错自动重试）
+  acp_note: 已补齐 ACP initialize 后的 authenticate 自动握手（支持 gemini-api-key / vertex-ai / gca；个人订阅账号请改用 guest-agy）
   legs:
   - acp
   - cli
@@ -49,6 +53,46 @@ guest:
   prefer_leg: acp
   gui_app: Gemini
   gui_web_fallback: true
+  gui_fallback_scope:
+  - 消费端 Gemini 桌面/网页版侧边栏历史对话续聊
+  - 消费端 Gemini Notebook 对话 Q&A 与 Studio 生成
+  - Google Flow 网页工作台交互（无公开 API/CLI）
+  companion_clis:
+  - id: agy
+    binary: agy
+    purpose: 个人/Pro/Ultra 主力终端 Agent，支持 headless stream-json 与 agy mcp
+    guest_plugin: guest-agy
+    docs: https://antigravity.google/docs/cli/headless/
+  - id: gemini-api
+    binary: gemini-api
+    purpose: Google AI Studio 无状态零依赖 CLI，适合脚本与 Agent 调用模型及多模态生成（Nano Banana 3 / Gemini Omni 1.2 Flash）
+    docs: https://aistudio.google.com/docs/cli
+  - id: jules
+    binary: jules
+    purpose: Jules 云端异步编程 Agent 官方 CLI（克隆仓库、跑测试、提 PR）
+    docs: https://jules.google/docs/changelog/2025-10-02/
+  - id: stitch
+    package: '@google/stitch'
+    binary: stitch
+    purpose: Google Labs UI/UX 生成与代码导出 CLI（含 stitch serve / loop / agent-skills）
+    docs: https://stitchprompt.com/blog/google-stitch-cli-tutorial/
+  - id: agents-cli
+    package: '@google/agents-cli'
+    binary: agents-cli
+    purpose: Google Cloud ADK（Python / Go）Agent 脚手架、评测与部署 CLI
+    docs: https://geminicli.com/extensions/
+  - id: gwscli
+    package: '@googleworkspace/gwscli'
+    binary: gwscli
+    purpose: Google Workspace 官方 CLI（Node 22+，结构化 JSON 与内置 Agent Skills，替代社区版 gws）
+    docs: https://developers.google.com/workspace/guides/workspace-cli
+  companion_mcps:
+  - id: gemini-notebook
+    purpose: Gemini Notebook（原 NotebookLM）官方远程 MCP / API v1（Public Preview，支持管理笔记本与添加信源）
+    docs: https://developers.google.com/notebook/docs/quickstart
+  - id: stitch-mcp
+    purpose: Stitch 官方 MCP 服务器（API Key 或 ADC 认证）
+    docs: https://github.com/gemini-cli-extensions/stitch
   resume_argv:
   - --resume
   - '{session_id}'

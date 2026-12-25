@@ -5,12 +5,19 @@
   "category": "agents",
   "runtime": "acp-guest",
   "kind": "guest-surface",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "developer": "NousResearch",
-  "description": "在客席设置里挂上 Antigravity，首席可以指挥它里面的会话。",
+  "description": "在客席设置里挂上 Google Antigravity CLI（agy，2026-06-18 起取代个人/Pro/Ultra 版 Gemini CLI），支持 headless stream-json、ACP 与 MCP 投影。",
   "collection": {
     "id": "guest-surfaces",
     "name": "pluginNames.collections.guest-surfaces",
     "order": 40
+  },
+  "projection": {
+    "skills_dir": "~/.gemini/skills",
+    "skills_strategy": "symlink",
+    "mcp_config_path": "~/.gemini/config/mcp_config.json",
+    "mcp_format": "json",
+    "mcp_root_key": "mcpServers"
   }
 }

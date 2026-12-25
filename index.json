@@ -151,7 +151,7 @@
       "name": "agy-guest",
       "dir": "guest-agy",
       "display_name": "pluginNames.guest-agy",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "kind": "guest-surface",
       "category": "agents",
       "collection": {
@@ -159,7 +159,7 @@
         "name": "pluginNames.collections.guest-surfaces",
         "order": 40
       },
-      "description": "在客席设置里挂上 Antigravity，首席可以指挥它里面的会话。",
+      "description": "在客席设置里挂上 Google Antigravity CLI（agy，2026-06-18 起取代个人/Pro/Ultra 版 Gemini CLI），支持 headless stream-json、ACP 与 MCP 投影。",
       "path": "plugins/guest-agy",
       "repo": "deyu-deng/Plobi-Plugins"
     },
@@ -535,7 +535,7 @@
       "name": "gemini-guest",
       "dir": "guest-gemini",
       "display_name": "pluginNames.guest-gemini",
-      "version": "1.2.0",
+      "version": "2.0.0",
       "kind": "guest-surface",
       "category": "agents",
       "collection": {
@@ -543,7 +543,7 @@
         "name": "pluginNames.collections.guest-surfaces",
         "order": 40
       },
-      "description": "在客席设置里挂上 Gemini（统一插件，支持 ACP / CLI / GUI 三腿并存，首席可按需选腿并自动回退）。",
+      "description": "Google Gemini 统一客席入口（保留 gemini-cli 供 API Key / 企业版 / Vertex AI 使用；个人与 Pro/Ultra 账号建议同时启用 guest-agy 走 Antigravity CLI，并声明 gemini-api、Gemini Notebook、Stitch、Jules、gwscli 等官方配套 CLI/MCP，仅对无官方接口的消费端侧边栏保留 GUI 兜底）。",
       "path": "plugins/guest-gemini",
       "repo": "deyu-deng/Plobi-Plugins"
     },

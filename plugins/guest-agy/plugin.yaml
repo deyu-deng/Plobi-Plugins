@@ -5,14 +5,14 @@
 name: agy-guest
 display_name: pluginNames.guest-agy
 kind: guest-surface
-version: 1.0.0
-description: 在客席设置里挂上 Antigravity，首席可以指挥它里面的会话。
+version: 1.1.0
+description: 在客席设置里挂上 Google Antigravity CLI（agy，2026-06-18 起取代个人/Pro/Ultra 版 Gemini CLI），支持 headless stream-json、ACP 与 MCP 投影。
 author: NousResearch
 software_id: agy
 order: 1
 guest:
   id: agy
-  blurb: Google Antigravity 命令行与桌面 Agent：支持代码读写、命令执行及本地会话索引。
+  blurb: Google Antigravity CLI 与桌面 Agent（个人/Pro/Ultra 账号官方主力入口，支持 headless stream-json、ACP、agy mcp 及本地会话索引）。
   binary_name: agy
   gui_app: Antigravity
   cli_dirs:
@@ -21,13 +21,20 @@ guest:
   extra_args_env: PLOBI_OFFLOAD_AGY_EXTRA_ARGS
   install:
     command: winget install --id Google.AntigravityCLI
-    homepage: https://antigravity.google/docs
+    homepage: https://antigravity.google/docs/cli/headless/
     binary: agy
-    note: 官方安装走 winget（Google.AntigravityCLI；11-15 在 winget 索引里现核）；这台机器上装的是便携目录里的那一份
+    note: 2026-06-18 起取代个人/Pro/Ultra 版 Gemini CLI。Windows 走 winget（Google.AntigravityCLI）；macOS 请按官方文档安装或随 Antigravity.app 提供。
     verified: true
   skip_flag:
   - --dangerously-skip-permissions
   skip_permissions_env: PLOBI_OFFLOAD_AGY_SKIP_PERMISSIONS
+  argv_template:
+  - -p
+  - '{task}'
+  - --output-format
+  - stream-json
+  - '{flags}'
+  - '{extra}'
   login_probe:
   - models
   login_hints:
@@ -39,6 +46,7 @@ guest:
   legs:
   - cli
   - acp
+  prefer_leg: cli
   resume_argv:
   - --conversation
   - '{session_id}'
