@@ -5,7 +5,7 @@
   "category": "agents",
   "runtime": "acp-guest",
   "kind": "guest-surface",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "developer": "NousResearch",
   "description": "IBM 的 AI 开发助手（Bob）",
   "collection": {

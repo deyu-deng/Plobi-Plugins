@@ -5,7 +5,7 @@ collection:
   id: web-search
   name: pluginNames.collections.web-search
   order: 15
-version: 1.0.0
+version: "0.1.0"
 description: "Browser Use 云浏览器，让助手在云端开网页干活。"
 # ── 原描述（开发记录，勿上屏） ──────────────────────────────
 # description: "Browser Use (https://browser-use.com) cloud browser backend. Supports both direct BROWSER_USE_API_KEY and the managed Nous tool gateway. Also powers the 'Nous Subscription' UX flow that bills usage to a Nous subscription."

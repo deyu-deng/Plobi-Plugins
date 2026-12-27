@@ -1,0 +1,11 @@
+{
+  "name": "drain",
+  "display_name": "pluginNames.auth-drain",
+  "origin": "official",
+  "category": "core",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "version": "0.1.0",
+  "developer": "NousResearch",
+  "description": "pluginDescriptions.auth-drain"
+}

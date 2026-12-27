@@ -3,7 +3,7 @@
 name: tabbit-guest
 display_name: pluginNames.guest-tabbit
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: 在客席设置里挂上 Tabbit（纯 GUI 桌面/浏览器应用，待 cua-driver 接入）。
 developer: Plobi
 author: Plobi

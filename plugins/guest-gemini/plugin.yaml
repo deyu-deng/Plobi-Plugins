@@ -4,7 +4,7 @@
 name: gemini-guest
 display_name: pluginNames.guest-gemini
 kind: guest-surface
-version: 2.0.0
+version: "0.1.0"
 description: Google Gemini 统一客席入口（保留 gemini-cli 供 API Key / 企业版 / Vertex AI 使用；个人与 Pro/Ultra 账号建议同时启用 guest-agy 走 Antigravity CLI，并声明 gemini-api、Gemini Notebook、Stitch、Jules、gwscli 等官方配套 CLI/MCP，仅对无官方接口的消费端侧边栏保留 GUI 兜底）。
 developer: Plobi
 author: Plobi

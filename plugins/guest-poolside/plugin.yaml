@@ -5,7 +5,7 @@
 name: poolside-guest
 display_name: pluginNames.guest-poolside
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: Poolside 的编码 agent
 author: NousResearch
 software_id: poolside

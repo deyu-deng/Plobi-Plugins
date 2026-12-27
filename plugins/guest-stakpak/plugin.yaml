@@ -5,7 +5,7 @@
 name: stakpak-guest
 display_name: pluginNames.guest-stakpak
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: Rust 写的开源 DevOps agent（Stakpak），主打企业级安全
 author: NousResearch
 software_id: stakpak

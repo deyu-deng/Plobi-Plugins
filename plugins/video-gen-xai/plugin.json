@@ -5,7 +5,7 @@
   "category": "media",
   "runtime": "ui-only",
   "kind": "backend",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "developer": "NousResearch",
   "description": "用 xAI 生成视频，支持文生与图生视频。",
   "collection": {

@@ -10,7 +10,7 @@
     "name": "pluginNames.collections.subscriptions",
     "order": 50
   },
-  "version": "1.0.0",
+  "version": "0.1.0",
   "developer": "NousResearch",
   "description": "连上 Spotify，让助手放歌、搜歌、管歌单。",
   "toolsets": [

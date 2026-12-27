@@ -5,7 +5,7 @@
 name: sigit-guest
 display_name: pluginNames.guest-sigit
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: 本地优先的编码 agent（siGit Code）：全在本机跑，可选 on-device 推理
 author: NousResearch
 software_id: sigit

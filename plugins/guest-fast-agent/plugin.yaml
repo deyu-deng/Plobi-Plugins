@@ -5,7 +5,7 @@
 name: fast-agent-guest
 display_name: pluginNames.guest-fast-agent
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: MCP 优先的 agent 框架（fast-agent），这一行是它的 ACP 入口
 author: NousResearch
 software_id: fast-agent

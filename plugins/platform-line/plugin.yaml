@@ -7,7 +7,7 @@ collection:
   order: 20
 label: LINE
 kind: platform
-version: 1.0.0
+version: "0.1.0"
 description: "把 LINE 的好友与群聊接进来，助手直接答复。"
 # ── 原描述（开发记录，勿上屏） ──────────────────────────────
 # LINE Messaging API gateway adapter for Plobi Agent.

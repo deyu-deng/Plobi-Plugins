@@ -3,7 +3,7 @@
 name: doubao-guest
 display_name: pluginNames.guest-doubao
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: 在客席设置里挂上豆包（支持可选 CDP 端口接入，回退 cua-driver GUI 通道）。
 developer: Plobi
 author: Plobi

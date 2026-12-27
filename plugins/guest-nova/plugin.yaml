@@ -5,7 +5,7 @@
 name: nova-guest
 display_name: pluginNames.guest-nova
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: Compass AI 的软件工程师 agent（Nova）
 author: NousResearch
 software_id: nova

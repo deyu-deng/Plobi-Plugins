@@ -5,7 +5,7 @@ collection:
   id: web-search
   name: pluginNames.collections.web-search
   order: 15
-version: 1.0.0
+version: "0.1.0"
 description: "Browserbase 云浏览器，支持隐身会话与代理。"
 # ── 原描述（开发记录，勿上屏） ──────────────────────────────
 # description: "Browserbase (https://browserbase.com) cloud browser backend. Requires BROWSERBASE_API_KEY + BROWSERBASE_PROJECT_ID. Supports stealth, proxies, and keep-alive sessions; auto-falls-back when paid features are unavailable."

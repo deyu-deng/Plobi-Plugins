@@ -5,7 +5,7 @@
 name: vibe-guest
 display_name: pluginNames.guest-vibe
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: Mistral 的开源编码助手（Mistral Vibe）
 author: NousResearch
 software_id: vibe

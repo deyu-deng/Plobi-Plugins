@@ -5,7 +5,7 @@
 name: crow-cli-guest
 display_name: pluginNames.guest-crow-cli
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: 极简的 ACP 原生编码 agent（crow-cli）
 author: NousResearch
 software_id: crow-cli

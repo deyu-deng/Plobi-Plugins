@@ -5,7 +5,7 @@
 name: cortex-code-guest
 display_name: pluginNames.guest-cortex-code
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: Snowflake 的编码 agent（Cortex Code）
 author: NousResearch
 software_id: cortex-code

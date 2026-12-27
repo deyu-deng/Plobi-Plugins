@@ -5,7 +5,7 @@
   "category": "comms",
   "runtime": "ui-only",
   "kind": "platform",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "developer": "botiverse",
   "description": "Raft 消息渠道适配器（设置代理配置标识后自动启用）。",
   "collection": {

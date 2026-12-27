@@ -7,7 +7,7 @@ collection:
   order: 20
 label: Matrix
 kind: platform
-version: 1.0.0
+version: "0.1.0"
 description: "把 Matrix 房间与私聊接进来，支持端到端加密。"
 # ── 原描述（开发记录，勿上屏） ──────────────────────────────
 # Matrix gateway adapter for Plobi Agent.

@@ -5,7 +5,7 @@
 name: auggie-guest
 display_name: pluginNames.guest-auggie
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: Augment Code 的软件 agent（Auggie CLI），靠它自家的代码上下文引擎
 author: NousResearch
 software_id: auggie

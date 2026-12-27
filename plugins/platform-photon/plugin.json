@@ -5,7 +5,7 @@
   "category": "comms",
   "runtime": "ui-only",
   "kind": "platform",
-  "version": "0.3.0",
+  "version": "0.1.0",
   "developer": "NousResearch",
   "description": "Photon 消息渠道适配器（支持表情回应状态反馈与指令路由）。",
   "collection": {

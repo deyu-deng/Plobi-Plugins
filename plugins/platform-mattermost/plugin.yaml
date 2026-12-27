@@ -7,7 +7,7 @@ collection:
   order: 20
 label: Mattermost
 kind: platform
-version: 1.0.0
+version: "0.1.0"
 description: "把 Mattermost 的频道与私聊接进来。"
 # ── 原描述（开发记录，勿上屏） ──────────────────────────────
 # Mattermost gateway adapter for Plobi Agent.

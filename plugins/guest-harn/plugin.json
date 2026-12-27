@@ -5,7 +5,7 @@
   "category": "agents",
   "runtime": "acp-guest",
   "kind": "guest-surface",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "developer": "NousResearch",
   "description": "把 .harn 写的 agent 流水线当原生 ACP 编码 agent 跑（Harn）",
   "collection": {

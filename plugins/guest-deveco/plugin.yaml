@@ -5,7 +5,7 @@
 name: deveco-guest
 display_name: pluginNames.guest-deveco
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: 华为面向 HarmonyOS 开发场景的 AI Agent（DevEco Code）
 author: NousResearch
 software_id: deveco

@@ -5,7 +5,7 @@
   "category": "media",
   "runtime": "ui-only",
   "kind": "backend",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "developer": "Julien Talbot",
   "description": "用 xAI 生成图片，文字描述直接出图。",
   "collection": {

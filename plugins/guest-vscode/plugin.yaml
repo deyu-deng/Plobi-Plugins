@@ -3,7 +3,7 @@
 name: vscode-guest
 display_name: pluginNames.guest-vscode
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: 在客席设置里挂上 Visual Studio Code（支持 CLI 探测与桌面应用识别）。
 developer: Plobi
 author: Plobi

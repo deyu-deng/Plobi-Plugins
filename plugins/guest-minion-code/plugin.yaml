@@ -5,7 +5,7 @@
 name: minion-code-guest
 display_name: pluginNames.guest-minion-code
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: minion 那几个包里的 ACP 入口（PyPI 包 minion-code）；官方没给产品定位
 author: NousResearch
 software_id: minion-code

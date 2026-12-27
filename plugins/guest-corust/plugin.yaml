@@ -5,7 +5,7 @@
 name: corust-guest
 display_name: pluginNames.guest-corust
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: Rust 方向的编码 agent（Corust），官方自称「老练的 Rust 搭档一起写」
 author: NousResearch
 software_id: corust

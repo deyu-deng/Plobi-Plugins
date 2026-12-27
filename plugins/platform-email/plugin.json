@@ -5,7 +5,7 @@
   "category": "comms",
   "runtime": "ui-only",
   "kind": "platform",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "developer": "NousResearch",
   "description": "邮件消息渠道适配器（支持定时任务与通知默认收件地址）。",
   "collection": {

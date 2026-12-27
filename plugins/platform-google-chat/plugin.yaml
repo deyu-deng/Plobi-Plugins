@@ -7,7 +7,7 @@ collection:
   order: 20
 label: Google Chat
 kind: platform
-version: 1.0.0
+version: "0.1.0"
 description: "把 Google Chat 接进来，不用暴露公网地址。"
 # ── 原描述（开发记录，勿上屏） ──────────────────────────────
 # Google Chat gateway adapter for Plobi Agent.

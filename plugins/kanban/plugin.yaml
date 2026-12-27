@@ -1,6 +1,6 @@
 name: kanban
 display_name: pluginNames.kanban
-version: "1.0.0"
+version: "0.1.0"
 description: "Multi-agent collaboration board — drag-drop cards across columns, read comment threads, and track profile runs."
 developer: Plobi
 author: Plobi

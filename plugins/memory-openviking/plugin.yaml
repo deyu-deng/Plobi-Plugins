@@ -7,7 +7,7 @@ collection:
   order: 10
 # 屏上叫什么（这一行是给**人**看的名字；品牌大小写别由代码猜）。
 label: OpenViking
-version: 2.0.0
+version: "0.1.0"
 description: "按会话管理的记忆库，可像翻目录一样浏览。"
 # ── 原描述（开发记录，勿上屏） ──────────────────────────────
 # description: "OpenViking context database — session-managed memory with automatic extraction, tiered retrieval, and filesystem-style knowledge browsing."

@@ -5,7 +5,7 @@
   "category": "media",
   "runtime": "ui-only",
   "kind": "backend",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "developer": "Plobi Agent",
   "description": "通过 OpenRouter 生成图片，支持以图生图。",
   "collection": {

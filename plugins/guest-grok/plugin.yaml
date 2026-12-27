@@ -5,7 +5,7 @@
 name: grok-guest
 display_name: pluginNames.guest-grok
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: xAI 的编码 agent 与命令行（Grok Build）
 author: NousResearch
 software_id: grok

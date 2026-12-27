@@ -5,7 +5,7 @@
 name: qwen-guest
 display_name: pluginNames.guest-qwen
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: 阿里 Qwen 的终端编码 agent（Qwen Code）
 author: NousResearch
 software_id: qwen

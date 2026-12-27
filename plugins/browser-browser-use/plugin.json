@@ -5,7 +5,7 @@
   "category": "workspace",
   "runtime": "ui-only",
   "kind": "backend",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "developer": "NousResearch",
   "description": "Browser Use 云浏览器，让助手在云端开网页干活。",
   "collection": {

@@ -5,7 +5,7 @@
   "category": "comms",
   "runtime": "ui-only",
   "kind": "platform",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "developer": "NousResearch",
   "description": "Slack 消息渠道适配器（支持默认主页频道与通知投递）。",
   "collection": {

@@ -7,7 +7,7 @@ collection:
   order: 20
 label: Slack
 kind: platform
-version: 1.0.0
+version: "0.1.0"
 description: "把 Slack 频道和私信接进来，支持斜杠命令。"
 # ── 原描述（开发记录，勿上屏） ──────────────────────────────
 # Slack gateway adapter for Plobi Agent.

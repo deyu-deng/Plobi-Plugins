@@ -5,7 +5,7 @@
 name: kimi-guest
 display_name: pluginNames.guest-kimi
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: 月之暗面的 Kimi CLI：官方已归档，指到 Kimi Code 去了
 author: NousResearch
 software_id: kimi

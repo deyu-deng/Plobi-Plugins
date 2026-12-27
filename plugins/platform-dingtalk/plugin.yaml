@@ -7,7 +7,7 @@ collection:
   order: 20
 label: DingTalk
 kind: platform
-version: 1.0.0
+version: "0.1.0"
 description: "把钉钉群里的消息接进来，助手直接在群里回话。"
 # ── 原描述（开发记录，勿上屏） ──────────────────────────────
 # DingTalk gateway adapter for Plobi Agent.

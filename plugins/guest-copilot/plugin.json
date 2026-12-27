@@ -5,7 +5,7 @@
   "category": "agents",
   "runtime": "acp-guest",
   "kind": "guest-surface",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "developer": "NousResearch",
   "description": "在客席设置里挂上 GitHub Copilot CLI，首席可以指挥它里面的会话。",
   "collection": {

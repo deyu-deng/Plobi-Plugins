@@ -5,7 +5,7 @@
 name: devin-guest
 display_name: pluginNames.guest-devin
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: Cognition 的编码 agent（Devin CLI）
 author: NousResearch
 software_id: devin

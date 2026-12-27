@@ -5,7 +5,7 @@
 name: agoragentic-guest
 display_name: pluginNames.guest-agoragentic
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: agent 能力市场（Agoragentic）：174+ 个 AI 能力可浏览、可调用，按 USDC 结算
 author: NousResearch
 software_id: agoragentic

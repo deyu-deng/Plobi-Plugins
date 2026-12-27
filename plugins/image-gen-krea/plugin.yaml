@@ -5,7 +5,7 @@ collection:
   id: media-gen
   name: pluginNames.collections.media-gen
   order: 30
-version: 1.1.0
+version: "0.1.0"
 description: "用 Krea 生成图片，含多档画质与速度的模型。"
 # ── 原描述（开发记录，勿上屏） ──────────────────────────────
 # description: "Krea image generation backend (Krea 2 Large + Medium + Medium Turbo foundation models). Direct KREA_API_KEY or managed Nous Subscription gateway."

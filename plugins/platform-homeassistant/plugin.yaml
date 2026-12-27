@@ -7,7 +7,7 @@ collection:
   order: 20
 label: Home Assistant
 kind: platform
-version: 1.0.0
+version: "0.1.0"
 description: "接智能家居，家里设备有变化时告诉助手。"
 # ── 原描述（开发记录，勿上屏） ──────────────────────────────
 # Home Assistant gateway adapter for Plobi Agent.

@@ -7,7 +7,7 @@ collection:
   order: 10
 # 屏上叫什么（这一行是给**人**看的名字；品牌大小写别由代码猜）。
 label: Mem0
-version: 1.3.0
+version: "0.1.0"
 description: "自动从对话里抽取事实存成记忆，重复的合并。"
 # ── 原描述（开发记录，勿上屏） ──────────────────────────────
 # description: "Mem0 — server-side LLM fact extraction with semantic search, automatic deduplication, and opt-in reranking (platform mode)."

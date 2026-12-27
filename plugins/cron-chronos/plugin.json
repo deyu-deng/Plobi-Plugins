@@ -1,0 +1,11 @@
+{
+  "name": "chronos",
+  "display_name": "pluginNames.cron-chronos",
+  "origin": "official",
+  "category": "core",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "version": "0.1.0",
+  "developer": "Nous Research",
+  "description": "pluginDescriptions.cron-chronos"
+}

@@ -5,7 +5,7 @@ collection:
   id: media-gen
   name: pluginNames.collections.media-gen
   order: 30
-version: 1.0.0
+version: "0.1.0"
 description: "用 xAI 生成图片，文字描述直接出图。"
 # ── 原描述（开发记录，勿上屏） ──────────────────────────────
 # description: "xAI image generation backend (grok-imagine-image). Text-to-image."

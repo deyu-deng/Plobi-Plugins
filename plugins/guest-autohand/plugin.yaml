@@ -5,7 +5,7 @@
 name: autohand-guest
 display_name: pluginNames.guest-autohand
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: Autohand Code CLI，原生支持 ACP 那一腿
 author: NousResearch
 software_id: autohand

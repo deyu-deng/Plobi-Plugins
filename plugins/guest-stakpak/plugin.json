@@ -5,7 +5,7 @@
   "category": "agents",
   "runtime": "acp-guest",
   "kind": "guest-surface",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "developer": "NousResearch",
   "description": "Rust 写的开源 DevOps agent（Stakpak），主打企业级安全",
   "collection": {

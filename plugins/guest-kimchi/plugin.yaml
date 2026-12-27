@@ -5,7 +5,7 @@
 name: kimchi-guest
 display_name: pluginNames.guest-kimchi
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: 多模型编排的编码 agent（Kimchi）
 author: NousResearch
 software_id: kimchi

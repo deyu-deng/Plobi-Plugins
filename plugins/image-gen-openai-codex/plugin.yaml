@@ -5,7 +5,7 @@ collection:
   id: media-gen
   name: pluginNames.collections.media-gen
   order: 30
-version: 1.0.0
+version: "0.1.0"
 description: "用 ChatGPT 账号生成图片，登录一次即可。"
 # ── 原描述（开发记录，勿上屏） ──────────────────────────────
 # description: "OpenAI image generation backed by ChatGPT/Codex OAuth (gpt-image-2 via the Responses image_generation tool). Saves generated images to $PLOBI_HOME/cache/images/."

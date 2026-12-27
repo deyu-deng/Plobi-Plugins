@@ -5,7 +5,7 @@
 name: goose-guest
 display_name: pluginNames.guest-goose
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: 本地可扩展的开源工程 agent（goose），在机器上自己跑活
 author: NousResearch
 software_id: goose

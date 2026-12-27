@@ -7,7 +7,7 @@ collection:
   order: 20
 label: WeCom (Enterprise WeChat)
 kind: platform
-version: 1.0.0
+version: "0.1.0"
 description: "把企业微信的消息接进来，群里直接对话。"
 # ── 原描述（开发记录，勿上屏） ──────────────────────────────
 # WeCom / Enterprise WeChat gateway adapter for Plobi Agent. Registers two

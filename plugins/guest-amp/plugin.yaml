@@ -5,7 +5,7 @@
 name: amp-guest
 display_name: pluginNames.guest-amp
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: Sourcegraph 的终端编码 agent（Amp；npm 包已迁到 @ampcode/cli）
 author: NousResearch
 software_id: amp

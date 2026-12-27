@@ -5,7 +5,7 @@
   "category": "agents",
   "runtime": "acp-guest",
   "kind": "guest-surface",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "developer": "NousResearch",
   "description": "极简的 ACP 原生编码 agent（crow-cli）",
   "collection": {

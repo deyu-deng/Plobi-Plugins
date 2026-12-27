@@ -5,7 +5,7 @@
   "category": "media",
   "runtime": "ui-only",
   "kind": "backend",
-  "version": "1.1.0",
+  "version": "0.1.0",
   "developer": "NousResearch",
   "description": "用 Krea 生成图片，含多档画质与速度的模型。",
   "collection": {

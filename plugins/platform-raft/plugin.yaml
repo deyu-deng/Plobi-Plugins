@@ -7,7 +7,7 @@ collection:
   order: 20
 label: Raft
 kind: platform
-version: 1.0.0
+version: "0.1.0"
 description: "接 Raft 协作空间，助手以外部成员身份加入。"
 # ── 原描述（开发记录，勿上屏） ──────────────────────────────
 # Raft gateway adapter for Plobi Agent.

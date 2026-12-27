@@ -5,7 +5,7 @@ collection:
   id: subscriptions
   name: pluginNames.collections.subscriptions
   order: 50
-version: 1.0.0
+version: "0.1.0"
 description: "连上 Spotify，让助手放歌、搜歌、管歌单。"
 # ── 原描述（开发记录，勿上屏） ──────────────────────────────
 # description: "Native Spotify integration — 7 tools (playback, devices, queue, search, playlists, albums, library) using Spotify Web API + PKCE OAuth. Auth via `plobi auth spotify`. Tools gate on `providers.spotify` in ~/.plobi/auth.json."

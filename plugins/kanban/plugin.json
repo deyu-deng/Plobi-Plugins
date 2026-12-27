@@ -5,7 +5,7 @@
   "category": "productivity",
   "runtime": "ui-only",
   "kind": "standalone",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "developer": "Plobi",
   "description": "多智能体协作看板——支持拖拽卡片、查看评论线程和追踪运行记录。",
   "toolsets": [

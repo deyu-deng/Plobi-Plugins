@@ -5,7 +5,7 @@
 name: claude-guest
 display_name: pluginNames.guest-claude
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: Anthropic 的 Claude 编码 agent，这一行是它的 ACP 包装
 author: NousResearch
 software_id: claude

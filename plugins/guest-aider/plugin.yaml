@@ -5,7 +5,7 @@
 name: aider-guest
 display_name: pluginNames.guest-aider
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: Aider：终端里的 AI 结对编程，改动直接落进代码仓库
 author: NousResearch
 software_id: aider

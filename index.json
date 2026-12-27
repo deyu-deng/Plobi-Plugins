@@ -1,157 +1,105 @@
 {
   "version": 1,
   "repository": "deyu-deng/Plobi-Plugins",
-  "count": 122,
+  "count": 204,
   "plugins": [
     {
       "name": "achievements",
       "dir": "achievements",
+      "key": "achievements",
       "display_name": "pluginNames.achievements",
-      "version": "0.4.0",
+      "version": "0.1.0",
       "kind": "standalone",
       "category": "productivity",
       "collection": null,
       "description": "为 Vibe Coding 与智能体工作流提供类似 Steam 风格的成就追踪。",
       "path": "plugins/achievements",
-      "repo": "deyu-deng/Plobi-Plugins"
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
     },
     {
-      "name": "basic",
-      "dir": "auth-basic",
-      "display_name": "pluginNames.auth-basic",
-      "version": "1.0.0",
-      "kind": "backend",
-      "category": "core",
-      "collection": {
-        "id": "dashboard-auth",
-        "name": "pluginNames.collections.dashboard-auth",
-        "order": 40
-      },
-      "description": "给面板加一道账号密码，只放自己人进来。",
-      "path": "plugins/auth-basic",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "nous",
-      "dir": "auth-nous",
-      "display_name": "pluginNames.auth-nous",
-      "version": "1.0.0",
-      "kind": "backend",
-      "category": "core",
-      "collection": {
-        "id": "dashboard-auth",
-        "name": "pluginNames.collections.dashboard-auth",
-        "order": 40
-      },
-      "description": "用 Nous 门户账号登录面板。",
-      "path": "plugins/auth-nous",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "self-hosted",
-      "dir": "auth-self-hosted",
-      "display_name": "pluginNames.auth-self-hosted",
-      "version": "1.0.0",
-      "kind": "backend",
-      "category": "core",
-      "collection": {
-        "id": "dashboard-auth",
-        "name": "pluginNames.collections.dashboard-auth",
-        "order": 40
-      },
-      "description": "接入自建的单点登录系统作为面板登录方式。",
-      "path": "plugins/auth-self-hosted",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "biweft",
-      "dir": "biweft",
-      "display_name": "pluginNames.biweft",
+      "name": "actual-provider",
+      "dir": "provider-actual",
+      "key": "provider-actual",
+      "display_name": "pluginNames.provider-actual",
       "version": "0.1.0",
-      "kind": "backend",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-actual",
+      "path": "plugins/provider-actual",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "agenda",
+      "dir": "agenda",
+      "key": "agenda",
+      "display_name": "pluginNames.agenda",
+      "version": "0.1.0",
+      "kind": "ui",
+      "category": "productivity",
+      "collection": null,
+      "description": "pluginDescriptions.agenda",
+      "path": "plugins/agenda",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi",
+      "toolsets": [
+        {
+          "key": "agenda",
+          "label": "日程",
+          "description": "读写日程（`agenda_read` / `agenda_write`）。"
+        }
+      ],
+      "skills": [
+        "skills"
+      ]
+    },
+    {
+      "name": "agents",
+      "dir": "agents",
+      "key": "agents",
+      "display_name": "pluginNames.agents",
+      "version": "0.1.0",
+      "kind": "orchestrator",
       "category": "agents",
       "collection": null,
-      "description": "通过 Biweft 语义规格与覆盖层，让人类（外部 GUI 软件）与 Agent 双向协同编辑 Office（.docx / .pptx / .xlsx）等文档，支持差异提取、上下文注入与快照回滚。",
-      "path": "plugins/biweft",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "browser-browser-use",
-      "dir": "browser-browser-use",
-      "display_name": "pluginNames.browser-browser-use",
-      "version": "1.0.0",
-      "kind": "backend",
-      "category": "workspace",
-      "collection": {
-        "id": "browsers",
-        "name": "云浏览器",
-        "order": 35
-      },
-      "description": "Browser Use 云浏览器，让助手在云端开网页干活。",
-      "path": "plugins/browser-browser-use",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "browser-browserbase",
-      "dir": "browser-browserbase",
-      "display_name": "pluginNames.browser-browserbase",
-      "version": "1.0.0",
-      "kind": "backend",
-      "category": "workspace",
-      "collection": {
-        "id": "browsers",
-        "name": "云浏览器",
-        "order": 35
-      },
-      "description": "Browserbase 云浏览器，支持隐身会话与代理。",
-      "path": "plugins/browser-browserbase",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "browser-firecrawl",
-      "dir": "browser-firecrawl",
-      "display_name": "pluginNames.browser-firecrawl",
-      "version": "1.0.0",
-      "kind": "backend",
-      "category": "workspace",
-      "collection": {
-        "id": "browsers",
-        "name": "云浏览器",
-        "order": 35
-      },
-      "description": "Firecrawl 云浏览器，用于网页交互与抓取。",
-      "path": "plugins/browser-firecrawl",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "google_meet",
-      "dir": "google_meet",
-      "display_name": "pluginNames.google_meet",
-      "version": "0.2.0",
-      "kind": "standalone",
-      "category": "comms",
-      "collection": null,
-      "description": "让助手进 Google Meet 开会，实时转写并代你发言。",
-      "path": "plugins/google_meet",
-      "repo": "deyu-deng/Plobi-Plugins"
+      "description": "pluginDescriptions.agents",
+      "path": "plugins/agents",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi",
+      "toolsets": [
+        {
+          "key": "delegation",
+          "label": "子代理委派",
+          "description": "派发与管理子代理任务（`delegate_task`）。"
+        }
+      ]
     },
     {
       "name": "agoragentic-guest",
       "dir": "guest-agoragentic",
+      "key": "guest-agoragentic",
       "display_name": "pluginNames.guest-agoragentic",
-      "version": "1.0.0",
+      "version": "0.1.0",
       "kind": "backend",
       "category": "sources",
       "collection": null,
       "description": "agent 能力市场（Agoragentic）：174+ 个 AI 能力可浏览、可调用，按 USDC 结算",
       "path": "plugins/guest-agoragentic",
-      "repo": "deyu-deng/Plobi-Plugins"
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
     },
     {
       "name": "agy-guest",
       "dir": "guest-agy",
+      "key": "guest-agy",
       "display_name": "pluginNames.guest-agy",
-      "version": "1.1.0",
+      "version": "0.1.0",
       "kind": "guest-surface",
       "category": "agents",
       "collection": {
@@ -161,13 +109,33 @@
       },
       "description": "在客席设置里挂上 Google Antigravity CLI（agy，2026-06-18 起取代个人/Pro/Ultra 版 Gemini CLI），支持 headless stream-json、ACP 与 MCP 投影。",
       "path": "plugins/guest-agy",
-      "repo": "deyu-deng/Plobi-Plugins"
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "ai-gateway-provider",
+      "dir": "provider-ai-gateway",
+      "key": "provider-ai-gateway",
+      "display_name": "pluginNames.provider-ai-gateway",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-ai-gateway",
+      "path": "plugins/provider-ai-gateway",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
     },
     {
       "name": "aider-guest",
       "dir": "guest-aider",
+      "key": "guest-aider",
       "display_name": "pluginNames.guest-aider",
-      "version": "1.0.0",
+      "version": "0.1.0",
       "kind": "guest-surface",
       "category": "agents",
       "collection": {
@@ -177,13 +145,69 @@
       },
       "description": "Aider：终端里的 AI 结对编程，改动直接落进代码仓库",
       "path": "plugins/guest-aider",
-      "repo": "deyu-deng/Plobi-Plugins"
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "alibaba-cn-provider",
+      "dir": "provider-alibaba-cn",
+      "key": "provider-alibaba-cn",
+      "display_name": "pluginNames.provider-alibaba-cn",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-alibaba-cn",
+      "path": "plugins/provider-alibaba-cn",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "alibaba-coding-plan-provider",
+      "dir": "provider-alibaba-coding-plan",
+      "key": "provider-alibaba-coding-plan",
+      "display_name": "pluginNames.provider-alibaba-coding-plan",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-subscriptions",
+        "name": "pluginNames.collections.provider-subscriptions",
+        "order": 30
+      },
+      "description": "pluginDescriptions.provider-alibaba-coding-plan",
+      "path": "plugins/provider-alibaba-coding-plan",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "alibaba-provider",
+      "dir": "provider-alibaba",
+      "key": "provider-alibaba",
+      "display_name": "pluginNames.provider-alibaba",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-alibaba",
+      "path": "plugins/provider-alibaba",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
     },
     {
       "name": "amp-guest",
       "dir": "guest-amp",
+      "key": "guest-amp",
       "display_name": "pluginNames.guest-amp",
-      "version": "1.0.0",
+      "version": "0.1.0",
       "kind": "guest-surface",
       "category": "agents",
       "collection": {
@@ -193,13 +217,51 @@
       },
       "description": "Sourcegraph 的终端编码 agent（Amp；npm 包已迁到 @ampcode/cli）",
       "path": "plugins/guest-amp",
-      "repo": "deyu-deng/Plobi-Plugins"
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "anthropic-provider",
+      "dir": "provider-anthropic",
+      "key": "provider-anthropic",
+      "display_name": "pluginNames.provider-anthropic",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-anthropic",
+      "path": "plugins/provider-anthropic",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "arcee-provider",
+      "dir": "provider-arcee",
+      "key": "provider-arcee",
+      "display_name": "pluginNames.provider-arcee",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-arcee",
+      "path": "plugins/provider-arcee",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
     },
     {
       "name": "auggie-guest",
       "dir": "guest-auggie",
+      "key": "guest-auggie",
       "display_name": "pluginNames.guest-auggie",
-      "version": "1.0.0",
+      "version": "0.1.0",
       "kind": "guest-surface",
       "category": "agents",
       "collection": {
@@ -209,13 +271,15 @@
       },
       "description": "Augment Code 的软件 agent（Auggie CLI），靠它自家的代码上下文引擎",
       "path": "plugins/guest-auggie",
-      "repo": "deyu-deng/Plobi-Plugins"
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
     },
     {
       "name": "autohand-guest",
       "dir": "guest-autohand",
+      "key": "guest-autohand",
       "display_name": "pluginNames.guest-autohand",
-      "version": "1.0.0",
+      "version": "0.1.0",
       "kind": "guest-surface",
       "category": "agents",
       "collection": {
@@ -225,13 +289,86 @@
       },
       "description": "Autohand Code CLI，原生支持 ACP 那一腿",
       "path": "plugins/guest-autohand",
-      "repo": "deyu-deng/Plobi-Plugins"
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "azure-foundry-provider",
+      "dir": "provider-azure-foundry",
+      "key": "provider-azure-foundry",
+      "display_name": "pluginNames.provider-azure-foundry",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-azure-foundry",
+      "path": "plugins/provider-azure-foundry",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "basic",
+      "dir": "auth-basic",
+      "key": "auth-basic",
+      "display_name": "pluginNames.auth-basic",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "core",
+      "collection": {
+        "id": "dashboard-auth",
+        "name": "pluginNames.collections.dashboard-auth",
+        "order": 40
+      },
+      "description": "给面板加一道账号密码，只放自己人进来。",
+      "path": "plugins/auth-basic",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "bedrock-provider",
+      "dir": "provider-bedrock",
+      "key": "provider-bedrock",
+      "display_name": "pluginNames.provider-bedrock",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-accounts",
+        "name": "pluginNames.collections.provider-accounts",
+        "order": 10
+      },
+      "description": "pluginDescriptions.provider-bedrock",
+      "path": "plugins/provider-bedrock",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "biweft",
+      "dir": "biweft",
+      "key": "biweft",
+      "display_name": "pluginNames.biweft",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "agents",
+      "collection": null,
+      "description": "通过 Biweft 语义规格与覆盖层，让人类（外部 GUI 软件）与 Agent 双向协同编辑 Office（.docx / .pptx / .xlsx）等文档，支持差异提取、上下文注入与快照回滚。",
+      "path": "plugins/biweft",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi",
+      "skills": [
+        "skills"
+      ]
     },
     {
       "name": "bob-guest",
       "dir": "guest-bob",
+      "key": "guest-bob",
       "display_name": "pluginNames.guest-bob",
-      "version": "1.0.0",
+      "version": "0.1.0",
       "kind": "guest-surface",
       "category": "agents",
       "collection": {
@@ -241,857 +378,90 @@
       },
       "description": "IBM 的 AI 开发助手（Bob）",
       "path": "plugins/guest-bob",
-      "repo": "deyu-deng/Plobi-Plugins"
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
     },
     {
-      "name": "claude-guest",
-      "dir": "guest-claude",
-      "display_name": "pluginNames.guest-claude",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "Anthropic 的 Claude 编码 agent，这一行是它的 ACP 包装",
-      "path": "plugins/guest-claude",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "cline-guest",
-      "dir": "guest-cline",
-      "display_name": "pluginNames.guest-cline",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "在客席设置里挂上 Cline，首席可以指挥它里面的会话。",
-      "path": "plugins/guest-cline",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "codebuddy-guest",
-      "dir": "guest-codebuddy",
-      "display_name": "pluginNames.guest-codebuddy",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "在客席设置里挂上 CodeBuddy，首席可以指挥它里面的会话。",
-      "path": "plugins/guest-codebuddy",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "codex-guest",
-      "dir": "guest-codex",
-      "display_name": "pluginNames.guest-codex",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "OpenAI 的终端编码 agent（Codex），这一行是它的 ACP 适配器",
-      "path": "plugins/guest-codex",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "copilot-guest",
-      "dir": "guest-copilot",
-      "display_name": "pluginNames.guest-copilot",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "在客席设置里挂上 GitHub Copilot CLI，首席可以指挥它里面的会话。",
-      "path": "plugins/guest-copilot",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "cortex-code-guest",
-      "dir": "guest-cortex-code",
-      "display_name": "pluginNames.guest-cortex-code",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "Snowflake 的编码 agent（Cortex Code）",
-      "path": "plugins/guest-cortex-code",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "corust-guest",
-      "dir": "guest-corust",
-      "display_name": "pluginNames.guest-corust",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "Rust 方向的编码 agent（Corust），官方自称「老练的 Rust 搭档一起写」",
-      "path": "plugins/guest-corust",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "crow-cli-guest",
-      "dir": "guest-crow-cli",
-      "display_name": "pluginNames.guest-crow-cli",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "极简的 ACP 原生编码 agent（crow-cli）",
-      "path": "plugins/guest-crow-cli",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "crush-guest",
-      "dir": "guest-crush",
-      "display_name": "pluginNames.guest-crush",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "Charm 的终端编码 agent（Crush），agentic coding 主打好看好用",
-      "path": "plugins/guest-crush",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "cursor-guest",
-      "dir": "guest-cursor",
-      "display_name": "pluginNames.guest-cursor",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "在客席设置里挂上 Cursor，首席可以指挥它里面的会话。",
-      "path": "plugins/guest-cursor",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "deepagents-guest",
-      "dir": "guest-deepagents",
-      "display_name": "pluginNames.guest-deepagents",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "LangChain 出品的通用／编码 agent（DeepAgents），自带电池",
-      "path": "plugins/guest-deepagents",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "deveco-guest",
-      "dir": "guest-deveco",
-      "display_name": "pluginNames.guest-deveco",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "华为面向 HarmonyOS 开发场景的 AI Agent（DevEco Code）",
-      "path": "plugins/guest-deveco",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "devin-guest",
-      "dir": "guest-devin",
-      "display_name": "pluginNames.guest-devin",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "Cognition 的编码 agent（Devin CLI）",
-      "path": "plugins/guest-devin",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "dimcode-guest",
-      "dir": "guest-dimcode",
-      "display_name": "pluginNames.guest-dimcode",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "DimCode：把前沿模型接到手边来干编码活的 agent",
-      "path": "plugins/guest-dimcode",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "dirac-guest",
-      "dir": "guest-dirac",
-      "display_name": "pluginNames.guest-dirac",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "Dirac：靠 hash 锚定的并行编辑与 AST 索引压 API 成本、提速（官方称省一半以上）",
-      "path": "plugins/guest-dirac",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "doubao-guest",
-      "dir": "guest-doubao",
-      "display_name": "pluginNames.guest-doubao",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "在客席设置里挂上豆包（纯 GUI 桌面应用，待 cua-driver 接入）。",
-      "path": "plugins/guest-doubao",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "droid-guest",
-      "dir": "guest-droid",
-      "display_name": "pluginNames.guest-droid",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "Factory 的 AI 编码 agent（Factory Droid）",
-      "path": "plugins/guest-droid",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "fast-agent-guest",
-      "dir": "guest-fast-agent",
-      "display_name": "pluginNames.guest-fast-agent",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "MCP 优先的 agent 框架（fast-agent），这一行是它的 ACP 入口",
-      "path": "plugins/guest-fast-agent",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "gemini-guest",
-      "dir": "guest-gemini",
-      "display_name": "pluginNames.guest-gemini",
-      "version": "2.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "Google Gemini 统一客席入口（保留 gemini-cli 供 API Key / 企业版 / Vertex AI 使用；个人与 Pro/Ultra 账号建议同时启用 guest-agy 走 Antigravity CLI，并声明 gemini-api、Gemini Notebook、Stitch、Jules、gwscli 等官方配套 CLI/MCP，仅对无官方接口的消费端侧边栏保留 GUI 兜底）。",
-      "path": "plugins/guest-gemini",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "glm-guest",
-      "dir": "guest-glm",
-      "display_name": "pluginNames.guest-glm",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "智谱 GLM 编码套餐驱动的 ACP agent（GLM Agent）",
-      "path": "plugins/guest-glm",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "goose-guest",
-      "dir": "guest-goose",
-      "display_name": "pluginNames.guest-goose",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "本地可扩展的开源工程 agent（goose），在机器上自己跑活",
-      "path": "plugins/guest-goose",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "grok-guest",
-      "dir": "guest-grok",
-      "display_name": "pluginNames.guest-grok",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "xAI 的编码 agent 与命令行（Grok Build）",
-      "path": "plugins/guest-grok",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "harn-guest",
-      "dir": "guest-harn",
-      "display_name": "pluginNames.guest-harn",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "把 .harn 写的 agent 流水线当原生 ACP 编码 agent 跑（Harn）",
-      "path": "plugins/guest-harn",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "iflow-guest",
-      "dir": "guest-iflow",
-      "display_name": "pluginNames.guest-iflow",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "心流（iFlow）的终端编码 CLI：读仓库、做编码活、串工作流自动化",
-      "path": "plugins/guest-iflow",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "junie-guest",
-      "dir": "guest-junie",
-      "display_name": "pluginNames.guest-junie",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "JetBrains 的 AI 编码 agent（Junie）",
-      "path": "plugins/guest-junie",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "kilo-guest",
-      "dir": "guest-kilo",
-      "display_name": "pluginNames.guest-kilo",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "在客席设置里挂上 Kilo Code，首席可以指挥它里面的会话。",
-      "path": "plugins/guest-kilo",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "kimchi-guest",
-      "dir": "guest-kimchi",
-      "display_name": "pluginNames.guest-kimchi",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "多模型编排的编码 agent（Kimchi）",
-      "path": "plugins/guest-kimchi",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "kimi-guest",
-      "dir": "guest-kimi",
-      "display_name": "pluginNames.guest-kimi",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "月之暗面的 Kimi CLI：官方已归档，指到 Kimi Code 去了",
-      "path": "plugins/guest-kimi",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "kimi-code-guest",
-      "dir": "guest-kimi-code",
-      "display_name": "pluginNames.guest-kimi-code",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "月之暗面新一代编码 agent（Kimi Code）",
-      "path": "plugins/guest-kimi-code",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "kiro-guest",
-      "dir": "guest-kiro",
-      "display_name": "pluginNames.guest-kiro",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "在客席设置里挂上 Kiro，首席可以指挥它里面的会话。",
-      "path": "plugins/guest-kiro",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "marvis-guest",
-      "dir": "guest-marvis",
-      "display_name": "pluginNames.guest-marvis",
-      "version": "1.1.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "在客席设置里挂上 Marvis，首席可通过 cua-driver 后台驱动其桌面窗口并从本地数据库回读完整回复。",
-      "path": "plugins/guest-marvis",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "minion-code-guest",
-      "dir": "guest-minion-code",
-      "display_name": "pluginNames.guest-minion-code",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "minion 那几个包里的 ACP 入口（PyPI 包 minion-code）；官方没给产品定位",
-      "path": "plugins/guest-minion-code",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "muse-code-guest",
-      "dir": "guest-muse-code",
-      "display_name": "pluginNames.guest-muse-code",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "Meta 的编码 agent（Muse Code），为 Muse Spark 而做",
-      "path": "plugins/guest-muse-code",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "nova-guest",
-      "dir": "guest-nova",
-      "display_name": "pluginNames.guest-nova",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "Compass AI 的软件工程师 agent（Nova）",
-      "path": "plugins/guest-nova",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "opencode-guest",
-      "dir": "guest-opencode",
-      "display_name": "pluginNames.guest-opencode",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "在客席设置里挂上 OpenCode，首席可以指挥它里面的会话。",
-      "path": "plugins/guest-opencode",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "pi-guest",
-      "dir": "guest-pi",
-      "display_name": "pluginNames.guest-pi",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "pi 编码 agent 的 ACP 适配器（pi ACP）",
-      "path": "plugins/guest-pi",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "poolside-guest",
-      "dir": "guest-poolside",
-      "display_name": "pluginNames.guest-poolside",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "Poolside 的编码 agent",
-      "path": "plugins/guest-poolside",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "qoder-guest",
-      "dir": "guest-qoder",
-      "display_name": "pluginNames.guest-qoder",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "在客席设置里挂上 Qoder，首席可以指挥它里面的会话。",
-      "path": "plugins/guest-qoder",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "qoder-cn-guest",
-      "dir": "guest-qoder-cn",
-      "display_name": "pluginNames.guest-qoder-cn",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "在客席设置里挂上 Qoder 中国版，首席可以指挥它里面的会话。",
-      "path": "plugins/guest-qoder-cn",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "qwen-guest",
-      "dir": "guest-qwen",
-      "display_name": "pluginNames.guest-qwen",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "阿里 Qwen 的终端编码 agent（Qwen Code）",
-      "path": "plugins/guest-qwen",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "sigit-guest",
-      "dir": "guest-sigit",
-      "display_name": "pluginNames.guest-sigit",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "本地优先的编码 agent（siGit Code）：全在本机跑，可选 on-device 推理",
-      "path": "plugins/guest-sigit",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "stakpak-guest",
-      "dir": "guest-stakpak",
-      "display_name": "pluginNames.guest-stakpak",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "Rust 写的开源 DevOps agent（Stakpak），主打企业级安全",
-      "path": "plugins/guest-stakpak",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "tabbit-guest",
-      "dir": "guest-tabbit",
-      "display_name": "pluginNames.guest-tabbit",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "在客席设置里挂上 Tabbit（纯 GUI 桌面/浏览器应用，待 cua-driver 接入）。",
-      "path": "plugins/guest-tabbit",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "vibe-guest",
-      "dir": "guest-vibe",
-      "display_name": "pluginNames.guest-vibe",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "Mistral 的开源编码助手（Mistral Vibe）",
-      "path": "plugins/guest-vibe",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "vscode-guest",
-      "dir": "guest-vscode",
-      "display_name": "pluginNames.guest-vscode",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "在客席设置里挂上 Visual Studio Code（支持 CLI 探测与桌面应用识别）。",
-      "path": "plugins/guest-vscode",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "vtcode-guest",
-      "dir": "guest-vtcode",
-      "display_name": "pluginNames.guest-vtcode",
-      "version": "1.0.0",
-      "kind": "guest-surface",
-      "category": "agents",
-      "collection": {
-        "id": "guest-surfaces",
-        "name": "pluginNames.collections.guest-surfaces",
-        "order": 40
-      },
-      "description": "开源的编码 agent（VT Code）：LLM 原生的代码理解 + shell 安全护栏",
-      "path": "plugins/guest-vtcode",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "fal",
-      "dir": "image-gen-fal",
-      "display_name": "pluginNames.image-gen-fal",
-      "version": "1.0.0",
-      "kind": "backend",
-      "category": "media",
-      "collection": {
-        "id": "media-gen",
-        "name": "pluginNames.collections.media-gen",
-        "order": 30
-      },
-      "description": "用 FAL.ai 生成图片，支持多种主流出图模型。",
-      "path": "plugins/image-gen-fal",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "krea",
-      "dir": "image-gen-krea",
-      "display_name": "pluginNames.image-gen-krea",
-      "version": "1.1.0",
-      "kind": "backend",
-      "category": "media",
-      "collection": {
-        "id": "media-gen",
-        "name": "pluginNames.collections.media-gen",
-        "order": 30
-      },
-      "description": "用 Krea 生成图片，含多档画质与速度的模型。",
-      "path": "plugins/image-gen-krea",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "openai",
-      "dir": "image-gen-openai",
-      "display_name": "pluginNames.image-gen-openai",
-      "version": "1.0.0",
-      "kind": "backend",
-      "category": "media",
-      "collection": {
-        "id": "media-gen",
-        "name": "pluginNames.collections.media-gen",
-        "order": 30
-      },
-      "description": "用 OpenAI 生成图片，成品自动存到本机。",
-      "path": "plugins/image-gen-openai",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "openai-codex",
-      "dir": "image-gen-openai-codex",
-      "display_name": "pluginNames.image-gen-openai-codex",
-      "version": "1.0.0",
-      "kind": "backend",
-      "category": "media",
-      "collection": {
-        "id": "media-gen",
-        "name": "pluginNames.collections.media-gen",
-        "order": 30
-      },
-      "description": "用 ChatGPT 账号生成图片，登录一次即可。",
-      "path": "plugins/image-gen-openai-codex",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "openrouter",
-      "dir": "image-gen-openrouter",
-      "display_name": "pluginNames.image-gen-openrouter",
-      "version": "1.0.0",
-      "kind": "backend",
-      "category": "media",
-      "collection": {
-        "id": "media-gen",
-        "name": "pluginNames.collections.media-gen",
-        "order": 30
-      },
-      "description": "通过 OpenRouter 生成图片，支持以图生图。",
-      "path": "plugins/image-gen-openrouter",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "xai",
-      "dir": "image-gen-xai",
-      "display_name": "pluginNames.image-gen-xai",
-      "version": "1.0.0",
-      "kind": "backend",
-      "category": "media",
-      "collection": {
-        "id": "media-gen",
-        "name": "pluginNames.collections.media-gen",
-        "order": 30
-      },
-      "description": "用 xAI 生成图片，文字描述直接出图。",
-      "path": "plugins/image-gen-xai",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "kanban",
-      "dir": "kanban",
-      "display_name": "pluginNames.kanban",
-      "version": "1.0.0",
-      "kind": "standalone",
-      "category": "productivity",
+      "name": "browser",
+      "dir": "browser",
+      "key": "browser",
+      "display_name": "pluginNames.browser",
+      "version": "0.1.0",
+      "kind": "ui",
+      "category": "workspace",
       "collection": null,
-      "description": "多智能体协作看板——支持拖拽卡片、查看评论线程和追踪运行记录。",
-      "path": "plugins/kanban",
-      "repo": "deyu-deng/Plobi-Plugins"
+      "description": "pluginDescriptions.browser",
+      "path": "plugins/browser",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi",
+      "toolsets": [
+        {
+          "key": "browser",
+          "label": "浏览器",
+          "description": "内置浏览器导航与页面交互工具。"
+        }
+      ]
+    },
+    {
+      "name": "browser-browser-use",
+      "dir": "browser-browser-use",
+      "key": "browser-browser-use",
+      "display_name": "pluginNames.browser-browser-use",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "workspace",
+      "collection": {
+        "id": "browsers",
+        "name": "云浏览器",
+        "order": 35
+      },
+      "description": "Browser Use 云浏览器，让助手在云端开网页干活。",
+      "path": "plugins/browser-browser-use",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "browser-browserbase",
+      "dir": "browser-browserbase",
+      "key": "browser-browserbase",
+      "display_name": "pluginNames.browser-browserbase",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "workspace",
+      "collection": {
+        "id": "browsers",
+        "name": "云浏览器",
+        "order": 35
+      },
+      "description": "Browserbase 云浏览器，支持隐身会话与代理。",
+      "path": "plugins/browser-browserbase",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "browser-firecrawl",
+      "dir": "browser-firecrawl",
+      "key": "browser-firecrawl",
+      "display_name": "pluginNames.browser-firecrawl",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "workspace",
+      "collection": {
+        "id": "browsers",
+        "name": "云浏览器",
+        "order": 35
+      },
+      "description": "Firecrawl 云浏览器，用于网页交互与抓取。",
+      "path": "plugins/browser-firecrawl",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
     },
     {
       "name": "byterover",
       "dir": "memory-byterover",
+      "key": "memory-byterover",
       "display_name": "pluginNames.memory-byterover",
-      "version": "1.0.0",
+      "version": "0.1.0",
       "kind": "backend",
       "category": "knowledge",
       "collection": {
@@ -1101,157 +471,564 @@
       },
       "description": "把长期知识整理成可分层检索的知识树。",
       "path": "plugins/memory-byterover",
-      "repo": "deyu-deng/Plobi-Plugins"
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
     },
     {
-      "name": "hindsight",
-      "dir": "memory-hindsight",
-      "display_name": "pluginNames.memory-hindsight",
-      "version": "1.0.0",
-      "kind": "backend",
-      "category": "knowledge",
-      "collection": {
-        "id": "memory",
-        "name": "pluginNames.collections.memory",
-        "order": 10
-      },
-      "description": "长期记忆：按知识图谱组织，并做多路召回。",
-      "path": "plugins/memory-hindsight",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "holographic",
-      "dir": "memory-holographic",
-      "display_name": "pluginNames.memory-holographic",
-      "version": "0.1.0",
-      "kind": "backend",
-      "category": "knowledge",
-      "collection": {
-        "id": "memory",
-        "name": "pluginNames.collections.memory",
-        "order": 10
-      },
-      "description": "本地记事实的小库，按可信度排序后检索。",
-      "path": "plugins/memory-holographic",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "honcho",
-      "dir": "memory-honcho",
-      "display_name": "pluginNames.memory-honcho",
-      "version": "1.0.0",
-      "kind": "backend",
-      "category": "knowledge",
-      "collection": {
-        "id": "memory",
-        "name": "pluginNames.collections.memory",
-        "order": 10
-      },
-      "description": "跨会话记住你的偏好，越用越懂你。",
-      "path": "plugins/memory-honcho",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "mem0",
-      "dir": "memory-mem0",
-      "display_name": "pluginNames.memory-mem0",
-      "version": "1.3.0",
-      "kind": "backend",
-      "category": "knowledge",
-      "collection": {
-        "id": "memory",
-        "name": "pluginNames.collections.memory",
-        "order": 10
-      },
-      "description": "自动从对话里抽取事实存成记忆，重复的合并。",
-      "path": "plugins/memory-mem0",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "openviking",
-      "dir": "memory-openviking",
-      "display_name": "pluginNames.memory-openviking",
-      "version": "2.0.0",
-      "kind": "backend",
-      "category": "knowledge",
-      "collection": {
-        "id": "memory",
-        "name": "pluginNames.collections.memory",
-        "order": 10
-      },
-      "description": "按会话管理的记忆库，可像翻目录一样浏览。",
-      "path": "plugins/memory-openviking",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "retaindb",
-      "dir": "memory-retaindb",
-      "display_name": "pluginNames.memory-retaindb",
-      "version": "1.0.0",
-      "kind": "backend",
-      "category": "knowledge",
-      "collection": {
-        "id": "memory",
-        "name": "pluginNames.collections.memory",
-        "order": 10
-      },
-      "description": "云端记忆服务，分门别类存取并混合检索。",
-      "path": "plugins/memory-retaindb",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "supermemory",
-      "dir": "memory-supermemory",
-      "display_name": "pluginNames.memory-supermemory",
-      "version": "1.0.1",
-      "kind": "backend",
-      "category": "knowledge",
-      "collection": {
-        "id": "memory",
-        "name": "pluginNames.collections.memory",
-        "order": 10
-      },
-      "description": "长期记住你的画像，需要时召回相关片段。",
-      "path": "plugins/memory-supermemory",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "langfuse",
-      "dir": "observability-langfuse",
-      "display_name": "pluginNames.observability-langfuse",
-      "version": "1.0.0",
-      "kind": "backend",
-      "category": "core",
-      "collection": {
-        "id": "observability",
-        "name": "pluginNames.collections.observability",
-        "order": 20
-      },
-      "description": "把对话与工具调用记到 Langfuse，便于回看排查。",
-      "path": "plugins/observability-langfuse",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "nemo_relay",
-      "dir": "observability-nemo-relay",
-      "display_name": "pluginNames.observability-nemo-relay",
+      "name": "chronos",
+      "dir": "cron-chronos",
+      "key": "cron-chronos",
+      "display_name": "pluginNames.cron-chronos",
       "version": "0.1.0",
       "kind": "backend",
       "category": "core",
+      "collection": null,
+      "description": "pluginDescriptions.cron-chronos",
+      "path": "plugins/cron-chronos",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "claude-guest",
+      "dir": "guest-claude",
+      "key": "guest-claude",
+      "display_name": "pluginNames.guest-claude",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
       "collection": {
-        "id": "observability",
-        "name": "pluginNames.collections.observability",
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "Anthropic 的 Claude 编码 agent，这一行是它的 ACP 包装",
+      "path": "plugins/guest-claude",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "cline-acp-provider",
+      "dir": "provider-cline-acp",
+      "key": "provider-cline-acp",
+      "display_name": "pluginNames.provider-cline-acp",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-subscriptions",
+        "name": "pluginNames.collections.provider-subscriptions",
+        "order": 30
+      },
+      "description": "pluginDescriptions.provider-cline-acp",
+      "path": "plugins/provider-cline-acp",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "cline-guest",
+      "dir": "guest-cline",
+      "key": "guest-cline",
+      "display_name": "pluginNames.guest-cline",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "在客席设置里挂上 Cline，首席可以指挥它里面的会话。",
+      "path": "plugins/guest-cline",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "clinepass-provider",
+      "dir": "provider-clinepass",
+      "key": "provider-clinepass",
+      "display_name": "pluginNames.provider-clinepass",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-subscriptions",
+        "name": "pluginNames.collections.provider-subscriptions",
+        "order": 30
+      },
+      "description": "pluginDescriptions.provider-clinepass",
+      "path": "plugins/provider-clinepass",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "codebuddy-guest",
+      "dir": "guest-codebuddy",
+      "key": "guest-codebuddy",
+      "display_name": "pluginNames.guest-codebuddy",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "在客席设置里挂上 CodeBuddy，首席可以指挥它里面的会话。",
+      "path": "plugins/guest-codebuddy",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "codex-guest",
+      "dir": "guest-codex",
+      "key": "guest-codex",
+      "display_name": "pluginNames.guest-codex",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "OpenAI 的终端编码 agent（Codex），这一行是它的 ACP 适配器",
+      "path": "plugins/guest-codex",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "commandcode-provider",
+      "dir": "provider-commandcode",
+      "key": "provider-commandcode",
+      "display_name": "pluginNames.provider-commandcode",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
         "order": 20
       },
-      "description": "把运行数据上报 NeMo Relay，便于统一观测。",
-      "path": "plugins/observability-nemo-relay",
-      "repo": "deyu-deng/Plobi-Plugins"
+      "description": "pluginDescriptions.provider-commandcode",
+      "path": "plugins/provider-commandcode",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "copilot-acp-provider",
+      "dir": "provider-copilot-acp",
+      "key": "provider-copilot-acp",
+      "display_name": "pluginNames.provider-copilot-acp",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-subscriptions",
+        "name": "pluginNames.collections.provider-subscriptions",
+        "order": 30
+      },
+      "description": "pluginDescriptions.provider-copilot-acp",
+      "path": "plugins/provider-copilot-acp",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "copilot-guest",
+      "dir": "guest-copilot",
+      "key": "guest-copilot",
+      "display_name": "pluginNames.guest-copilot",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "在客席设置里挂上 GitHub Copilot CLI，首席可以指挥它里面的会话。",
+      "path": "plugins/guest-copilot",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "copilot-provider",
+      "dir": "provider-copilot",
+      "key": "provider-copilot",
+      "display_name": "pluginNames.provider-copilot",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-accounts",
+        "name": "pluginNames.collections.provider-accounts",
+        "order": 10
+      },
+      "description": "pluginDescriptions.provider-copilot",
+      "path": "plugins/provider-copilot",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "core",
+      "dir": "core",
+      "key": "core",
+      "display_name": "pluginNames.core",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "core",
+      "collection": null,
+      "description": "pluginDescriptions.core",
+      "path": "plugins/core",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "cortex-code-guest",
+      "dir": "guest-cortex-code",
+      "key": "guest-cortex-code",
+      "display_name": "pluginNames.guest-cortex-code",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "Snowflake 的编码 agent（Cortex Code）",
+      "path": "plugins/guest-cortex-code",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "corust-guest",
+      "dir": "guest-corust",
+      "key": "guest-corust",
+      "display_name": "pluginNames.guest-corust",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "Rust 方向的编码 agent（Corust），官方自称「老练的 Rust 搭档一起写」",
+      "path": "plugins/guest-corust",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "crow-cli-guest",
+      "dir": "guest-crow-cli",
+      "key": "guest-crow-cli",
+      "display_name": "pluginNames.guest-crow-cli",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "极简的 ACP 原生编码 agent（crow-cli）",
+      "path": "plugins/guest-crow-cli",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "crush-guest",
+      "dir": "guest-crush",
+      "key": "guest-crush",
+      "display_name": "pluginNames.guest-crush",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "Charm 的终端编码 agent（Crush），agentic coding 主打好看好用",
+      "path": "plugins/guest-crush",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "cua-driver",
+      "dir": "cua-driver",
+      "key": "cua-driver",
+      "display_name": "pluginNames.cua-driver",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "core",
+      "collection": null,
+      "description": "pluginDescriptions.cua-driver",
+      "path": "plugins/cua-driver",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi",
+      "toolsets": [
+        {
+          "key": "computer_use",
+          "label": "桌面控制",
+          "description": "基于 Cua-Driver 的后台桌面操作工具。"
+        }
+      ],
+      "skills": [
+        "skills"
+      ]
+    },
+    {
+      "name": "cua-driver-linux",
+      "dir": "cua-driver-linux",
+      "key": "cua-driver-linux",
+      "display_name": "pluginNames.cua-driver-linux",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "core",
+      "collection": null,
+      "description": "pluginDescriptions.cua-driver-linux",
+      "path": "plugins/cua-driver-linux",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi",
+      "toolsets": [
+        {
+          "key": "computer_use_linux",
+          "label": "Linux 桌面控制",
+          "description": "基于 Wayland/X11 与 CDP 的 Linux 桌面操作工具。"
+        }
+      ],
+      "skills": [
+        "skills"
+      ]
+    },
+    {
+      "name": "cua-driver-windows",
+      "dir": "cua-driver-windows",
+      "key": "cua-driver-windows",
+      "display_name": "pluginNames.cua-driver-windows",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "core",
+      "collection": null,
+      "description": "pluginDescriptions.cua-driver-windows",
+      "path": "plugins/cua-driver-windows",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi",
+      "toolsets": [
+        {
+          "key": "computer_use_windows",
+          "label": "Windows 桌面控制",
+          "description": "基于 UI Automation / pywinauto / CDP 的 Windows 桌面操作工具。"
+        }
+      ],
+      "skills": [
+        "skills"
+      ]
+    },
+    {
+      "name": "cursor-guest",
+      "dir": "guest-cursor",
+      "key": "guest-cursor",
+      "display_name": "pluginNames.guest-cursor",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "在客席设置里挂上 Cursor，首席可以指挥它里面的会话。",
+      "path": "plugins/guest-cursor",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "cursor-provider",
+      "dir": "provider-cursor",
+      "key": "provider-cursor",
+      "display_name": "pluginNames.provider-cursor",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-subscriptions",
+        "name": "pluginNames.collections.provider-subscriptions",
+        "order": 30
+      },
+      "description": "pluginDescriptions.provider-cursor",
+      "path": "plugins/provider-cursor",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "custom-provider",
+      "dir": "provider-custom",
+      "key": "provider-custom",
+      "display_name": "pluginNames.provider-custom",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-custom",
+      "path": "plugins/provider-custom",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "deepagents-guest",
+      "dir": "guest-deepagents",
+      "key": "guest-deepagents",
+      "display_name": "pluginNames.guest-deepagents",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "LangChain 出品的通用／编码 agent（DeepAgents），自带电池",
+      "path": "plugins/guest-deepagents",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "deepinfra-provider",
+      "dir": "provider-deepinfra",
+      "key": "provider-deepinfra",
+      "display_name": "pluginNames.provider-deepinfra",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-deepinfra",
+      "path": "plugins/provider-deepinfra",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "deepseek-provider",
+      "dir": "provider-deepseek",
+      "key": "provider-deepseek",
+      "display_name": "pluginNames.provider-deepseek",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-deepseek",
+      "path": "plugins/provider-deepseek",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "delegation-guard",
+      "dir": "delegation-guard",
+      "key": "delegation-guard",
+      "display_name": "pluginNames.delegation-guard",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "core",
+      "collection": null,
+      "description": "pluginDescriptions.delegation-guard",
+      "path": "plugins/delegation-guard",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "deveco-guest",
+      "dir": "guest-deveco",
+      "key": "guest-deveco",
+      "display_name": "pluginNames.guest-deveco",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "华为面向 HarmonyOS 开发场景的 AI Agent（DevEco Code）",
+      "path": "plugins/guest-deveco",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "devin-guest",
+      "dir": "guest-devin",
+      "key": "guest-devin",
+      "display_name": "pluginNames.guest-devin",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "Cognition 的编码 agent（Devin CLI）",
+      "path": "plugins/guest-devin",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "diary",
+      "dir": "diary",
+      "key": "diary",
+      "display_name": "pluginNames.diary",
+      "version": "0.1.0",
+      "kind": "ui",
+      "category": "productivity",
+      "collection": null,
+      "description": "pluginDescriptions.diary",
+      "path": "plugins/diary",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi",
+      "toolsets": [
+        {
+          "key": "diary",
+          "label": "日记",
+          "description": "读写日记（`diary_read` / `diary_write` / `diary_list` / `diary_append`）。"
+        }
+      ]
+    },
+    {
+      "name": "dimcode-guest",
+      "dir": "guest-dimcode",
+      "key": "guest-dimcode",
+      "display_name": "pluginNames.guest-dimcode",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "DimCode：把前沿模型接到手边来干编码活的 agent",
+      "path": "plugins/guest-dimcode",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
     },
     {
       "name": "dingtalk-platform",
       "dir": "platform-dingtalk",
+      "key": "platform-dingtalk",
       "display_name": "pluginNames.platform-dingtalk",
-      "version": "1.0.0",
+      "version": "0.1.0",
       "kind": "platform",
       "category": "comms",
       "collection": {
@@ -1261,315 +1038,13 @@
       },
       "description": "钉钉消息渠道适配器（支持默认主页频道与通知投递）。",
       "path": "plugins/platform-dingtalk",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "discord-platform",
-      "dir": "platform-discord",
-      "display_name": "pluginNames.platform-discord",
-      "version": "1.0.0",
-      "kind": "platform",
-      "category": "comms",
-      "collection": {
-        "id": "platforms",
-        "name": "pluginNames.collections.platforms",
-        "order": 20
-      },
-      "description": "Discord 消息渠道适配器（支持默认主页频道与通知投递）。",
-      "path": "plugins/platform-discord",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "email-platform",
-      "dir": "platform-email",
-      "display_name": "pluginNames.platform-email",
-      "version": "1.0.0",
-      "kind": "platform",
-      "category": "comms",
-      "collection": {
-        "id": "platforms",
-        "name": "pluginNames.collections.platforms",
-        "order": 20
-      },
-      "description": "邮件消息渠道适配器（支持定时任务与通知默认收件地址）。",
-      "path": "plugins/platform-email",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "feishu-platform",
-      "dir": "platform-feishu",
-      "display_name": "pluginNames.platform-feishu",
-      "version": "1.0.0",
-      "kind": "platform",
-      "category": "comms",
-      "collection": {
-        "id": "platforms",
-        "name": "pluginNames.collections.platforms",
-        "order": 20
-      },
-      "description": "飞书消息渠道适配器（支持默认主页频道与通知投递）。",
-      "path": "plugins/platform-feishu",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "google_chat-platform",
-      "dir": "platform-google-chat",
-      "display_name": "pluginNames.platform-google-chat",
-      "version": "1.0.0",
-      "kind": "platform",
-      "category": "comms",
-      "collection": {
-        "id": "platforms",
-        "name": "pluginNames.collections.platforms",
-        "order": 20
-      },
-      "description": "Google Chat 消息渠道适配器（支持默认空间与通知投递）。",
-      "path": "plugins/platform-google-chat",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "homeassistant-platform",
-      "dir": "platform-homeassistant",
-      "display_name": "pluginNames.platform-homeassistant",
-      "version": "1.0.0",
-      "kind": "platform",
-      "category": "comms",
-      "collection": {
-        "id": "platforms",
-        "name": "pluginNames.collections.platforms",
-        "order": 20
-      },
-      "description": "Home Assistant 智能家居渠道适配器（默认 http://homeassistant.local:8123）。",
-      "path": "plugins/platform-homeassistant",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "irc-platform",
-      "dir": "platform-irc",
-      "display_name": "pluginNames.platform-irc",
-      "version": "1.0.0",
-      "kind": "platform",
-      "category": "comms",
-      "collection": {
-        "id": "platforms",
-        "name": "pluginNames.collections.platforms",
-        "order": 20
-      },
-      "description": "IRC 消息渠道适配器（支持定时任务与通知频道投递）。",
-      "path": "plugins/platform-irc",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "line-platform",
-      "dir": "platform-line",
-      "display_name": "pluginNames.platform-line",
-      "version": "1.0.0",
-      "kind": "platform",
-      "category": "comms",
-      "collection": {
-        "id": "platforms",
-        "name": "pluginNames.collections.platforms",
-        "order": 20
-      },
-      "description": "LINE 消息渠道适配器（支持慢响应回退与 Push 投递）。",
-      "path": "plugins/platform-line",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "matrix-platform",
-      "dir": "platform-matrix",
-      "display_name": "pluginNames.platform-matrix",
-      "version": "1.0.0",
-      "kind": "platform",
-      "category": "comms",
-      "collection": {
-        "id": "platforms",
-        "name": "pluginNames.collections.platforms",
-        "order": 20
-      },
-      "description": "Matrix 消息渠道适配器（支持默认主页房间与通知投递）。",
-      "path": "plugins/platform-matrix",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "mattermost-platform",
-      "dir": "platform-mattermost",
-      "display_name": "pluginNames.platform-mattermost",
-      "version": "1.0.0",
-      "kind": "platform",
-      "category": "comms",
-      "collection": {
-        "id": "platforms",
-        "name": "pluginNames.collections.platforms",
-        "order": 20
-      },
-      "description": "Mattermost 消息渠道适配器（支持频道白名单响应）。",
-      "path": "plugins/platform-mattermost",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "ntfy-platform",
-      "dir": "platform-ntfy",
-      "display_name": "pluginNames.platform-ntfy",
-      "version": "1.0.0",
-      "kind": "platform",
-      "category": "comms",
-      "collection": {
-        "id": "platforms",
-        "name": "pluginNames.collections.platforms",
-        "order": 20
-      },
-      "description": "ntfy 推送渠道适配器（支持默认主题通知投递）。",
-      "path": "plugins/platform-ntfy",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "photon-platform",
-      "dir": "platform-photon",
-      "display_name": "pluginNames.platform-photon",
-      "version": "0.3.0",
-      "kind": "platform",
-      "category": "comms",
-      "collection": {
-        "id": "platforms",
-        "name": "pluginNames.collections.platforms",
-        "order": 20
-      },
-      "description": "Photon 消息渠道适配器（支持表情回应状态反馈与指令路由）。",
-      "path": "plugins/platform-photon",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "raft-platform",
-      "dir": "platform-raft",
-      "display_name": "pluginNames.platform-raft",
-      "version": "1.0.0",
-      "kind": "platform",
-      "category": "comms",
-      "collection": {
-        "id": "platforms",
-        "name": "pluginNames.collections.platforms",
-        "order": 20
-      },
-      "description": "Raft 消息渠道适配器（设置代理配置标识后自动启用）。",
-      "path": "plugins/platform-raft",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "simplex-platform",
-      "dir": "platform-simplex",
-      "display_name": "pluginNames.platform-simplex",
-      "version": "1.1.0",
-      "kind": "platform",
-      "category": "comms",
-      "collection": {
-        "id": "platforms",
-        "name": "pluginNames.collections.platforms",
-        "order": 20
-      },
-      "description": "SimpleX 隐私消息渠道适配器。",
-      "path": "plugins/platform-simplex",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "slack-platform",
-      "dir": "platform-slack",
-      "display_name": "pluginNames.platform-slack",
-      "version": "1.0.0",
-      "kind": "platform",
-      "category": "comms",
-      "collection": {
-        "id": "platforms",
-        "name": "pluginNames.collections.platforms",
-        "order": 20
-      },
-      "description": "Slack 消息渠道适配器（支持默认主页频道与通知投递）。",
-      "path": "plugins/platform-slack",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "sms-platform",
-      "dir": "platform-sms",
-      "display_name": "pluginNames.platform-sms",
-      "version": "1.0.0",
-      "kind": "platform",
-      "category": "comms",
-      "collection": {
-        "id": "platforms",
-        "name": "pluginNames.collections.platforms",
-        "order": 20
-      },
-      "description": "短信消息渠道适配器（支持定时任务与通知默认号码）。",
-      "path": "plugins/platform-sms",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "teams-platform",
-      "dir": "platform-teams",
-      "display_name": "pluginNames.platform-teams",
-      "version": "1.0.0",
-      "kind": "platform",
-      "category": "comms",
-      "collection": {
-        "id": "platforms",
-        "name": "pluginNames.collections.platforms",
-        "order": 20
-      },
-      "description": "Microsoft Teams 消息渠道适配器（支持默认主页频道与通知投递）。",
-      "path": "plugins/platform-teams",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "telegram-platform",
-      "dir": "platform-telegram",
-      "display_name": "pluginNames.platform-telegram",
-      "version": "1.0.0",
-      "kind": "platform",
-      "category": "comms",
-      "collection": {
-        "id": "platforms",
-        "name": "pluginNames.collections.platforms",
-        "order": 20
-      },
-      "description": "Telegram 消息渠道适配器（支持默认主页频道与通知投递）。",
-      "path": "plugins/platform-telegram",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "wecom-platform",
-      "dir": "platform-wecom",
-      "display_name": "pluginNames.platform-wecom",
-      "version": "1.0.0",
-      "kind": "platform",
-      "category": "comms",
-      "collection": {
-        "id": "platforms",
-        "name": "pluginNames.collections.platforms",
-        "order": 20
-      },
-      "description": "企业微信消息渠道适配器（支持回调消息加解密配置）。",
-      "path": "plugins/platform-wecom",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "whatsapp-platform",
-      "dir": "platform-whatsapp",
-      "display_name": "pluginNames.platform-whatsapp",
-      "version": "1.0.0",
-      "kind": "platform",
-      "category": "comms",
-      "collection": {
-        "id": "platforms",
-        "name": "pluginNames.collections.platforms",
-        "order": 20
-      },
-      "description": "WhatsApp 消息渠道适配器（支持默认主页频道与通知投递）。",
-      "path": "plugins/platform-whatsapp",
-      "repo": "deyu-deng/Plobi-Plugins"
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
     },
     {
       "name": "dingtalk-source",
       "dir": "source-dingtalk",
+      "key": "source-dingtalk",
       "display_name": "pluginNames.source-dingtalk",
       "version": "0.1.0",
       "kind": "backend",
@@ -1581,11 +1056,176 @@
       },
       "description": "读取本机钉钉消息与日程，按需同步到统一信源池。",
       "path": "plugins/source-dingtalk",
-      "repo": "deyu-deng/Plobi-Plugins"
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi",
+      "toolsets": [
+        {
+          "key": "dingtalk-source",
+          "label": "钉钉信源",
+          "description": "Manage DingTalk group allowlist and trigger collection into the unified Plobi source pool.（`dingtalk_status` / `dingtalk_conversations` / `dingtalk_collect`）"
+        }
+      ],
+      "skills": [
+        "skills"
+      ]
+    },
+    {
+      "name": "dirac-guest",
+      "dir": "guest-dirac",
+      "key": "guest-dirac",
+      "display_name": "pluginNames.guest-dirac",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "Dirac：靠 hash 锚定的并行编辑与 AST 索引压 API 成本、提速（官方称省一半以上）",
+      "path": "plugins/guest-dirac",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "discord-platform",
+      "dir": "platform-discord",
+      "key": "platform-discord",
+      "display_name": "pluginNames.platform-discord",
+      "version": "0.1.0",
+      "kind": "platform",
+      "category": "comms",
+      "collection": {
+        "id": "platforms",
+        "name": "pluginNames.collections.platforms",
+        "order": 20
+      },
+      "description": "Discord 消息渠道适配器（支持默认主页频道与通知投递）。",
+      "path": "plugins/platform-discord",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "disk-cleanup",
+      "dir": "disk-cleanup",
+      "key": "disk-cleanup",
+      "display_name": "pluginNames.disk-cleanup",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "core",
+      "collection": null,
+      "description": "pluginDescriptions.disk-cleanup",
+      "path": "plugins/disk-cleanup",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "dossier",
+      "dir": "dossier",
+      "key": "dossier",
+      "display_name": "pluginNames.dossier",
+      "version": "0.1.0",
+      "kind": "ui",
+      "category": "knowledge",
+      "collection": null,
+      "description": "pluginDescriptions.dossier",
+      "path": "plugins/dossier",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi",
+      "toolsets": [
+        {
+          "key": "dossier",
+          "label": "档案",
+          "description": "读写 Agent 档案（`dossier_read` / `dossier_write` / `dossier_list` / `dossier_task_toggle` / `dossier_stage_update`）。"
+        }
+      ]
+    },
+    {
+      "name": "doubao-guest",
+      "dir": "guest-doubao",
+      "key": "guest-doubao",
+      "display_name": "pluginNames.guest-doubao",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "在客席设置里挂上豆包（纯 GUI 桌面应用，待 cua-driver 接入）。",
+      "path": "plugins/guest-doubao",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "drain",
+      "dir": "auth-drain",
+      "key": "auth-drain",
+      "display_name": "pluginNames.auth-drain",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "core",
+      "collection": null,
+      "description": "pluginDescriptions.auth-drain",
+      "path": "plugins/auth-drain",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "droid-guest",
+      "dir": "guest-droid",
+      "key": "guest-droid",
+      "display_name": "pluginNames.guest-droid",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "Factory 的 AI 编码 agent（Factory Droid）",
+      "path": "plugins/guest-droid",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "egress-driver",
+      "dir": "egress-driver",
+      "key": "egress-driver",
+      "display_name": "pluginNames.egress-driver",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "core",
+      "collection": null,
+      "description": "pluginDescriptions.egress-driver",
+      "path": "plugins/egress-driver",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "email-platform",
+      "dir": "platform-email",
+      "key": "platform-email",
+      "display_name": "pluginNames.platform-email",
+      "version": "0.1.0",
+      "kind": "platform",
+      "category": "comms",
+      "collection": {
+        "id": "platforms",
+        "name": "pluginNames.collections.platforms",
+        "order": 20
+      },
+      "description": "邮件消息渠道适配器（支持定时任务与通知默认收件地址）。",
+      "path": "plugins/platform-email",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
     },
     {
       "name": "email_163-source",
       "dir": "source-email-163",
+      "key": "source-email-163",
       "display_name": "pluginNames.source-email-163",
       "version": "0.1.0",
       "kind": "backend",
@@ -1597,11 +1237,23 @@
       },
       "description": "通过 IMAP 协议拉取网易 163 邮箱邮件。",
       "path": "plugins/source-email-163",
-      "repo": "deyu-deng/Plobi-Plugins"
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi",
+      "toolsets": [
+        {
+          "key": "email_163-source",
+          "label": "163 邮箱",
+          "description": "Check status and collect NetEase 163 Mail messages via IMAP into the unified Plobi source pool.（`email_163_status` / `email_163_collect`）"
+        }
+      ],
+      "skills": [
+        "skills"
+      ]
     },
     {
       "name": "email_gmail-source",
       "dir": "source-email-gmail",
+      "key": "source-email-gmail",
       "display_name": "pluginNames.source-email-gmail",
       "version": "0.1.0",
       "kind": "backend",
@@ -1613,11 +1265,23 @@
       },
       "description": "通过 IMAP 协议拉取 Gmail 邮箱邮件。",
       "path": "plugins/source-email-gmail",
-      "repo": "deyu-deng/Plobi-Plugins"
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi",
+      "toolsets": [
+        {
+          "key": "email_gmail-source",
+          "label": "Gmail 邮箱",
+          "description": "Check status and collect Gmail messages via IMAP into the unified Plobi source pool.（`email_gmail_status` / `email_gmail_collect`）"
+        }
+      ],
+      "skills": [
+        "skills"
+      ]
     },
     {
       "name": "email_imap-source",
       "dir": "source-email-imap",
+      "key": "source-email-imap",
       "display_name": "pluginNames.source-email-imap",
       "version": "0.1.0",
       "kind": "backend",
@@ -1629,11 +1293,23 @@
       },
       "description": "通过自定义 IMAP 服务器拉取任意邮箱邮件。",
       "path": "plugins/source-email-imap",
-      "repo": "deyu-deng/Plobi-Plugins"
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi",
+      "toolsets": [
+        {
+          "key": "email_imap-source",
+          "label": "IMAP 邮箱",
+          "description": "Check status and collect custom IMAP mailbox messages into the unified Plobi source pool.（`email_imap_status` / `email_imap_collect`）"
+        }
+      ],
+      "skills": [
+        "skills"
+      ]
     },
     {
       "name": "email_outlook-source",
       "dir": "source-email-outlook",
+      "key": "source-email-outlook",
       "display_name": "pluginNames.source-email-outlook",
       "version": "0.1.0",
       "kind": "backend",
@@ -1645,11 +1321,23 @@
       },
       "description": "通过 IMAP 协议拉取 Outlook / Microsoft 365 邮件。",
       "path": "plugins/source-email-outlook",
-      "repo": "deyu-deng/Plobi-Plugins"
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi",
+      "toolsets": [
+        {
+          "key": "email_outlook-source",
+          "label": "Outlook 邮箱",
+          "description": "Check status and collect Outlook / Microsoft 365 messages via IMAP into the unified Plobi source pool.（`email_outlook_status` / `email_outlook_collect`）"
+        }
+      ],
+      "skills": [
+        "skills"
+      ]
     },
     {
       "name": "email_qq-source",
       "dir": "source-email-qq",
+      "key": "source-email-qq",
       "display_name": "pluginNames.source-email-qq",
       "version": "0.1.0",
       "kind": "backend",
@@ -1661,11 +1349,936 @@
       },
       "description": "通过 IMAP 协议拉取 QQ 邮箱邮件。",
       "path": "plugins/source-email-qq",
-      "repo": "deyu-deng/Plobi-Plugins"
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi",
+      "toolsets": [
+        {
+          "key": "email_qq-source",
+          "label": "QQ 邮箱",
+          "description": "Check status and collect QQ Mail messages via IMAP into the unified Plobi source pool.（`email_qq_status` / `email_qq_collect`）"
+        }
+      ],
+      "skills": [
+        "skills"
+      ]
+    },
+    {
+      "name": "fal",
+      "dir": "image-gen-fal",
+      "key": "image-gen-fal",
+      "display_name": "pluginNames.image-gen-fal",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "media",
+      "collection": {
+        "id": "media-gen",
+        "name": "pluginNames.collections.media-gen",
+        "order": 30
+      },
+      "description": "用 FAL.ai 生成图片，支持多种主流出图模型。",
+      "path": "plugins/image-gen-fal",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "fast-agent-guest",
+      "dir": "guest-fast-agent",
+      "key": "guest-fast-agent",
+      "display_name": "pluginNames.guest-fast-agent",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "MCP 优先的 agent 框架（fast-agent），这一行是它的 ACP 入口",
+      "path": "plugins/guest-fast-agent",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "feishu-platform",
+      "dir": "platform-feishu",
+      "key": "platform-feishu",
+      "display_name": "pluginNames.platform-feishu",
+      "version": "0.1.0",
+      "kind": "platform",
+      "category": "comms",
+      "collection": {
+        "id": "platforms",
+        "name": "pluginNames.collections.platforms",
+        "order": 20
+      },
+      "description": "飞书消息渠道适配器（支持默认主页频道与通知投递）。",
+      "path": "plugins/platform-feishu",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "file-handler-blender",
+      "dir": "file-handler-blender",
+      "key": "file-handler-blender",
+      "display_name": "pluginNames.file-handler-blender",
+      "version": "0.1.0",
+      "kind": "ui",
+      "category": "workspace",
+      "collection": {
+        "id": "file-handlers",
+        "name": "pluginNames.collections.file-handlers",
+        "order": 26
+      },
+      "description": "pluginDescriptions.file-handler-blender",
+      "path": "plugins/file-handler-blender",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "file-handler-cad",
+      "dir": "file-handler-cad",
+      "key": "file-handler-cad",
+      "display_name": "pluginNames.file-handler-cad",
+      "version": "0.1.0",
+      "kind": "ui",
+      "category": "workspace",
+      "collection": {
+        "id": "file-handlers",
+        "name": "pluginNames.collections.file-handlers",
+        "order": 25
+      },
+      "description": "pluginDescriptions.file-handler-cad",
+      "path": "plugins/file-handler-cad",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "file-handler-model-3d",
+      "dir": "file-handler-model-3d",
+      "key": "file-handler-model-3d",
+      "display_name": "pluginNames.file-handler-model-3d",
+      "version": "0.1.0",
+      "kind": "ui",
+      "category": "workspace",
+      "collection": {
+        "id": "file-handlers",
+        "name": "pluginNames.collections.file-handlers",
+        "order": 25
+      },
+      "description": "pluginDescriptions.file-handler-model-3d",
+      "path": "plugins/file-handler-model-3d",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "file-handler-notebook-archive",
+      "dir": "file-handler-notebook-archive",
+      "key": "file-handler-notebook-archive",
+      "display_name": "pluginNames.file-handler-notebook-archive",
+      "version": "0.1.0",
+      "kind": "ui",
+      "category": "workspace",
+      "collection": {
+        "id": "file-handlers",
+        "name": "pluginNames.collections.file-handlers",
+        "order": 25
+      },
+      "description": "pluginDescriptions.file-handler-notebook-archive",
+      "path": "plugins/file-handler-notebook-archive",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "file-handler-pdf",
+      "dir": "file-handler-pdf",
+      "key": "file-handler-pdf",
+      "display_name": "pluginNames.file-handler-pdf",
+      "version": "0.1.0",
+      "kind": "ui",
+      "category": "workspace",
+      "collection": {
+        "id": "file-handlers",
+        "name": "pluginNames.collections.file-handlers",
+        "order": 25
+      },
+      "description": "pluginDescriptions.file-handler-pdf",
+      "path": "plugins/file-handler-pdf",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "file-handler-video",
+      "dir": "file-handler-video",
+      "key": "file-handler-video",
+      "display_name": "pluginNames.file-handler-video",
+      "version": "0.1.0",
+      "kind": "hybrid",
+      "category": "workspace",
+      "collection": {
+        "id": "file-handlers",
+        "name": "pluginNames.collections.file-handlers",
+        "order": 28
+      },
+      "description": "pluginDescriptions.file-handler-video",
+      "path": "plugins/file-handler-video",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "fireworks-provider",
+      "dir": "provider-fireworks",
+      "key": "provider-fireworks",
+      "display_name": "pluginNames.provider-fireworks",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-fireworks",
+      "path": "plugins/provider-fireworks",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Alex Jestin Taylor (@alex-fireworks) + Plobi Agent"
+    },
+    {
+      "name": "gemini-acp-provider",
+      "dir": "provider-gemini-acp",
+      "key": "provider-gemini-acp",
+      "display_name": "pluginNames.provider-gemini-acp",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-subscriptions",
+        "name": "pluginNames.collections.provider-subscriptions",
+        "order": 30
+      },
+      "description": "pluginDescriptions.provider-gemini-acp",
+      "path": "plugins/provider-gemini-acp",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "gemini-guest",
+      "dir": "guest-gemini",
+      "key": "guest-gemini",
+      "display_name": "pluginNames.guest-gemini",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "Google Gemini 统一客席入口（保留 gemini-cli 供 API Key / 企业版 / Vertex AI 使用；个人与 Pro/Ultra 账号建议同时启用 guest-agy 走 Antigravity CLI，并声明 gemini-api、Gemini Notebook、Stitch、Jules、gwscli 等官方配套 CLI/MCP，仅对无官方接口的消费端侧边栏保留 GUI 兜底）。",
+      "path": "plugins/guest-gemini",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "gemini-provider",
+      "dir": "provider-gemini",
+      "key": "provider-gemini",
+      "display_name": "pluginNames.provider-gemini",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-gemini",
+      "path": "plugins/provider-gemini",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "glm-guest",
+      "dir": "guest-glm",
+      "key": "guest-glm",
+      "display_name": "pluginNames.guest-glm",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "智谱 GLM 编码套餐驱动的 ACP agent（GLM Agent）",
+      "path": "plugins/guest-glm",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "gmi-provider",
+      "dir": "provider-gmi",
+      "key": "provider-gmi",
+      "display_name": "pluginNames.provider-gmi",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-gmi",
+      "path": "plugins/provider-gmi",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "google_chat-platform",
+      "dir": "platform-google-chat",
+      "key": "platform-google-chat",
+      "display_name": "pluginNames.platform-google-chat",
+      "version": "0.1.0",
+      "kind": "platform",
+      "category": "comms",
+      "collection": {
+        "id": "platforms",
+        "name": "pluginNames.collections.platforms",
+        "order": 20
+      },
+      "description": "Google Chat 消息渠道适配器（支持默认空间与通知投递）。",
+      "path": "plugins/platform-google-chat",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Ramón Fernández"
+    },
+    {
+      "name": "google_meet",
+      "dir": "google_meet",
+      "key": "google_meet",
+      "display_name": "pluginNames.google_meet",
+      "version": "0.1.0",
+      "kind": "standalone",
+      "category": "comms",
+      "collection": null,
+      "description": "让助手进 Google Meet 开会，实时转写并代你发言。",
+      "path": "plugins/google_meet",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "goose-guest",
+      "dir": "guest-goose",
+      "key": "guest-goose",
+      "display_name": "pluginNames.guest-goose",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "本地可扩展的开源工程 agent（goose），在机器上自己跑活",
+      "path": "plugins/guest-goose",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "grok-guest",
+      "dir": "guest-grok",
+      "key": "guest-grok",
+      "display_name": "pluginNames.guest-grok",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "xAI 的编码 agent 与命令行（Grok Build）",
+      "path": "plugins/guest-grok",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "groq-provider",
+      "dir": "provider-groq",
+      "key": "provider-groq",
+      "display_name": "pluginNames.provider-groq",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-groq",
+      "path": "plugins/provider-groq",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "harn-guest",
+      "dir": "guest-harn",
+      "key": "guest-harn",
+      "display_name": "pluginNames.guest-harn",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "把 .harn 写的 agent 流水线当原生 ACP 编码 agent 跑（Harn）",
+      "path": "plugins/guest-harn",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "hello",
+      "dir": "hello",
+      "key": "hello",
+      "display_name": "pluginNames.hello",
+      "version": "0.1.0",
+      "kind": "ui",
+      "category": "core",
+      "collection": null,
+      "description": "pluginDescriptions.hello",
+      "path": "plugins/hello",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "hindsight",
+      "dir": "memory-hindsight",
+      "key": "memory-hindsight",
+      "display_name": "pluginNames.memory-hindsight",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "knowledge",
+      "collection": {
+        "id": "memory",
+        "name": "pluginNames.collections.memory",
+        "order": 10
+      },
+      "description": "长期记忆：按知识图谱组织，并做多路召回。",
+      "path": "plugins/memory-hindsight",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "holographic",
+      "dir": "memory-holographic",
+      "key": "memory-holographic",
+      "display_name": "pluginNames.memory-holographic",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "knowledge",
+      "collection": {
+        "id": "memory",
+        "name": "pluginNames.collections.memory",
+        "order": 10
+      },
+      "description": "本地记事实的小库，按可信度排序后检索。",
+      "path": "plugins/memory-holographic",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "homeassistant-platform",
+      "dir": "platform-homeassistant",
+      "key": "platform-homeassistant",
+      "display_name": "pluginNames.platform-homeassistant",
+      "version": "0.1.0",
+      "kind": "platform",
+      "category": "comms",
+      "collection": {
+        "id": "platforms",
+        "name": "pluginNames.collections.platforms",
+        "order": 20
+      },
+      "description": "Home Assistant 智能家居渠道适配器（默认 http://homeassistant.local:8123）。",
+      "path": "plugins/platform-homeassistant",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "honcho",
+      "dir": "memory-honcho",
+      "key": "memory-honcho",
+      "display_name": "pluginNames.memory-honcho",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "knowledge",
+      "collection": {
+        "id": "memory",
+        "name": "pluginNames.collections.memory",
+        "order": 10
+      },
+      "description": "跨会话记住你的偏好，越用越懂你。",
+      "path": "plugins/memory-honcho",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "huggingface-provider",
+      "dir": "provider-huggingface",
+      "key": "provider-huggingface",
+      "display_name": "pluginNames.provider-huggingface",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-huggingface",
+      "path": "plugins/provider-huggingface",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "iflow-guest",
+      "dir": "guest-iflow",
+      "key": "guest-iflow",
+      "display_name": "pluginNames.guest-iflow",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "心流（iFlow）的终端编码 CLI：读仓库、做编码活、串工作流自动化",
+      "path": "plugins/guest-iflow",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "irc-platform",
+      "dir": "platform-irc",
+      "key": "platform-irc",
+      "display_name": "pluginNames.platform-irc",
+      "version": "0.1.0",
+      "kind": "platform",
+      "category": "comms",
+      "collection": {
+        "id": "platforms",
+        "name": "pluginNames.collections.platforms",
+        "order": 20
+      },
+      "description": "IRC 消息渠道适配器（支持定时任务与通知频道投递）。",
+      "path": "plugins/platform-irc",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "junie-guest",
+      "dir": "guest-junie",
+      "key": "guest-junie",
+      "display_name": "pluginNames.guest-junie",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "JetBrains 的 AI 编码 agent（Junie）",
+      "path": "plugins/guest-junie",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "kanban",
+      "dir": "kanban",
+      "key": "kanban",
+      "display_name": "pluginNames.kanban",
+      "version": "0.1.0",
+      "kind": "standalone",
+      "category": "productivity",
+      "collection": null,
+      "description": "多智能体协作看板——支持拖拽卡片、查看评论线程和追踪运行记录。",
+      "path": "plugins/kanban",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi",
+      "toolsets": [
+        {
+          "key": "kanban",
+          "label": "看板",
+          "description": "多 Agent 协作任务看板工具。"
+        }
+      ]
+    },
+    {
+      "name": "kilo-guest",
+      "dir": "guest-kilo",
+      "key": "guest-kilo",
+      "display_name": "pluginNames.guest-kilo",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "在客席设置里挂上 Kilo Code，首席可以指挥它里面的会话。",
+      "path": "plugins/guest-kilo",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "kilocode-provider",
+      "dir": "provider-kilocode",
+      "key": "provider-kilocode",
+      "display_name": "pluginNames.provider-kilocode",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-kilocode",
+      "path": "plugins/provider-kilocode",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "kimchi-guest",
+      "dir": "guest-kimchi",
+      "key": "guest-kimchi",
+      "display_name": "pluginNames.guest-kimchi",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "多模型编排的编码 agent（Kimchi）",
+      "path": "plugins/guest-kimchi",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "kimi-code-guest",
+      "dir": "guest-kimi-code",
+      "key": "guest-kimi-code",
+      "display_name": "pluginNames.guest-kimi-code",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "月之暗面新一代编码 agent（Kimi Code）",
+      "path": "plugins/guest-kimi-code",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "kimi-coding-provider",
+      "dir": "provider-kimi-coding",
+      "key": "provider-kimi-coding",
+      "display_name": "pluginNames.provider-kimi-coding",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-subscriptions",
+        "name": "pluginNames.collections.provider-subscriptions",
+        "order": 30
+      },
+      "description": "pluginDescriptions.provider-kimi-coding",
+      "path": "plugins/provider-kimi-coding",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "kimi-guest",
+      "dir": "guest-kimi",
+      "key": "guest-kimi",
+      "display_name": "pluginNames.guest-kimi",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "月之暗面的 Kimi CLI：官方已归档，指到 Kimi Code 去了",
+      "path": "plugins/guest-kimi",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "kiro-guest",
+      "dir": "guest-kiro",
+      "key": "guest-kiro",
+      "display_name": "pluginNames.guest-kiro",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "在客席设置里挂上 Kiro，首席可以指挥它里面的会话。",
+      "path": "plugins/guest-kiro",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "krea",
+      "dir": "image-gen-krea",
+      "key": "image-gen-krea",
+      "display_name": "pluginNames.image-gen-krea",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "media",
+      "collection": {
+        "id": "media-gen",
+        "name": "pluginNames.collections.media-gen",
+        "order": 30
+      },
+      "description": "用 Krea 生成图片，含多档画质与速度的模型。",
+      "path": "plugins/image-gen-krea",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "langfuse",
+      "dir": "observability-langfuse",
+      "key": "observability-langfuse",
+      "display_name": "pluginNames.observability-langfuse",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "core",
+      "collection": {
+        "id": "observability",
+        "name": "pluginNames.collections.observability",
+        "order": 20
+      },
+      "description": "把对话与工具调用记到 Langfuse，便于回看排查。",
+      "path": "plugins/observability-langfuse",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "line-platform",
+      "dir": "platform-line",
+      "key": "platform-line",
+      "display_name": "pluginNames.platform-line",
+      "version": "0.1.0",
+      "kind": "platform",
+      "category": "comms",
+      "collection": {
+        "id": "platforms",
+        "name": "pluginNames.collections.platforms",
+        "order": 20
+      },
+      "description": "LINE 消息渠道适配器（支持慢响应回退与 Push 投递）。",
+      "path": "plugins/platform-line",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi Agent contributors"
+    },
+    {
+      "name": "magpie",
+      "dir": "magpie",
+      "key": "magpie",
+      "display_name": "pluginNames.magpie",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-subscriptions",
+        "name": "pluginNames.collections.provider-subscriptions",
+        "order": 30
+      },
+      "description": "pluginDescriptions.magpie",
+      "path": "plugins/magpie",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "marvis-guest",
+      "dir": "guest-marvis",
+      "key": "guest-marvis",
+      "display_name": "pluginNames.guest-marvis",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "在客席设置里挂上 Marvis，首席可通过 cua-driver 后台驱动其桌面窗口并从本地数据库回读完整回复。",
+      "path": "plugins/guest-marvis",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "marvis-provider",
+      "dir": "provider-marvis",
+      "key": "provider-marvis",
+      "display_name": "pluginNames.provider-marvis",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-subscriptions",
+        "name": "pluginNames.collections.provider-subscriptions",
+        "order": 95
+      },
+      "description": "pluginDescriptions.provider-marvis",
+      "path": "plugins/provider-marvis",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "matrix-platform",
+      "dir": "platform-matrix",
+      "key": "platform-matrix",
+      "display_name": "pluginNames.platform-matrix",
+      "version": "0.1.0",
+      "kind": "platform",
+      "category": "comms",
+      "collection": {
+        "id": "platforms",
+        "name": "pluginNames.collections.platforms",
+        "order": 20
+      },
+      "description": "Matrix 消息渠道适配器（支持默认主页房间与通知投递）。",
+      "path": "plugins/platform-matrix",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "mattermost-platform",
+      "dir": "platform-mattermost",
+      "key": "platform-mattermost",
+      "display_name": "pluginNames.platform-mattermost",
+      "version": "0.1.0",
+      "kind": "platform",
+      "category": "comms",
+      "collection": {
+        "id": "platforms",
+        "name": "pluginNames.collections.platforms",
+        "order": 20
+      },
+      "description": "Mattermost 消息渠道适配器（支持频道白名单响应）。",
+      "path": "plugins/platform-mattermost",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "mem0",
+      "dir": "memory-mem0",
+      "key": "memory-mem0",
+      "display_name": "pluginNames.memory-mem0",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "knowledge",
+      "collection": {
+        "id": "memory",
+        "name": "pluginNames.collections.memory",
+        "order": 10
+      },
+      "description": "自动从对话里抽取事实存成记忆，重复的合并。",
+      "path": "plugins/memory-mem0",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "meta-ai-provider",
+      "dir": "provider-meta-ai",
+      "key": "provider-meta-ai",
+      "display_name": "pluginNames.provider-meta-ai",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-meta-ai",
+      "path": "plugins/provider-meta-ai",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "minimax-provider",
+      "dir": "provider-minimax",
+      "key": "provider-minimax",
+      "display_name": "pluginNames.provider-minimax",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-minimax",
+      "path": "plugins/provider-minimax",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "minion-code-guest",
+      "dir": "guest-minion-code",
+      "key": "guest-minion-code",
+      "display_name": "pluginNames.guest-minion-code",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "minion 那几个包里的 ACP 入口（PyPI 包 minion-code）；官方没给产品定位",
+      "path": "plugins/guest-minion-code",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "mistral-provider",
+      "dir": "provider-mistral",
+      "key": "provider-mistral",
+      "display_name": "pluginNames.provider-mistral",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-mistral",
+      "path": "plugins/provider-mistral",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
     },
     {
       "name": "mubu-source",
       "dir": "source-mubu",
+      "key": "source-mubu",
       "display_name": "pluginNames.source-mubu",
       "version": "0.1.0",
       "kind": "backend",
@@ -1677,11 +2290,969 @@
       },
       "description": "导入幕布导出的大纲笔记（.md / .opml / .txt / .json）到统一信源池。",
       "path": "plugins/source-mubu",
-      "repo": "deyu-deng/Plobi-Plugins"
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi",
+      "toolsets": [
+        {
+          "key": "mubu-source",
+          "label": "幕布信源",
+          "description": "Check status and collect Mubu outline notes into the unified Plobi source pool.（`mubu_status` / `mubu_collect`）"
+        }
+      ],
+      "skills": [
+        "skills"
+      ]
+    },
+    {
+      "name": "muse-code-guest",
+      "dir": "guest-muse-code",
+      "key": "guest-muse-code",
+      "display_name": "pluginNames.guest-muse-code",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "Meta 的编码 agent（Muse Code），为 Muse Spark 而做",
+      "path": "plugins/guest-muse-code",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "nebius-token-factory-provider",
+      "dir": "provider-nebius-token-factory",
+      "key": "provider-nebius-token-factory",
+      "display_name": "pluginNames.provider-nebius-token-factory",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-nebius-token-factory",
+      "path": "plugins/provider-nebius-token-factory",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "nemo_relay",
+      "dir": "observability-nemo-relay",
+      "key": "observability-nemo-relay",
+      "display_name": "pluginNames.observability-nemo-relay",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "core",
+      "collection": {
+        "id": "observability",
+        "name": "pluginNames.collections.observability",
+        "order": 20
+      },
+      "description": "把运行数据上报 NeMo Relay，便于统一观测。",
+      "path": "plugins/observability-nemo-relay",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "note",
+      "dir": "note",
+      "key": "note",
+      "display_name": "pluginNames.note",
+      "version": "0.1.0",
+      "kind": "ui",
+      "category": "knowledge",
+      "collection": null,
+      "description": "pluginDescriptions.note",
+      "path": "plugins/note",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi",
+      "toolsets": [
+        {
+          "key": "note",
+          "label": "笔记",
+          "description": "读写、搜索与管理本地 Markdown 笔记（`note_list` / `note_read` / `note_write` / `note_search` / `note_delete`）。"
+        }
+      ],
+      "skills": [
+        "skills"
+      ]
+    },
+    {
+      "name": "nous",
+      "dir": "auth-nous",
+      "key": "auth-nous",
+      "display_name": "pluginNames.auth-nous",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "core",
+      "collection": {
+        "id": "dashboard-auth",
+        "name": "pluginNames.collections.dashboard-auth",
+        "order": 40
+      },
+      "description": "用 Nous 门户账号登录面板。",
+      "path": "plugins/auth-nous",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "nous-provider",
+      "dir": "provider-nous",
+      "key": "provider-nous",
+      "display_name": "pluginNames.provider-nous",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-accounts",
+        "name": "pluginNames.collections.provider-accounts",
+        "order": 10
+      },
+      "description": "pluginDescriptions.provider-nous",
+      "path": "plugins/provider-nous",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "nova-guest",
+      "dir": "guest-nova",
+      "key": "guest-nova",
+      "display_name": "pluginNames.guest-nova",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "Compass AI 的软件工程师 agent（Nova）",
+      "path": "plugins/guest-nova",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "novita-provider",
+      "dir": "provider-novita",
+      "key": "provider-novita",
+      "display_name": "pluginNames.provider-novita",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-novita",
+      "path": "plugins/provider-novita",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "ntfy-platform",
+      "dir": "platform-ntfy",
+      "key": "platform-ntfy",
+      "display_name": "pluginNames.platform-ntfy",
+      "version": "0.1.0",
+      "kind": "platform",
+      "category": "comms",
+      "collection": {
+        "id": "platforms",
+        "name": "pluginNames.collections.platforms",
+        "order": 20
+      },
+      "description": "ntfy 推送渠道适配器（支持默认主题通知投递）。",
+      "path": "plugins/platform-ntfy",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "sprmn24"
+    },
+    {
+      "name": "nvidia-provider",
+      "dir": "provider-nvidia",
+      "key": "provider-nvidia",
+      "display_name": "pluginNames.provider-nvidia",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-nvidia",
+      "path": "plugins/provider-nvidia",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "office",
+      "dir": "office",
+      "key": "office",
+      "display_name": "pluginNames.office",
+      "version": "0.1.0",
+      "kind": "ui",
+      "category": "workspace",
+      "collection": {
+        "id": "file-handlers",
+        "name": "pluginNames.collections.file-handlers",
+        "order": 25
+      },
+      "description": "pluginDescriptions.office",
+      "path": "plugins/office",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi",
+      "toolsets": [
+        {
+          "key": "office-cli",
+          "label": "Office CLI",
+          "description": "检查、结构化读取、原子编辑保存与转换 Office 文档（DOCX / XLSX / PPTX / CSV / TSV）。"
+        }
+      ],
+      "skills": [
+        "skills/office-cli"
+      ]
+    },
+    {
+      "name": "ollama-cloud-provider",
+      "dir": "provider-ollama-cloud",
+      "key": "provider-ollama-cloud",
+      "display_name": "pluginNames.provider-ollama-cloud",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-ollama-cloud",
+      "path": "plugins/provider-ollama-cloud",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "openai",
+      "dir": "image-gen-openai",
+      "key": "image-gen-openai",
+      "display_name": "pluginNames.image-gen-openai",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "media",
+      "collection": {
+        "id": "media-gen",
+        "name": "pluginNames.collections.media-gen",
+        "order": 30
+      },
+      "description": "用 OpenAI 生成图片，成品自动存到本机。",
+      "path": "plugins/image-gen-openai",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "openai-codex",
+      "dir": "image-gen-openai-codex",
+      "key": "image-gen-openai-codex",
+      "display_name": "pluginNames.image-gen-openai-codex",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "media",
+      "collection": {
+        "id": "media-gen",
+        "name": "pluginNames.collections.media-gen",
+        "order": 30
+      },
+      "description": "用 ChatGPT 账号生成图片，登录一次即可。",
+      "path": "plugins/image-gen-openai-codex",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "openai-codex-provider",
+      "dir": "provider-openai-codex",
+      "key": "provider-openai-codex",
+      "display_name": "pluginNames.provider-openai-codex",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-accounts",
+        "name": "pluginNames.collections.provider-accounts",
+        "order": 10
+      },
+      "description": "pluginDescriptions.provider-openai-codex",
+      "path": "plugins/provider-openai-codex",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "openai-provider",
+      "dir": "provider-openai",
+      "key": "provider-openai",
+      "display_name": "pluginNames.provider-openai",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-openai",
+      "path": "plugins/provider-openai",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "opencode-acp-provider",
+      "dir": "provider-opencode-acp",
+      "key": "provider-opencode-acp",
+      "display_name": "pluginNames.provider-opencode-acp",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-subscriptions",
+        "name": "pluginNames.collections.provider-subscriptions",
+        "order": 30
+      },
+      "description": "pluginDescriptions.provider-opencode-acp",
+      "path": "plugins/provider-opencode-acp",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "opencode-guest",
+      "dir": "guest-opencode",
+      "key": "guest-opencode",
+      "display_name": "pluginNames.guest-opencode",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "在客席设置里挂上 OpenCode，首席可以指挥它里面的会话。",
+      "path": "plugins/guest-opencode",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "opencode-zen-provider",
+      "dir": "provider-opencode-zen",
+      "key": "provider-opencode-zen",
+      "display_name": "pluginNames.provider-opencode-zen",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-subscriptions",
+        "name": "pluginNames.collections.provider-subscriptions",
+        "order": 30
+      },
+      "description": "pluginDescriptions.provider-opencode-zen",
+      "path": "plugins/provider-opencode-zen",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "openrouter",
+      "dir": "image-gen-openrouter",
+      "key": "image-gen-openrouter",
+      "display_name": "pluginNames.image-gen-openrouter",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "media",
+      "collection": {
+        "id": "media-gen",
+        "name": "pluginNames.collections.media-gen",
+        "order": 30
+      },
+      "description": "通过 OpenRouter 生成图片，支持以图生图。",
+      "path": "plugins/image-gen-openrouter",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi Agent"
+    },
+    {
+      "name": "openrouter-provider",
+      "dir": "provider-openrouter",
+      "key": "provider-openrouter",
+      "display_name": "pluginNames.provider-openrouter",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-openrouter",
+      "path": "plugins/provider-openrouter",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "openviking",
+      "dir": "memory-openviking",
+      "key": "memory-openviking",
+      "display_name": "pluginNames.memory-openviking",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "knowledge",
+      "collection": {
+        "id": "memory",
+        "name": "pluginNames.collections.memory",
+        "order": 10
+      },
+      "description": "按会话管理的记忆库，可像翻目录一样浏览。",
+      "path": "plugins/memory-openviking",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "pending",
+      "dir": "pending",
+      "key": "pending",
+      "display_name": "pluginNames.pending",
+      "version": "0.1.0",
+      "kind": "ui",
+      "category": "productivity",
+      "collection": null,
+      "description": "pluginDescriptions.pending",
+      "path": "plugins/pending",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "photon-platform",
+      "dir": "platform-photon",
+      "key": "platform-photon",
+      "display_name": "pluginNames.platform-photon",
+      "version": "0.1.0",
+      "kind": "platform",
+      "category": "comms",
+      "collection": {
+        "id": "platforms",
+        "name": "pluginNames.collections.platforms",
+        "order": 20
+      },
+      "description": "Photon 消息渠道适配器（支持表情回应状态反馈与指令路由）。",
+      "path": "plugins/platform-photon",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "pi-guest",
+      "dir": "guest-pi",
+      "key": "guest-pi",
+      "display_name": "pluginNames.guest-pi",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "pi 编码 agent 的 ACP 适配器（pi ACP）",
+      "path": "plugins/guest-pi",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "poolside-guest",
+      "dir": "guest-poolside",
+      "key": "guest-poolside",
+      "display_name": "pluginNames.guest-poolside",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "Poolside 的编码 agent",
+      "path": "plugins/guest-poolside",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "qoder-cn-guest",
+      "dir": "guest-qoder-cn",
+      "key": "guest-qoder-cn",
+      "display_name": "pluginNames.guest-qoder-cn",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "在客席设置里挂上 Qoder 中国版，首席可以指挥它里面的会话。",
+      "path": "plugins/guest-qoder-cn",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "qoder-guest",
+      "dir": "guest-qoder",
+      "key": "guest-qoder",
+      "display_name": "pluginNames.guest-qoder",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "在客席设置里挂上 Qoder，首席可以指挥它里面的会话。",
+      "path": "plugins/guest-qoder",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "qwen-acp-provider",
+      "dir": "provider-qwen-acp",
+      "key": "provider-qwen-acp",
+      "display_name": "pluginNames.provider-qwen-acp",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-subscriptions",
+        "name": "pluginNames.collections.provider-subscriptions",
+        "order": 30
+      },
+      "description": "pluginDescriptions.provider-qwen-acp",
+      "path": "plugins/provider-qwen-acp",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "qwen-guest",
+      "dir": "guest-qwen",
+      "key": "guest-qwen",
+      "display_name": "pluginNames.guest-qwen",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "阿里 Qwen 的终端编码 agent（Qwen Code）",
+      "path": "plugins/guest-qwen",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "qwen-oauth-provider",
+      "dir": "provider-qwen-oauth",
+      "key": "provider-qwen-oauth",
+      "display_name": "pluginNames.provider-qwen-oauth",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-accounts",
+        "name": "pluginNames.collections.provider-accounts",
+        "order": 10
+      },
+      "description": "pluginDescriptions.provider-qwen-oauth",
+      "path": "plugins/provider-qwen-oauth",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "raft-platform",
+      "dir": "platform-raft",
+      "key": "platform-raft",
+      "display_name": "pluginNames.platform-raft",
+      "version": "0.1.0",
+      "kind": "platform",
+      "category": "comms",
+      "collection": {
+        "id": "platforms",
+        "name": "pluginNames.collections.platforms",
+        "order": 20
+      },
+      "description": "Raft 消息渠道适配器（设置代理配置标识后自动启用）。",
+      "path": "plugins/platform-raft",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "botiverse"
+    },
+    {
+      "name": "retaindb",
+      "dir": "memory-retaindb",
+      "key": "memory-retaindb",
+      "display_name": "pluginNames.memory-retaindb",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "knowledge",
+      "collection": {
+        "id": "memory",
+        "name": "pluginNames.collections.memory",
+        "order": 10
+      },
+      "description": "云端记忆服务，分门别类存取并混合检索。",
+      "path": "plugins/memory-retaindb",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "review",
+      "dir": "review",
+      "key": "review",
+      "display_name": "pluginNames.review",
+      "version": "0.1.0",
+      "kind": "ui",
+      "category": "productivity",
+      "collection": null,
+      "description": "pluginDescriptions.review",
+      "path": "plugins/review",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "router-provider",
+      "dir": "provider-router",
+      "key": "provider-router",
+      "display_name": "pluginNames.provider-router",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-router",
+      "path": "plugins/provider-router",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "security-guidance",
+      "dir": "security-guidance",
+      "key": "security-guidance",
+      "display_name": "pluginNames.security-guidance",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "core",
+      "collection": null,
+      "description": "pluginDescriptions.security-guidance",
+      "path": "plugins/security-guidance",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "self-hosted",
+      "dir": "auth-self-hosted",
+      "key": "auth-self-hosted",
+      "display_name": "pluginNames.auth-self-hosted",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "core",
+      "collection": {
+        "id": "dashboard-auth",
+        "name": "pluginNames.collections.dashboard-auth",
+        "order": 40
+      },
+      "description": "接入自建的单点登录系统作为面板登录方式。",
+      "path": "plugins/auth-self-hosted",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "sigit-guest",
+      "dir": "guest-sigit",
+      "key": "guest-sigit",
+      "display_name": "pluginNames.guest-sigit",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "本地优先的编码 agent（siGit Code）：全在本机跑，可选 on-device 推理",
+      "path": "plugins/guest-sigit",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "siliconflow-provider",
+      "dir": "provider-siliconflow",
+      "key": "provider-siliconflow",
+      "display_name": "pluginNames.provider-siliconflow",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-siliconflow",
+      "path": "plugins/provider-siliconflow",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "simplex-platform",
+      "dir": "platform-simplex",
+      "key": "platform-simplex",
+      "display_name": "pluginNames.platform-simplex",
+      "version": "0.1.0",
+      "kind": "platform",
+      "category": "comms",
+      "collection": {
+        "id": "platforms",
+        "name": "pluginNames.collections.platforms",
+        "order": 20
+      },
+      "description": "SimpleX 隐私消息渠道适配器。",
+      "path": "plugins/platform-simplex",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Mibayy, jooray"
+    },
+    {
+      "name": "slack-platform",
+      "dir": "platform-slack",
+      "key": "platform-slack",
+      "display_name": "pluginNames.platform-slack",
+      "version": "0.1.0",
+      "kind": "platform",
+      "category": "comms",
+      "collection": {
+        "id": "platforms",
+        "name": "pluginNames.collections.platforms",
+        "order": 20
+      },
+      "description": "Slack 消息渠道适配器（支持默认主页频道与通知投递）。",
+      "path": "plugins/platform-slack",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "sms-platform",
+      "dir": "platform-sms",
+      "key": "platform-sms",
+      "display_name": "pluginNames.platform-sms",
+      "version": "0.1.0",
+      "kind": "platform",
+      "category": "comms",
+      "collection": {
+        "id": "platforms",
+        "name": "pluginNames.collections.platforms",
+        "order": 20
+      },
+      "description": "短信消息渠道适配器（支持定时任务与通知默认号码）。",
+      "path": "plugins/platform-sms",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "spotify",
+      "dir": "spotify",
+      "key": "spotify",
+      "display_name": "pluginNames.spotify",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "media",
+      "collection": {
+        "id": "subscriptions",
+        "name": "pluginNames.collections.subscriptions",
+        "order": 50
+      },
+      "description": "连上 Spotify，让助手放歌、搜歌、管歌单。",
+      "path": "plugins/spotify",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch",
+      "toolsets": [
+        {
+          "key": "spotify",
+          "label": "Spotify",
+          "description": "Spotify 播放控制、队列、搜索与歌单工具。"
+        }
+      ]
+    },
+    {
+      "name": "stakpak-guest",
+      "dir": "guest-stakpak",
+      "key": "guest-stakpak",
+      "display_name": "pluginNames.guest-stakpak",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "Rust 写的开源 DevOps agent（Stakpak），主打企业级安全",
+      "path": "plugins/guest-stakpak",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "stepfun-provider",
+      "dir": "provider-stepfun",
+      "key": "provider-stepfun",
+      "display_name": "pluginNames.provider-stepfun",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-stepfun",
+      "path": "plugins/provider-stepfun",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "supermemory",
+      "dir": "memory-supermemory",
+      "key": "memory-supermemory",
+      "display_name": "pluginNames.memory-supermemory",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "knowledge",
+      "collection": {
+        "id": "memory",
+        "name": "pluginNames.collections.memory",
+        "order": 10
+      },
+      "description": "长期记住你的画像，需要时召回相关片段。",
+      "path": "plugins/memory-supermemory",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "tabbit-guest",
+      "dir": "guest-tabbit",
+      "key": "guest-tabbit",
+      "display_name": "pluginNames.guest-tabbit",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "在客席设置里挂上 Tabbit（纯 GUI 桌面/浏览器应用，待 cua-driver 接入）。",
+      "path": "plugins/guest-tabbit",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "teams-platform",
+      "dir": "platform-teams",
+      "key": "platform-teams",
+      "display_name": "pluginNames.platform-teams",
+      "version": "0.1.0",
+      "kind": "platform",
+      "category": "comms",
+      "collection": {
+        "id": "platforms",
+        "name": "pluginNames.collections.platforms",
+        "order": 20
+      },
+      "description": "Microsoft Teams 消息渠道适配器（支持默认主页频道与通知投递）。",
+      "path": "plugins/platform-teams",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Aamir Jawaid"
+    },
+    {
+      "name": "teams_pipeline",
+      "dir": "teams_pipeline",
+      "key": "teams_pipeline",
+      "display_name": "pluginNames.teams_pipeline",
+      "version": "0.1.0",
+      "kind": "standalone",
+      "category": "agents",
+      "collection": null,
+      "description": "自动整理 Teams 会议：记下要点，会后出纪要。",
+      "path": "plugins/teams_pipeline",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "telegram-platform",
+      "dir": "platform-telegram",
+      "key": "platform-telegram",
+      "display_name": "pluginNames.platform-telegram",
+      "version": "0.1.0",
+      "kind": "platform",
+      "category": "comms",
+      "collection": {
+        "id": "platforms",
+        "name": "pluginNames.collections.platforms",
+        "order": 20
+      },
+      "description": "Telegram 消息渠道适配器（支持默认主页频道与通知投递）。",
+      "path": "plugins/platform-telegram",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "tencent-tokenplan-provider",
+      "dir": "provider-tencent-tokenplan",
+      "key": "provider-tencent-tokenplan",
+      "display_name": "pluginNames.provider-tencent-tokenplan",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-tencent-tokenplan",
+      "path": "plugins/provider-tencent-tokenplan",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "terminal",
+      "dir": "terminal",
+      "key": "terminal",
+      "display_name": "pluginNames.terminal",
+      "version": "0.1.0",
+      "kind": "ui",
+      "category": "workspace",
+      "collection": null,
+      "description": "pluginDescriptions.terminal",
+      "path": "plugins/terminal",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi",
+      "toolsets": [
+        {
+          "key": "terminal",
+          "label": "终端",
+          "description": "本地终端会话执行工具。"
+        }
+      ]
     },
     {
       "name": "timetable-source",
       "dir": "source-timetable",
+      "key": "source-timetable",
       "display_name": "pluginNames.source-timetable",
       "version": "0.1.0",
       "kind": "backend",
@@ -1693,11 +3264,332 @@
       },
       "description": "导入课程表文件（.ics / .csv 等）生成课程与日程。",
       "path": "plugins/source-timetable",
-      "repo": "deyu-deng/Plobi-Plugins"
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi",
+      "toolsets": [
+        {
+          "key": "timetable-source",
+          "label": "课表信源",
+          "description": "Import course timetable files (.ics/.csv/.txt/.md) losslessly into the unified Plobi source pool.（`timetable_status` / `timetable_import` / `timetable_collect`）"
+        }
+      ],
+      "skills": [
+        "skills"
+      ]
+    },
+    {
+      "name": "upstage-provider",
+      "dir": "provider-upstage",
+      "key": "provider-upstage",
+      "display_name": "pluginNames.provider-upstage",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-upstage",
+      "path": "plugins/provider-upstage",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "vertex-provider",
+      "dir": "provider-vertex",
+      "key": "provider-vertex",
+      "display_name": "pluginNames.provider-vertex",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-accounts",
+        "name": "pluginNames.collections.provider-accounts",
+        "order": 10
+      },
+      "description": "pluginDescriptions.provider-vertex",
+      "path": "plugins/provider-vertex",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Steve Lawton (@slawt), Plobi Agent"
+    },
+    {
+      "name": "vibe-guest",
+      "dir": "guest-vibe",
+      "key": "guest-vibe",
+      "display_name": "pluginNames.guest-vibe",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "Mistral 的开源编码助手（Mistral Vibe）",
+      "path": "plugins/guest-vibe",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "video-gen-fal",
+      "dir": "video-gen-fal",
+      "key": "video-gen-fal",
+      "display_name": "pluginNames.video-gen-fal",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "media",
+      "collection": {
+        "id": "media-gen",
+        "name": "pluginNames.collections.media-gen",
+        "order": 30
+      },
+      "description": "用 FAL.ai 生成视频，含 Veo、可灵等多种模型。",
+      "path": "plugins/video-gen-fal",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "video-gen-xai",
+      "dir": "video-gen-xai",
+      "key": "video-gen-xai",
+      "display_name": "pluginNames.video-gen-xai",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "media",
+      "collection": {
+        "id": "media-gen",
+        "name": "pluginNames.collections.media-gen",
+        "order": 30
+      },
+      "description": "用 xAI 生成视频，支持文生与图生视频。",
+      "path": "plugins/video-gen-xai",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "virtuosos",
+      "dir": "virtuosos",
+      "key": "virtuosos",
+      "display_name": "pluginNames.virtuosos",
+      "version": "0.1.0",
+      "kind": "orchestrator",
+      "category": "agents",
+      "collection": null,
+      "description": "pluginDescriptions.virtuosos",
+      "path": "plugins/virtuosos",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi",
+      "toolsets": [
+        {
+          "key": "virtuosos",
+          "label": "名手",
+          "description": "召唤领域专职名手（`call_virtuoso`）。"
+        }
+      ]
+    },
+    {
+      "name": "volcengine-provider",
+      "dir": "provider-volcengine",
+      "key": "provider-volcengine",
+      "display_name": "pluginNames.provider-volcengine",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-volcengine",
+      "path": "plugins/provider-volcengine",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "vscode-guest",
+      "dir": "guest-vscode",
+      "key": "guest-vscode",
+      "display_name": "pluginNames.guest-vscode",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "在客席设置里挂上 Visual Studio Code（支持 CLI 探测与桌面应用识别）。",
+      "path": "plugins/guest-vscode",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "vtcode-guest",
+      "dir": "guest-vtcode",
+      "key": "guest-vtcode",
+      "display_name": "pluginNames.guest-vtcode",
+      "version": "0.1.0",
+      "kind": "guest-surface",
+      "category": "agents",
+      "collection": {
+        "id": "guest-surfaces",
+        "name": "pluginNames.collections.guest-surfaces",
+        "order": 40
+      },
+      "description": "开源的编码 agent（VT Code）：LLM 原生的代码理解 + shell 安全护栏",
+      "path": "plugins/guest-vtcode",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "web-brave-free",
+      "dir": "web-brave-free",
+      "key": "web-brave-free",
+      "display_name": "pluginNames.web-brave-free",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "sources",
+      "collection": {
+        "id": "web-search",
+        "name": "pluginNames.collections.web-search",
+        "order": 15
+      },
+      "description": "Brave 免费搜索额度，适合日常检索。",
+      "path": "plugins/web-brave-free",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "web-ddgs",
+      "dir": "web-ddgs",
+      "key": "web-ddgs",
+      "display_name": "pluginNames.web-ddgs",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "sources",
+      "collection": {
+        "id": "web-search",
+        "name": "pluginNames.collections.web-search",
+        "order": 15
+      },
+      "description": "DuckDuckGo 搜索，不需要任何密钥。",
+      "path": "plugins/web-ddgs",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "web-exa",
+      "dir": "web-exa",
+      "key": "web-exa",
+      "display_name": "pluginNames.web-exa",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "sources",
+      "collection": {
+        "id": "web-search",
+        "name": "pluginNames.collections.web-search",
+        "order": 15
+      },
+      "description": "Exa 搜索并抓取网页正文，适合查资料。",
+      "path": "plugins/web-exa",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "web-firecrawl",
+      "dir": "web-firecrawl",
+      "key": "web-firecrawl",
+      "display_name": "pluginNames.web-firecrawl",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "sources",
+      "collection": {
+        "id": "web-search",
+        "name": "pluginNames.collections.web-search",
+        "order": 15
+      },
+      "description": "Firecrawl 搜索并抓取网页内容，适合批量取正文。",
+      "path": "plugins/web-firecrawl",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "web-parallel",
+      "dir": "web-parallel",
+      "key": "web-parallel",
+      "display_name": "pluginNames.web-parallel",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "sources",
+      "collection": {
+        "id": "web-search",
+        "name": "pluginNames.collections.web-search",
+        "order": 15
+      },
+      "description": "Parallel 搜索并抓取网页，结果更贴合问题。",
+      "path": "plugins/web-parallel",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "web-searxng",
+      "dir": "web-searxng",
+      "key": "web-searxng",
+      "display_name": "pluginNames.web-searxng",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "sources",
+      "collection": {
+        "id": "web-search",
+        "name": "pluginNames.collections.web-search",
+        "order": 15
+      },
+      "description": "自己搭的 SearXNG 搜索，数据不经第三方。",
+      "path": "plugins/web-searxng",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "web-tavily",
+      "dir": "web-tavily",
+      "key": "web-tavily",
+      "display_name": "pluginNames.web-tavily",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "sources",
+      "collection": {
+        "id": "web-search",
+        "name": "pluginNames.collections.web-search",
+        "order": 15
+      },
+      "description": "Tavily 搜索、抓取与站点爬取，一次配齐。",
+      "path": "plugins/web-tavily",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "web-xai",
+      "dir": "web-xai",
+      "key": "web-xai",
+      "display_name": "pluginNames.web-xai",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "sources",
+      "collection": {
+        "id": "web-search",
+        "name": "pluginNames.collections.web-search",
+        "order": 15
+      },
+      "description": "xAI 联网搜索，用 Grok 替你查网页。",
+      "path": "plugins/web-xai",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
     },
     {
       "name": "wechat-source",
       "dir": "source-wechat",
+      "key": "source-wechat",
       "display_name": "pluginNames.source-wechat",
       "version": "0.1.0",
       "kind": "backend",
@@ -1709,11 +3601,149 @@
       },
       "description": "按需读取本机微信聊天记录（由顶层定时任务触发，不驻留后台）。",
       "path": "plugins/source-wechat",
-      "repo": "deyu-deng/Plobi-Plugins"
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi",
+      "toolsets": [
+        {
+          "key": "wechat-source",
+          "label": "微信信源",
+          "description": "管理微信采集准入会话并触发按需采集（`wechat_status` / `wechat_conversations` / `wechat_collect`）。"
+        }
+      ],
+      "skills": [
+        "skills"
+      ]
+    },
+    {
+      "name": "wecom-platform",
+      "dir": "platform-wecom",
+      "key": "platform-wecom",
+      "display_name": "pluginNames.platform-wecom",
+      "version": "0.1.0",
+      "kind": "platform",
+      "category": "comms",
+      "collection": {
+        "id": "platforms",
+        "name": "pluginNames.collections.platforms",
+        "order": 20
+      },
+      "description": "企业微信消息渠道适配器（支持回调消息加解密配置）。",
+      "path": "plugins/platform-wecom",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "whatsapp-platform",
+      "dir": "platform-whatsapp",
+      "key": "platform-whatsapp",
+      "display_name": "pluginNames.platform-whatsapp",
+      "version": "0.1.0",
+      "kind": "platform",
+      "category": "comms",
+      "collection": {
+        "id": "platforms",
+        "name": "pluginNames.collections.platforms",
+        "order": 20
+      },
+      "description": "WhatsApp 消息渠道适配器（支持默认主页频道与通知投递）。",
+      "path": "plugins/platform-whatsapp",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "NousResearch"
+    },
+    {
+      "name": "xai",
+      "dir": "image-gen-xai",
+      "key": "image-gen-xai",
+      "display_name": "pluginNames.image-gen-xai",
+      "version": "0.1.0",
+      "kind": "backend",
+      "category": "media",
+      "collection": {
+        "id": "media-gen",
+        "name": "pluginNames.collections.media-gen",
+        "order": 30
+      },
+      "description": "用 xAI 生成图片，文字描述直接出图。",
+      "path": "plugins/image-gen-xai",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Julien Talbot"
+    },
+    {
+      "name": "xai-provider",
+      "dir": "provider-xai",
+      "key": "provider-xai",
+      "display_name": "pluginNames.provider-xai",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-xai",
+      "path": "plugins/provider-xai",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "xiaomi-provider",
+      "dir": "provider-xiaomi",
+      "key": "provider-xiaomi",
+      "display_name": "pluginNames.provider-xiaomi",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-xiaomi",
+      "path": "plugins/provider-xiaomi",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
+    },
+    {
+      "name": "zai-cn-provider",
+      "dir": "provider-zai-cn",
+      "key": "provider-zai-cn",
+      "display_name": "pluginNames.provider-zai-cn",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-zai-cn",
+      "path": "plugins/provider-zai-cn",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi"
+    },
+    {
+      "name": "zai-provider",
+      "dir": "provider-zai",
+      "key": "provider-zai",
+      "display_name": "pluginNames.provider-zai",
+      "version": "0.1.0",
+      "kind": "model-provider",
+      "category": "models",
+      "collection": {
+        "id": "provider-api-keys",
+        "name": "pluginNames.collections.provider-api-keys",
+        "order": 20
+      },
+      "description": "pluginDescriptions.provider-zai",
+      "path": "plugins/provider-zai",
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Nous Research"
     },
     {
       "name": "zdbk-source",
       "dir": "source-zdbk",
+      "key": "source-zdbk",
       "display_name": "pluginNames.source-zdbk",
       "version": "0.1.0",
       "kind": "backend",
@@ -1725,11 +3755,23 @@
       },
       "description": "采集浙大本科教学管理信息服务平台的课程、考试与校历。",
       "path": "plugins/source-zdbk",
-      "repo": "deyu-deng/Plobi-Plugins"
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi",
+      "toolsets": [
+        {
+          "key": "zdbk-source",
+          "label": "浙大教务",
+          "description": "Check status and collect ZJU academic portal courses/exams into the unified Plobi source pool.（`zdbk_status` / `zdbk_collect`）"
+        }
+      ],
+      "skills": [
+        "skills"
+      ]
     },
     {
       "name": "zju-source",
       "dir": "source-zju",
+      "key": "source-zju",
       "display_name": "pluginNames.source-zju",
       "version": "0.1.0",
       "kind": "backend",
@@ -1741,195 +3783,18 @@
       },
       "description": "采集学在浙大的作业与截止时间提醒。",
       "path": "plugins/source-zju",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "spotify",
-      "dir": "spotify",
-      "display_name": "pluginNames.spotify",
-      "version": "1.0.0",
-      "kind": "backend",
-      "category": "media",
-      "collection": {
-        "id": "subscriptions",
-        "name": "pluginNames.collections.subscriptions",
-        "order": 50
-      },
-      "description": "连上 Spotify，让助手放歌、搜歌、管歌单。",
-      "path": "plugins/spotify",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "teams_pipeline",
-      "dir": "teams_pipeline",
-      "display_name": "pluginNames.teams_pipeline",
-      "version": "0.1.0",
-      "kind": "standalone",
-      "category": "agents",
-      "collection": null,
-      "description": "自动整理 Teams 会议：记下要点，会后出纪要。",
-      "path": "plugins/teams_pipeline",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "video-gen-fal",
-      "dir": "video-gen-fal",
-      "display_name": "pluginNames.video-gen-fal",
-      "version": "1.0.0",
-      "kind": "backend",
-      "category": "media",
-      "collection": {
-        "id": "media-gen",
-        "name": "pluginNames.collections.media-gen",
-        "order": 30
-      },
-      "description": "用 FAL.ai 生成视频，含 Veo、可灵等多种模型。",
-      "path": "plugins/video-gen-fal",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "video-gen-xai",
-      "dir": "video-gen-xai",
-      "display_name": "pluginNames.video-gen-xai",
-      "version": "1.0.0",
-      "kind": "backend",
-      "category": "media",
-      "collection": {
-        "id": "media-gen",
-        "name": "pluginNames.collections.media-gen",
-        "order": 30
-      },
-      "description": "用 xAI 生成视频，支持文生与图生视频。",
-      "path": "plugins/video-gen-xai",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "web-brave-free",
-      "dir": "web-brave-free",
-      "display_name": "pluginNames.web-brave-free",
-      "version": "1.0.0",
-      "kind": "backend",
-      "category": "sources",
-      "collection": {
-        "id": "web-search",
-        "name": "pluginNames.collections.web-search",
-        "order": 15
-      },
-      "description": "Brave 免费搜索额度，适合日常检索。",
-      "path": "plugins/web-brave-free",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "web-ddgs",
-      "dir": "web-ddgs",
-      "display_name": "pluginNames.web-ddgs",
-      "version": "1.0.0",
-      "kind": "backend",
-      "category": "sources",
-      "collection": {
-        "id": "web-search",
-        "name": "pluginNames.collections.web-search",
-        "order": 15
-      },
-      "description": "DuckDuckGo 搜索，不需要任何密钥。",
-      "path": "plugins/web-ddgs",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "web-exa",
-      "dir": "web-exa",
-      "display_name": "pluginNames.web-exa",
-      "version": "1.0.0",
-      "kind": "backend",
-      "category": "sources",
-      "collection": {
-        "id": "web-search",
-        "name": "pluginNames.collections.web-search",
-        "order": 15
-      },
-      "description": "Exa 搜索并抓取网页正文，适合查资料。",
-      "path": "plugins/web-exa",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "web-firecrawl",
-      "dir": "web-firecrawl",
-      "display_name": "pluginNames.web-firecrawl",
-      "version": "1.0.0",
-      "kind": "backend",
-      "category": "sources",
-      "collection": {
-        "id": "web-search",
-        "name": "pluginNames.collections.web-search",
-        "order": 15
-      },
-      "description": "Firecrawl 搜索并抓取网页内容，适合批量取正文。",
-      "path": "plugins/web-firecrawl",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "web-parallel",
-      "dir": "web-parallel",
-      "display_name": "pluginNames.web-parallel",
-      "version": "1.0.0",
-      "kind": "backend",
-      "category": "sources",
-      "collection": {
-        "id": "web-search",
-        "name": "pluginNames.collections.web-search",
-        "order": 15
-      },
-      "description": "Parallel 搜索并抓取网页，结果更贴合问题。",
-      "path": "plugins/web-parallel",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "web-searxng",
-      "dir": "web-searxng",
-      "display_name": "pluginNames.web-searxng",
-      "version": "1.0.0",
-      "kind": "backend",
-      "category": "sources",
-      "collection": {
-        "id": "web-search",
-        "name": "pluginNames.collections.web-search",
-        "order": 15
-      },
-      "description": "自己搭的 SearXNG 搜索，数据不经第三方。",
-      "path": "plugins/web-searxng",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "web-tavily",
-      "dir": "web-tavily",
-      "display_name": "pluginNames.web-tavily",
-      "version": "1.0.0",
-      "kind": "backend",
-      "category": "sources",
-      "collection": {
-        "id": "web-search",
-        "name": "pluginNames.collections.web-search",
-        "order": 15
-      },
-      "description": "Tavily 搜索、抓取与站点爬取，一次配齐。",
-      "path": "plugins/web-tavily",
-      "repo": "deyu-deng/Plobi-Plugins"
-    },
-    {
-      "name": "web-xai",
-      "dir": "web-xai",
-      "display_name": "pluginNames.web-xai",
-      "version": "1.0.0",
-      "kind": "backend",
-      "category": "sources",
-      "collection": {
-        "id": "web-search",
-        "name": "pluginNames.collections.web-search",
-        "order": 15
-      },
-      "description": "xAI 联网搜索，用 Grok 替你查网页。",
-      "path": "plugins/web-xai",
-      "repo": "deyu-deng/Plobi-Plugins"
+      "repo": "deyu-deng/Plobi-Plugins",
+      "developer": "Plobi",
+      "toolsets": [
+        {
+          "key": "zju-source",
+          "label": "学在浙大",
+          "description": "Check status and collect Learning in ZJU assignments/deadlines into the unified Plobi source pool.（`zju_status` / `zju_collect`）"
+        }
+      ],
+      "skills": [
+        "skills"
+      ]
     }
   ]
 }

@@ -5,7 +5,7 @@
 name: deepagents-guest
 display_name: pluginNames.guest-deepagents
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: LangChain 出品的通用／编码 agent（DeepAgents），自带电池
 author: NousResearch
 software_id: deepagents

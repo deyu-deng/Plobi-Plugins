@@ -5,7 +5,7 @@
 name: junie-guest
 display_name: pluginNames.guest-junie
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: JetBrains 的 AI 编码 agent（Junie）
 author: NousResearch
 software_id: junie

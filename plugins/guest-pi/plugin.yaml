@@ -5,7 +5,7 @@
 name: pi-guest
 display_name: pluginNames.guest-pi
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: pi 编码 agent 的 ACP 适配器（pi ACP）
 author: NousResearch
 software_id: pi

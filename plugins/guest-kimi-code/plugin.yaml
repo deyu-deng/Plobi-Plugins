@@ -5,7 +5,7 @@
 name: kimi-code-guest
 display_name: pluginNames.guest-kimi-code
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: 月之暗面新一代编码 agent（Kimi Code）
 author: NousResearch
 software_id: kimi-code

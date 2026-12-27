@@ -5,7 +5,7 @@
   "category": "comms",
   "runtime": "ui-only",
   "kind": "platform",
-  "version": "1.1.0",
+  "version": "0.1.0",
   "developer": "Mibayy, jooray",
   "description": "SimpleX 隐私消息渠道适配器。",
   "collection": {

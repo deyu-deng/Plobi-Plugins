@@ -5,7 +5,7 @@
 name: muse-code-guest
 display_name: pluginNames.guest-muse-code
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: Meta 的编码 agent（Muse Code），为 Muse Spark 而做
 author: NousResearch
 software_id: muse-code

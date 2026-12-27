@@ -5,7 +5,7 @@
   "category": "comms",
   "runtime": "ui-only",
   "kind": "platform",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "developer": "NousResearch",
   "description": "Home Assistant 智能家居渠道适配器（默认 http://homeassistant.local:8123）。",
   "collection": {

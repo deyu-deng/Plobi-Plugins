@@ -5,7 +5,7 @@
 name: dimcode-guest
 display_name: pluginNames.guest-dimcode
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: DimCode：把前沿模型接到手边来干编码活的 agent
 author: NousResearch
 software_id: dimcode

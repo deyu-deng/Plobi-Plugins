@@ -1,0 +1,11 @@
+{
+  "name": "disk-cleanup",
+  "display_name": "pluginNames.disk-cleanup",
+  "origin": "system",
+  "category": "core",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "version": "0.1.0",
+  "developer": "NousResearch",
+  "description": "pluginDescriptions.disk-cleanup"
+}

@@ -5,7 +5,7 @@
 name: harn-guest
 display_name: pluginNames.guest-harn
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: 把 .harn 写的 agent 流水线当原生 ACP 编码 agent 跑（Harn）
 author: NousResearch
 software_id: harn

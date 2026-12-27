@@ -5,7 +5,7 @@
   "category": "core",
   "runtime": "ui-only",
   "kind": "backend",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "developer": "NousResearch",
   "description": "接入自建的单点登录系统作为面板登录方式。",
   "collection": {

@@ -7,7 +7,7 @@ collection:
   order: 20
 label: iMessage via Photon
 kind: platform
-version: 0.3.0
+version: "0.1.0"
 description: "用 Photon 接 iMessage，助手收发苹果消息。"
 # ── 原描述（开发记录，勿上屏） ──────────────────────────────
 # Photon Spectrum gateway adapter for Plobi Agent.

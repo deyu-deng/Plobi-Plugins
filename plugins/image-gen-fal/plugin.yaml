@@ -5,7 +5,7 @@ collection:
   id: media-gen
   name: pluginNames.collections.media-gen
   order: 30
-version: 1.0.0
+version: "0.1.0"
 description: "用 FAL.ai 生成图片，支持多种主流出图模型。"
 # ── 原描述（开发记录，勿上屏） ──────────────────────────────
 # description: "FAL.ai image generation backend (flux-2-klein, flux-2-pro, nano-banana, gpt-image-1.5, recraft-v3, etc.)."

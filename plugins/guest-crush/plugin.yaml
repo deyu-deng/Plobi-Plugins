@@ -5,7 +5,7 @@
 name: crush-guest
 display_name: pluginNames.guest-crush
 kind: guest-surface
-version: 1.0.0
+version: "0.1.0"
 description: Charm 的终端编码 agent（Crush），agentic coding 主打好看好用
 author: NousResearch
 software_id: crush
