@@ -1,0 +1,56 @@
+{
+  "name": "File-Cad",
+  "display_name": "CAD 工程图查看",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "workspace",
+  "runtime": "ui-only",
+  "kind": "ui",
+  "developer": "Plobi",
+  "description": "CAD 工程图与三维实体模型查看及外部软件启动器（.step、.stp、.iges、.igs、.dxf、.dwg）。",
+  "collection": {
+    "id": "file-handlers",
+    "name": "文件处理器",
+    "order": 25,
+    "i18n": {
+      "zh": "文件处理器",
+      "en": "File Handlers",
+      "ja": "ファイルハンドラー",
+      "zh-Hant": "檔案處理器"
+    }
+  },
+  "aliases": [
+    "file-handler-cad"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/File-Cad/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "CAD 工程图查看",
+      "description": "CAD 工程图与三维实体模型查看及外部软件启动器（.step、.stp、.iges、.igs、.dxf、.dwg）。"
+    },
+    "en": {
+      "display_name": "CAD Viewer",
+      "description": "Viewer and external launcher for CAD drawings and 3D solids (.step, .stp, .iges, .igs, .dxf, .dwg)."
+    },
+    "ja": {
+      "display_name": "CAD ビューアー",
+      "description": "CAD 図面・3D ソリッドモデルの閲覧および外部アプリランチャー（.step、.stp、.iges、.igs、.dxf、.dwg）。"
+    },
+    "zh-Hant": {
+      "display_name": "CAD 工程圖檢視",
+      "description": "CAD 工程圖與 3D 實體模型檢視及外部軟體啟動器（.step、.stp、.iges、.igs、.dxf、.dwg）。"
+    }
+  },
+  "extensions": [
+    ".step",
+    ".stp",
+    ".iges",
+    ".igs",
+    ".dxf",
+    ".dwg"
+  ]
+}

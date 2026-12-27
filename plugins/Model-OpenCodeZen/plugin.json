@@ -1,0 +1,69 @@
+{
+  "name": "Model-OpenCodeZen",
+  "display_name": "OpenCode Zen",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Nous Research",
+  "description": "OpenCode Zen 与 Go 套餐的模型接入。",
+  "collection": {
+    "id": "provider-subscriptions",
+    "name": "额度聚合",
+    "order": 30,
+    "i18n": {
+      "zh": "额度聚合",
+      "en": "Quota Relays",
+      "ja": "クォータ集約",
+      "zh-Hant": "額度聚合"
+    }
+  },
+  "aliases": [
+    "opencode-zen-provider",
+    "provider-opencode-zen"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-OpenCodeZen/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "OpenCode Zen",
+      "description": "OpenCode Zen 与 Go 套餐的模型接入。"
+    },
+    "en": {
+      "display_name": "OpenCode Zen",
+      "description": "OpenCode Zen and Go plan model integration."
+    },
+    "ja": {
+      "display_name": "OpenCode Zen",
+      "description": "OpenCode Zen / Go プラン接続。"
+    },
+    "zh-Hant": {
+      "display_name": "OpenCode Zen",
+      "description": "OpenCode Zen 與 Go 方案的模型接入。"
+    }
+  },
+  "provider": {
+    "slug": "opencode-zen",
+    "auth": "oauth_external",
+    "flow": "external",
+    "cli_command": "plobi auth add opencode-zen",
+    "disconnect_command": "plobi auth remove opencode-zen",
+    "docs_url": "https://opencode.ai/"
+  },
+  "env_vars": [
+    {
+      "key": "OPENCODE_ZEN_API_KEY",
+      "provider": "opencode-zen",
+      "provider_label": "OpenCode Zen",
+      "category": "provider",
+      "description": "OpenCode Zen 与 Go 套餐的模型接入。",
+      "url": null,
+      "advanced": false,
+      "is_password": true
+    }
+  ]
+}

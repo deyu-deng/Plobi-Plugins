@@ -1,0 +1,52 @@
+{
+  "name": "Memory-Byterover",
+  "display_name": "ByteRover Memory",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "knowledge",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "Plobi",
+  "description": "把长期知识整理成可分层检索的知识树。",
+  "collection": {
+    "id": "memory",
+    "name": "记忆后端",
+    "order": 10,
+    "i18n": {
+      "zh": "记忆后端",
+      "en": "Memory Backends",
+      "ja": "メモリバックエンド",
+      "zh-Hant": "記憶後端"
+    }
+  },
+  "aliases": [
+    "byterover",
+    "memory-byterover"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Memory-Byterover/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "ByteRover Memory",
+      "description": "把长期知识整理成可分层检索的知识树。"
+    },
+    "en": {
+      "display_name": "ByteRover Memory",
+      "description": "把长期知识整理成可分层检索的知识树。"
+    },
+    "ja": {
+      "display_name": "ByteRover メモリ",
+      "description": "把长期知识整理成可分层检索的知识树。"
+    },
+    "zh-Hant": {
+      "display_name": "ByteRover 記憶",
+      "description": "把长期知识整理成可分层检索的知识树。"
+    }
+  },
+  "hooks": [
+    "on_pre_compress"
+  ]
+}

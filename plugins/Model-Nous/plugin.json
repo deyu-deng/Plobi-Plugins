@@ -1,0 +1,69 @@
+{
+  "name": "Model-Nous",
+  "display_name": "Nous Portal",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Nous Research",
+  "description": "Nous 门户上托管的模型接入。",
+  "collection": {
+    "id": "provider-accounts",
+    "name": "账号",
+    "order": 10,
+    "i18n": {
+      "zh": "账号",
+      "en": "Accounts",
+      "ja": "アカウント",
+      "zh-Hant": "帳號"
+    }
+  },
+  "aliases": [
+    "nous-provider",
+    "provider-nous"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-Nous/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Nous Portal",
+      "description": "Nous 门户上托管的模型接入。"
+    },
+    "en": {
+      "display_name": "Nous Portal",
+      "description": "Models hosted on the Nous portal."
+    },
+    "ja": {
+      "display_name": "Nous Portal",
+      "description": "Nous ポータルホステッドモデル接続。"
+    },
+    "zh-Hant": {
+      "display_name": "Nous Portal",
+      "description": "Nous 入口網站上託管的模型接入。"
+    }
+  },
+  "provider": {
+    "slug": "nous",
+    "auth": "oauth_device_code",
+    "flow": "device_code",
+    "cli_command": "plobi auth add nous",
+    "disconnect_command": "plobi auth remove nous",
+    "docs_url": "https://portal.nousresearch.com"
+  },
+  "env_vars": [
+    {
+      "key": "NOUS_API_KEY",
+      "provider": "nous",
+      "provider_label": "Nous Research",
+      "category": "provider",
+      "description": "Nous 门户上托管的模型接入。",
+      "url": "https://nousresearch.com/",
+      "advanced": false,
+      "is_password": true
+    }
+  ]
+}

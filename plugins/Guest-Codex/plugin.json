@@ -1,0 +1,96 @@
+{
+  "name": "Guest-Codex",
+  "display_name": "Codex",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "acp-guest",
+  "kind": "guest-surface",
+  "developer": "NousResearch",
+  "description": "OpenAI 的终端编码 agent（Codex），这一行是它的 ACP 适配器",
+  "collection": {
+    "id": "guest-surfaces",
+    "name": "客席终端",
+    "order": 40,
+    "i18n": {
+      "zh": "客席终端",
+      "en": "Guest Surfaces",
+      "ja": "ゲスト端末",
+      "zh-Hant": "客席終端"
+    }
+  },
+  "aliases": [
+    "codex-guest",
+    "guest-codex"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Guest-Codex/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Codex",
+      "description": "OpenAI 的终端编码 agent（Codex），这一行是它的 ACP 适配器"
+    },
+    "en": {
+      "display_name": "Codex",
+      "description": "OpenAI 的终端编码 agent（Codex），这一行是它的 ACP 适配器"
+    },
+    "ja": {
+      "display_name": "Codex",
+      "description": "OpenAI 的终端编码 agent（Codex），这一行是它的 ACP 适配器"
+    },
+    "zh-Hant": {
+      "display_name": "Codex",
+      "description": "OpenAI 的终端编码 agent（Codex），这一行是它的 ACP 适配器"
+    }
+  },
+  "projection": {
+    "skills_dir": "~/.codex/skills",
+    "skills_strategy": "symlink",
+    "mcp_config_path": "~/.codex/config.toml",
+    "mcp_format": "toml",
+    "mcp_root_key": "mcp_servers",
+    "instructions_path": "~/.codex/AGENTS.md"
+  },
+  "guest": {
+    "id": "codex",
+    "binary_name": "codex",
+    "command_env": "PLOBI_OFFLOAD_CODEX_COMMAND",
+    "extra_args_env": "PLOBI_OFFLOAD_CODEX_EXTRA_ARGS",
+    "blurb": "OpenAI 的终端编码 agent（Codex），这一行是它的 ACP 适配器",
+    "install": {
+      "command": "npm i -g @openai/codex",
+      "package": "@openai/codex",
+      "homepage": "https://github.com/openai/codex",
+      "binary": "codex",
+      "verified": true
+    },
+    "skip_flag": [
+      "--full-auto"
+    ],
+    "skip_permissions_env": "PLOBI_OFFLOAD_CODEX_FULL_AUTO",
+    "artifact_required": false,
+    "argv_template": [
+      "exec",
+      "--json",
+      "--skip-git-repo-check",
+      "{flags}",
+      "{extra}",
+      "{task}"
+    ],
+    "acp_registry_id": "codex-acp",
+    "acp_command": [
+      "codex-acp"
+    ],
+    "acp_note": "官方 ACP 注册表里**有**这一家（id 是 codex-acp；11-14 那次按产品名找，漏了带 -acp 后缀的那几家）；11-16 真跑：入口起得来（**另一个可执行文件** codex-acp），但它说「Authentication required」⇒ 没登录；11-16 它的派活腿接上 ACP",
+    "legs": [
+      "cli",
+      "acp"
+    ],
+    "resume_note": "这一家还没有实测过的回跳旗标"
+  },
+  "software_id": "codex",
+  "order": 7
+}

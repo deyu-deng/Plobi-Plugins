@@ -1,0 +1,51 @@
+{
+  "name": "Browser-Base",
+  "display_name": "Browserbase",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "workspace",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "NousResearch",
+  "description": "Browserbase 云浏览器，支持隐身会话与代理。",
+  "collection": {
+    "id": "browsers",
+    "name": "云浏览器",
+    "order": 35,
+    "i18n": {
+      "zh": "云浏览器",
+      "en": "云浏览器",
+      "ja": "云浏览器",
+      "zh-Hant": "云浏览器"
+    }
+  },
+  "aliases": [
+    "browser-browserbase"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Browser-Base/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Browserbase",
+      "description": "Browserbase 云浏览器，支持隐身会话与代理。"
+    },
+    "en": {
+      "display_name": "Browserbase",
+      "description": "Browserbase 云浏览器，支持隐身会话与代理。"
+    },
+    "ja": {
+      "display_name": "Browserbase",
+      "description": "Browserbase 云浏览器，支持隐身会话与代理。"
+    },
+    "zh-Hant": {
+      "display_name": "Browserbase",
+      "description": "Browserbase 云浏览器，支持隐身会话与代理。"
+    }
+  },
+  "provides_browser_providers": [
+    "browserbase"
+  ]
+}

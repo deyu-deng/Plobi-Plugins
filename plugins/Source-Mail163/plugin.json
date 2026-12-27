@@ -1,0 +1,90 @@
+{
+  "name": "Source-Mail163",
+  "display_name": "网易 163 邮箱采集",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "sources",
+  "runtime": "mcp-stdio",
+  "kind": "backend",
+  "developer": "Plobi",
+  "description": "通过 IMAP 协议拉取网易 163 邮箱邮件。",
+  "collection": {
+    "id": "sources",
+    "name": "信源",
+    "order": 10,
+    "i18n": {
+      "zh": "信源",
+      "en": "Sources",
+      "ja": "情報ソース",
+      "zh-Hant": "信源"
+    }
+  },
+  "aliases": [
+    "email_163-source",
+    "source-email-163"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Source-Mail163/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "网易 163 邮箱采集",
+      "description": "通过 IMAP 协议拉取网易 163 邮箱邮件。"
+    },
+    "en": {
+      "display_name": "NetEase 163 Mail Source",
+      "description": "通过 IMAP 协议拉取网易 163 邮箱邮件。"
+    },
+    "ja": {
+      "display_name": "NetEase 163 メール収集",
+      "description": "通过 IMAP 协议拉取网易 163 邮箱邮件。"
+    },
+    "zh-Hant": {
+      "display_name": "網易 163 信箱採集",
+      "description": "通过 IMAP 协议拉取网易 163 邮箱邮件。"
+    }
+  },
+  "data_dirs": [
+    "cache"
+  ],
+  "skills": [
+    "skills"
+  ],
+  "toolsets": [
+    {
+      "key": "email_163-source",
+      "label": "163 邮箱",
+      "description": "Check status and collect NetEase 163 Mail messages via IMAP into the unified Plobi source pool.（`email_163_status` / `email_163_collect`）"
+    }
+  ],
+  "settings_schema": [
+    {
+      "key": "username",
+      "label": "163 邮箱账号",
+      "type": "string",
+      "required": true
+    },
+    {
+      "key": "password",
+      "label": "IMAP 授权码",
+      "type": "password",
+      "required": true,
+      "description": "网易邮箱设置中生成的客户端授权码。"
+    },
+    {
+      "key": "folder",
+      "label": "监听文件夹",
+      "type": "string",
+      "default": "INBOX"
+    }
+  ],
+  "mcp": {
+    "transport": "stdio",
+    "command": "python3",
+    "args": [
+      "mcp_server.py"
+    ]
+  }
+}

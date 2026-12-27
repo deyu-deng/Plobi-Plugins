@@ -1,0 +1,45 @@
+{
+  "name": "Kanban",
+  "display_name": "协作看板",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "productivity",
+  "runtime": "ui-only",
+  "kind": "standalone",
+  "developer": "Plobi",
+  "description": "多智能体协作看板——支持拖拽卡片、查看评论线程和追踪运行记录。",
+  "icon": "project",
+  "aliases": [
+    "kanban"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Kanban/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "协作看板",
+      "description": "多智能体协作看板——支持拖拽卡片、查看评论线程和追踪运行记录。"
+    },
+    "en": {
+      "display_name": "Kanban Board",
+      "description": "多智能体协作看板——支持拖拽卡片、查看评论线程和追踪运行记录。"
+    },
+    "ja": {
+      "display_name": "カンバン",
+      "description": "多智能体协作看板——支持拖拽卡片、查看评论线程和追踪运行记录。"
+    },
+    "zh-Hant": {
+      "display_name": "協作看板",
+      "description": "多智能体协作看板——支持拖拽卡片、查看评论线程和追踪运行记录。"
+    }
+  },
+  "toolsets": [
+    {
+      "key": "kanban",
+      "label": "看板",
+      "description": "多 Agent 协作任务看板工具。"
+    }
+  ]
+}

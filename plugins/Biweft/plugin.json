@@ -1,0 +1,40 @@
+{
+  "name": "Biweft",
+  "display_name": "Biweft 协同编辑",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "Plobi",
+  "description": "通过 Biweft 语义规格与覆盖层，让人类（外部 GUI 软件）与 Agent 双向协同编辑 Office（.docx / .pptx / .xlsx）等文档，支持差异提取、上下文注入与快照回滚。",
+  "aliases": [
+    "biweft"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Biweft/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Biweft 协同编辑",
+      "description": "通过 Biweft 语义规格与覆盖层，让人类（外部 GUI 软件）与 Agent 双向协同编辑 Office（.docx / .pptx / .xlsx）等文档，支持差异提取、上下文注入与快照回滚。"
+    },
+    "en": {
+      "display_name": "Biweft Co-Edit",
+      "description": "通过 Biweft 语义规格与覆盖层，让人类（外部 GUI 软件）与 Agent 双向协同编辑 Office（.docx / .pptx / .xlsx）等文档，支持差异提取、上下文注入与快照回滚。"
+    },
+    "ja": {
+      "display_name": "Biweft 共同編集",
+      "description": "通过 Biweft 语义规格与覆盖层，让人类（外部 GUI 软件）与 Agent 双向协同编辑 Office（.docx / .pptx / .xlsx）等文档，支持差异提取、上下文注入与快照回滚。"
+    },
+    "zh-Hant": {
+      "display_name": "Biweft 協同編輯",
+      "description": "通过 Biweft 语义规格与覆盖层，让人类（外部 GUI 软件）与 Agent 双向协同编辑 Office（.docx / .pptx / .xlsx）等文档，支持差异提取、上下文注入与快照回滚。"
+    }
+  },
+  "skills": [
+    "skills"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "name": "Model-Gemini",
+  "display_name": "Google Gemini",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Nous Research",
+  "description": "Google Gemini 系列模型，密钥或谷歌账号均可。",
+  "collection": {
+    "id": "provider-api-keys",
+    "name": "API 密钥",
+    "order": 20,
+    "i18n": {
+      "zh": "API 密钥",
+      "en": "API Keys",
+      "ja": "API キー",
+      "zh-Hant": "API 金鑰"
+    }
+  },
+  "aliases": [
+    "gemini-provider",
+    "provider-gemini"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-Gemini/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Google Gemini",
+      "description": "Google Gemini 系列模型，密钥或谷歌账号均可。"
+    },
+    "en": {
+      "display_name": "Google Gemini",
+      "description": "Google Gemini models via API key or Google account."
+    },
+    "ja": {
+      "display_name": "Google Gemini",
+      "description": "Google Gemini シリーズ（API キーまたは Google アカウント対応）。"
+    },
+    "zh-Hant": {
+      "display_name": "Google Gemini",
+      "description": "Google Gemini 系列模型，金鑰或 Google 帳號均可。"
+    }
+  },
+  "env_vars": [
+    {
+      "key": "GOOGLE_API_KEY",
+      "provider": "gemini",
+      "provider_label": "Google Gemini",
+      "category": "provider",
+      "description": "Google Gemini 系列模型，密钥或谷歌账号均可。",
+      "url": null,
+      "advanced": false,
+      "is_password": true
+    },
+    {
+      "key": "GEMINI_API_KEY",
+      "provider": "gemini",
+      "provider_label": "Google Gemini",
+      "category": "provider",
+      "description": "Google Gemini 系列模型，密钥或谷歌账号均可。",
+      "url": null,
+      "advanced": true,
+      "is_password": true
+    }
+  ]
+}

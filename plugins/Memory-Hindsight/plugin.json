@@ -1,0 +1,56 @@
+{
+  "name": "Memory-Hindsight",
+  "display_name": "Hindsight Memory",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "knowledge",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "Plobi",
+  "description": "长期记忆：按知识图谱组织，并做多路召回。",
+  "collection": {
+    "id": "memory",
+    "name": "记忆后端",
+    "order": 10,
+    "i18n": {
+      "zh": "记忆后端",
+      "en": "Memory Backends",
+      "ja": "メモリバックエンド",
+      "zh-Hant": "記憶後端"
+    }
+  },
+  "aliases": [
+    "hindsight",
+    "memory-hindsight"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Memory-Hindsight/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Hindsight Memory",
+      "description": "长期记忆：按知识图谱组织，并做多路召回。"
+    },
+    "en": {
+      "display_name": "Hindsight Memory",
+      "description": "长期记忆：按知识图谱组织，并做多路召回。"
+    },
+    "ja": {
+      "display_name": "Hindsight メモリ",
+      "description": "长期记忆：按知识图谱组织，并做多路召回。"
+    },
+    "zh-Hant": {
+      "display_name": "Hindsight 記憶",
+      "description": "长期记忆：按知识图谱组织，并做多路召回。"
+    }
+  },
+  "requires_env": [],
+  "hooks": [
+    "on_session_end"
+  ],
+  "pip_dependencies": [
+    "hindsight-client>=0.6.1"
+  ]
+}

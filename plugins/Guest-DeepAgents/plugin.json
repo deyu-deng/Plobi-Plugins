@@ -1,0 +1,72 @@
+{
+  "name": "Guest-DeepAgents",
+  "display_name": "DeepAgents",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "acp-guest",
+  "kind": "guest-surface",
+  "developer": "NousResearch",
+  "description": "LangChain 出品的通用／编码 agent（DeepAgents），自带电池",
+  "collection": {
+    "id": "guest-surfaces",
+    "name": "客席终端",
+    "order": 40,
+    "i18n": {
+      "zh": "客席终端",
+      "en": "Guest Surfaces",
+      "ja": "ゲスト端末",
+      "zh-Hant": "客席終端"
+    }
+  },
+  "aliases": [
+    "deepagents-guest",
+    "guest-deepagents"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Guest-DeepAgents/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "DeepAgents",
+      "description": "LangChain 出品的通用／编码 agent（DeepAgents），自带电池"
+    },
+    "en": {
+      "display_name": "DeepAgents",
+      "description": "LangChain 出品的通用／编码 agent（DeepAgents），自带电池"
+    },
+    "ja": {
+      "display_name": "DeepAgents",
+      "description": "LangChain 出品的通用／编码 agent（DeepAgents），自带电池"
+    },
+    "zh-Hant": {
+      "display_name": "DeepAgents",
+      "description": "LangChain 出品的通用／编码 agent（DeepAgents），自带电池"
+    }
+  },
+  "guest": {
+    "id": "deepagents",
+    "binary_name": "deepagents-acp",
+    "command_env": "PLOBI_OFFLOAD_DEEPAGENTS_COMMAND",
+    "extra_args_env": "PLOBI_OFFLOAD_DEEPAGENTS_EXTRA_ARGS",
+    "blurb": "LangChain 出品的通用／编码 agent（DeepAgents），自带电池",
+    "install": {
+      "command": "npm i -g deepagents-acp@0.1.7",
+      "package": "deepagents-acp",
+      "homepage": "https://docs.langchain.com/oss/javascript/deepagents/overview",
+      "binary": "deepagents-acp",
+      "note": "ACP 官方注册表收录（id「deepagents」）；安装命令照官方分发写的（registry 与 npm 现核），没在本机实测过。派活腿走 ACP（入口 deepagents-acp（入口就是它自己，无旗标），照官方注册表写的，未实测）",
+      "verified": true
+    },
+    "acp_registry_id": "deepagents",
+    "acp_note": "官方 ACP 注册表收录（id「deepagents」）；入口 deepagents-acp（入口就是它自己，无旗标）（照注册表写的，本机没装 ⇒ 未实测）",
+    "legs": [
+      "acp"
+    ],
+    "resume_note": "这一家还没有实测过的回跳旗标"
+  },
+  "software_id": "deepagents",
+  "order": 28
+}

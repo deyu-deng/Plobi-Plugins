@@ -1,0 +1,49 @@
+{
+  "name": "Model-Custom",
+  "display_name": "自定义接口",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Nous Research",
+  "description": "自建或本地兼容接口，填地址和密钥即可。",
+  "collection": {
+    "id": "provider-api-keys",
+    "name": "API 密钥",
+    "order": 20,
+    "i18n": {
+      "zh": "API 密钥",
+      "en": "API Keys",
+      "ja": "API キー",
+      "zh-Hant": "API 金鑰"
+    }
+  },
+  "aliases": [
+    "custom-provider",
+    "provider-custom"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-Custom/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "自定义接口",
+      "description": "自建或本地兼容接口，填地址和密钥即可。"
+    },
+    "en": {
+      "display_name": "Custom Endpoint",
+      "description": "Self-hosted or local OpenAI-compatible endpoint with custom base URL and API key."
+    },
+    "ja": {
+      "display_name": "カスタムエンドポイント",
+      "description": "自社ホスティングやローカル互換エンドポイント（URL とキーを指定）。"
+    },
+    "zh-Hant": {
+      "display_name": "自訂介面",
+      "description": "自建或本機相容介面，填網址和金鑰即可。"
+    }
+  }
+}

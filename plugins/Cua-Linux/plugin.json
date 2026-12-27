@@ -1,0 +1,49 @@
+{
+  "name": "Cua-Linux",
+  "display_name": "桌面操控（Linux）",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "core",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "Plobi",
+  "description": "Linux 平台 Computer-Use 桌面控制官方插件（自动识别 Wayland/X11，支持 AT-SPI、xdg-desktop-portal RemoteDesktop、wtype、ydotool、xdotool 与 CDP WebSocket）。",
+  "aliases": [
+    "cua-driver-linux"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Cua-Linux/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "桌面操控（Linux）",
+      "description": "Linux 平台 Computer-Use 桌面控制官方插件（自动识别 Wayland/X11，支持 AT-SPI、xdg-desktop-portal RemoteDesktop、wtype、ydotool、xdotool 与 CDP WebSocket）。"
+    },
+    "en": {
+      "display_name": "Computer Use (Linux)",
+      "description": "Official Linux Computer-Use desktop control plugin (auto-detects Wayland/X11; supports AT-SPI, xdg-desktop-portal, wtype, ydotool, xdotool, and CDP WebSocket)."
+    },
+    "ja": {
+      "display_name": "デスクトップ操作（Linux）",
+      "description": "Linux 向け公式 Computer-Use プラグイン（Wayland/X11 自動判定、AT-SPI、xdg-desktop-portal、wtype、ydotool、xdotool、CDP WebSocket 対応）。"
+    },
+    "zh-Hant": {
+      "display_name": "桌面操控（Linux）",
+      "description": "Linux 平台 Computer-Use 桌面控制官方外掛（自動辨識 Wayland/X11，支援 AT-SPI、xdg-desktop-portal RemoteDesktop、wtype、ydotool、xdotool 與 CDP WebSocket）。"
+    }
+  },
+  "platform": "linux",
+  "toolsets": [
+    {
+      "key": "computer_use_linux",
+      "label": "Linux 桌面控制",
+      "description": "基于 Wayland/X11 与 CDP 的 Linux 桌面操作工具。"
+    }
+  ],
+  "skills": [
+    "skills"
+  ],
+  "binary": "bin/cua-driver-linux"
+}

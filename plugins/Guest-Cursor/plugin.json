@@ -1,0 +1,151 @@
+{
+  "name": "Guest-Cursor",
+  "display_name": "Cursor 客席",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "acp-guest",
+  "kind": "guest-surface",
+  "developer": "NousResearch",
+  "description": "在客席设置里挂上 Cursor，首席可以指挥它里面的会话。",
+  "collection": {
+    "id": "guest-surfaces",
+    "name": "客席终端",
+    "order": 40,
+    "i18n": {
+      "zh": "客席终端",
+      "en": "Guest Surfaces",
+      "ja": "ゲスト端末",
+      "zh-Hant": "客席終端"
+    }
+  },
+  "aliases": [
+    "cursor-guest",
+    "guest-cursor"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Guest-Cursor/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Cursor 客席",
+      "description": "在客席设置里挂上 Cursor，首席可以指挥它里面的会话。"
+    },
+    "en": {
+      "display_name": "Cursor guest",
+      "description": "在客席设置里挂上 Cursor，首席可以指挥它里面的会话。"
+    },
+    "ja": {
+      "display_name": "Cursor 客席",
+      "description": "在客席设置里挂上 Cursor，首席可以指挥它里面的会话。"
+    },
+    "zh-Hant": {
+      "display_name": "Cursor 客席",
+      "description": "在客席设置里挂上 Cursor，首席可以指挥它里面的会话。"
+    }
+  },
+  "projection": {
+    "skills_dir": "~/.cursor/skills",
+    "skills_strategy": "copy",
+    "mcp_config_path": "~/.cursor/mcp.json",
+    "mcp_format": "json",
+    "mcp_root_key": "mcpServers"
+  },
+  "guest": {
+    "id": "cursor",
+    "blurb": "Cursor 编辑器：支持读取本地 state.vscdb 会话，命令行派活需单独安装 agent CLI。",
+    "binary_name": "cursor",
+    "gui_app": "Cursor",
+    "cli_dirs": [
+      "/Applications/Cursor.app/Contents/Resources/app/bin"
+    ],
+    "command_env": "",
+    "extra_args_env": "",
+    "offloadable": false,
+    "install": {
+      "command": "irm 'https://cursor.com/install?win32=true' | iex",
+      "homepage": "https://cursor.com/docs/cli/overview",
+      "binary": "agent",
+      "note": "Cursor CLI 装完的命令叫 agent（官方文档现读）；这台机器上只有编辑器，那个命令不叫 agent；这一家还没接派活腿",
+      "verified": true
+    },
+    "session": {
+      "vendor": "cursor",
+      "shape": "sqlite-kv-json",
+      "transcript_shape": "sqlite-kv-json",
+      "order": 4,
+      "db_rule": {
+        "candidates": [
+          "env:CURSOR_HOME|User/globalStorage/state.vscdb",
+          "localappdata:Cursor|User/globalStorage/state.vscdb",
+          "appdata:Cursor|User/globalStorage/state.vscdb",
+          "literal:D:/Data/AppData/Cursor|User/globalStorage/state.vscdb",
+          "home:.cursor|User/globalStorage/state.vscdb"
+        ],
+        "pick": "env-or-first-existing"
+      },
+      "db_resolver": "cursor_db",
+      "id_column": "composerId",
+      "title_source": "first-user",
+      "updated_mode": "column-epoch-ms",
+      "updated_column": "lastUpdatedAt",
+      "updated_fallback_column": "createdAt",
+      "table": "composerHeaders",
+      "archived_column": "isArchived",
+      "skip_id_prefixes": [
+        "draft-"
+      ],
+      "skip_ids": [
+        "empty-state-draft"
+      ],
+      "readable_mode": "db-and-sessions",
+      "missing_reason": "没找到 Cursor 的 state.vscdb",
+      "empty_reason": "Cursor 这台机器上没留下可读的对话",
+      "headers_table": "composerHeaders",
+      "kv_table": "cursorDiskKV",
+      "kv_key_prefix": "composerData:",
+      "workspace_column": "workspaceId",
+      "workspace_json_keys": [
+        "folder",
+        "workspace",
+        "configuration"
+      ],
+      "kv_map_key": "conversationMap",
+      "kv_order_key": "fullConversationHeadersOnly",
+      "kv_role_types": [
+        [
+          1,
+          "user"
+        ],
+        [
+          "user",
+          "user"
+        ],
+        [
+          2,
+          "assistant"
+        ],
+        [
+          "assistant",
+          "assistant"
+        ]
+      ],
+      "kv_text_keys": [
+        "text",
+        "richText"
+      ]
+    }
+  },
+  "software_id": "cursor",
+  "order": 3,
+  "route": {
+    "surface": "cursor",
+    "path": "hid",
+    "reason": "Cursor 有 HID 适配器，直接点它的界面",
+    "fallback": "bezel"
+  },
+  "hid_surface": "cursor",
+  "hid_adapter": "cursor:CursorAdapter"
+}

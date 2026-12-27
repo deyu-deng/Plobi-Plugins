@@ -1,0 +1,71 @@
+{
+  "name": "Model-DeepInfra",
+  "display_name": "DeepInfra",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Nous Research",
+  "description": "DeepInfra 开源模型接入。",
+  "collection": {
+    "id": "provider-api-keys",
+    "name": "API 密钥",
+    "order": 20,
+    "i18n": {
+      "zh": "API 密钥",
+      "en": "API Keys",
+      "ja": "API キー",
+      "zh-Hant": "API 金鑰"
+    }
+  },
+  "aliases": [
+    "deepinfra-provider",
+    "provider-deepinfra"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-DeepInfra/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "DeepInfra",
+      "description": "DeepInfra 开源模型接入。"
+    },
+    "en": {
+      "display_name": "DeepInfra",
+      "description": "DeepInfra open-weight model integration."
+    },
+    "ja": {
+      "display_name": "DeepInfra",
+      "description": "DeepInfra オープンモデル接続。"
+    },
+    "zh-Hant": {
+      "display_name": "DeepInfra",
+      "description": "DeepInfra 開源模型接入。"
+    }
+  },
+  "env_vars": [
+    {
+      "key": "DEEPINFRA_API_KEY",
+      "provider": "deepinfra",
+      "provider_label": "DeepInfra",
+      "category": "provider",
+      "description": "DeepInfra 开源模型接入。",
+      "url": "https://deepinfra.com/dash/api_keys",
+      "advanced": false,
+      "is_password": true
+    },
+    {
+      "key": "DEEPINFRA_BASE_URL",
+      "provider": "deepinfra",
+      "provider_label": "DeepInfra",
+      "category": "provider",
+      "description": "DeepInfra 开源模型接入。",
+      "url": "https://deepinfra.com/dash/api_keys",
+      "advanced": true,
+      "is_password": false
+    }
+  ]
+}

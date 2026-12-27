@@ -1,0 +1,49 @@
+{
+  "name": "Image-Codex",
+  "display_name": "OpenAI Codex Images",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "media",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "NousResearch",
+  "description": "用 ChatGPT 账号生成图片，登录一次即可。",
+  "collection": {
+    "id": "media-gen",
+    "name": "图像与视频生成",
+    "order": 30,
+    "i18n": {
+      "zh": "图像与视频生成",
+      "en": "Image & Video Generation",
+      "ja": "画像・動画生成",
+      "zh-Hant": "圖像與影片生成"
+    }
+  },
+  "aliases": [
+    "image-gen-openai-codex",
+    "openai-codex"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Image-Codex/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "OpenAI Codex Images",
+      "description": "用 ChatGPT 账号生成图片，登录一次即可。"
+    },
+    "en": {
+      "display_name": "OpenAI Codex Images",
+      "description": "用 ChatGPT 账号生成图片，登录一次即可。"
+    },
+    "ja": {
+      "display_name": "OpenAI Codex 画像生成",
+      "description": "用 ChatGPT 账号生成图片，登录一次即可。"
+    },
+    "zh-Hant": {
+      "display_name": "OpenAI Codex 生成圖片",
+      "description": "用 ChatGPT 账号生成图片，登录一次即可。"
+    }
+  }
+}

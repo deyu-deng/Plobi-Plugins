@@ -1,0 +1,57 @@
+{
+  "name": "Model-GeminiAcp",
+  "display_name": "Gemini CLI（免费额度）",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Plobi",
+  "description": "借本机 Gemini CLI 用它的免费额度。",
+  "collection": {
+    "id": "provider-subscriptions",
+    "name": "额度聚合",
+    "order": 30,
+    "i18n": {
+      "zh": "额度聚合",
+      "en": "Quota Relays",
+      "ja": "クォータ集約",
+      "zh-Hant": "額度聚合"
+    }
+  },
+  "aliases": [
+    "gemini-acp-provider",
+    "provider-gemini-acp"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-GeminiAcp/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Gemini CLI（免费额度）",
+      "description": "借本机 Gemini CLI 用它的免费额度。"
+    },
+    "en": {
+      "display_name": "Gemini CLI (Free Tier)",
+      "description": "Use free quota through a local Gemini CLI."
+    },
+    "ja": {
+      "display_name": "Gemini CLI（無料枠）",
+      "description": "ローカルの Gemini CLI の無料枠を利用します。"
+    },
+    "zh-Hant": {
+      "display_name": "Gemini CLI（免費額度）",
+      "description": "借本機 Gemini CLI 用它的免費額度。"
+    }
+  },
+  "provider": {
+    "slug": "gemini-acp",
+    "auth": "external_process",
+    "flow": "external",
+    "cli_command": "plobi auth add gemini-acp",
+    "disconnect_command": null,
+    "docs_url": "https://github.com/google-gemini/gemini-cli"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Core",
+  "display_name": "核心运行时",
+  "version": "0.1.0",
+  "origin": "system",
+  "category": "core",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "Plobi",
+  "description": "Plobi 的运行时底座：任务队列、算力调度与手机遥控。",
+  "aliases": [
+    "core"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Core/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "核心运行时",
+      "description": "Plobi 的运行时底座：任务队列、算力调度与手机遥控。"
+    },
+    "en": {
+      "display_name": "Core Runtime",
+      "description": "Plobi runtime foundation: task queue, compute scheduling, and mobile remote control."
+    },
+    "ja": {
+      "display_name": "コアランタイム",
+      "description": "Plobi のランタイム基盤：タスクキュー、計算資源スケジューリング、モバイルリモコン。"
+    },
+    "zh-Hant": {
+      "display_name": "核心執行環境",
+      "description": "Plobi 的執行時底座：任務佇列、算力排程與手機遙控。"
+    }
+  },
+  "hooks": [
+    "pre_gateway_dispatch",
+    "pre_llm_call"
+  ]
+}

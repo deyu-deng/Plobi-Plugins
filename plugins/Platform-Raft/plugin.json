@@ -1,0 +1,58 @@
+{
+  "name": "Platform-Raft",
+  "display_name": "Raft",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "comms",
+  "runtime": "ui-only",
+  "kind": "platform",
+  "developer": "botiverse",
+  "description": "Raft 消息渠道适配器（设置代理配置标识后自动启用）。",
+  "collection": {
+    "id": "platforms",
+    "name": "消息与渠道",
+    "order": 20,
+    "i18n": {
+      "zh": "消息与渠道",
+      "en": "Messaging & Channels",
+      "ja": "メッセージングとチャネル",
+      "zh-Hant": "訊息與管道"
+    }
+  },
+  "aliases": [
+    "platform-raft",
+    "raft-platform"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Platform-Raft/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Raft",
+      "description": "Raft 消息渠道适配器（设置代理配置标识后自动启用）。"
+    },
+    "en": {
+      "display_name": "Raft",
+      "description": "Raft 消息渠道适配器（设置代理配置标识后自动启用）。"
+    },
+    "ja": {
+      "display_name": "Raft",
+      "description": "Raft 消息渠道适配器（设置代理配置标识后自动启用）。"
+    },
+    "zh-Hant": {
+      "display_name": "Raft",
+      "description": "Raft 消息渠道适配器（设置代理配置标识后自动启用）。"
+    }
+  },
+  "requires_env": [
+    {
+      "name": "RAFT_PROFILE",
+      "description": "Raft agent profile slug — auto-enables the adapter when set",
+      "prompt": "Raft agent profile",
+      "password": false,
+      "category": "setting"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "name": "Platform-Sms",
+  "display_name": "短信",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "comms",
+  "runtime": "ui-only",
+  "kind": "platform",
+  "developer": "NousResearch",
+  "description": "短信消息渠道适配器（支持定时任务与通知默认号码）。",
+  "collection": {
+    "id": "platforms",
+    "name": "消息与渠道",
+    "order": 20,
+    "i18n": {
+      "zh": "消息与渠道",
+      "en": "Messaging & Channels",
+      "ja": "メッセージングとチャネル",
+      "zh-Hant": "訊息與管道"
+    }
+  },
+  "aliases": [
+    "platform-sms",
+    "sms-platform"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Platform-Sms/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "短信",
+      "description": "短信消息渠道适配器（支持定时任务与通知默认号码）。"
+    },
+    "en": {
+      "display_name": "SMS",
+      "description": "短信消息渠道适配器（支持定时任务与通知默认号码）。"
+    },
+    "ja": {
+      "display_name": "SMS",
+      "description": "短信消息渠道适配器（支持定时任务与通知默认号码）。"
+    },
+    "zh-Hant": {
+      "display_name": "簡訊",
+      "description": "短信消息渠道适配器（支持定时任务与通知默认号码）。"
+    }
+  },
+  "requires_env": [
+    {
+      "name": "TWILIO_ACCOUNT_SID",
+      "description": "Twilio Account SID",
+      "prompt": "Twilio Account SID",
+      "url": "https://www.twilio.com/",
+      "password": false
+    },
+    {
+      "name": "TWILIO_AUTH_TOKEN",
+      "description": "Twilio Auth Token",
+      "prompt": "Twilio Auth Token",
+      "password": true
+    },
+    {
+      "name": "TWILIO_PHONE_NUMBER",
+      "description": "Twilio phone number (SMS-capable, E.164 format)",
+      "prompt": "Twilio phone number",
+      "password": false
+    }
+  ],
+  "optional_env": [
+    {
+      "name": "SMS_ALLOWED_USERS",
+      "description": "Comma-separated phone numbers allowed to talk to the bot",
+      "prompt": "Allowed users (comma-separated)",
+      "password": false
+    },
+    {
+      "name": "SMS_HOME_CHANNEL",
+      "description": "Default phone number for cron / notification delivery",
+      "prompt": "Home number",
+      "password": false
+    }
+  ]
+}

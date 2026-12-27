@@ -1,0 +1,56 @@
+{
+  "name": "Memory-OpenViking",
+  "display_name": "OpenViking Memory",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "knowledge",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "Plobi",
+  "description": "按会话管理的记忆库，可像翻目录一样浏览。",
+  "collection": {
+    "id": "memory",
+    "name": "记忆后端",
+    "order": 10,
+    "i18n": {
+      "zh": "记忆后端",
+      "en": "Memory Backends",
+      "ja": "メモリバックエンド",
+      "zh-Hant": "記憶後端"
+    }
+  },
+  "aliases": [
+    "memory-openviking",
+    "openviking"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Memory-OpenViking/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "OpenViking Memory",
+      "description": "按会话管理的记忆库，可像翻目录一样浏览。"
+    },
+    "en": {
+      "display_name": "OpenViking Memory",
+      "description": "按会话管理的记忆库，可像翻目录一样浏览。"
+    },
+    "ja": {
+      "display_name": "OpenViking メモリ",
+      "description": "按会话管理的记忆库，可像翻目录一样浏览。"
+    },
+    "zh-Hant": {
+      "display_name": "OpenViking 記憶",
+      "description": "按会话管理的记忆库，可像翻目录一样浏览。"
+    }
+  },
+  "requires_env": [],
+  "hooks": [
+    "on_session_end"
+  ],
+  "pip_dependencies": [
+    "httpx"
+  ]
+}

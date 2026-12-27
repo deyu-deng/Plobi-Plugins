@@ -1,0 +1,67 @@
+{
+  "name": "Guest-FastAgent",
+  "display_name": "Fast Agent",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "acp-guest",
+  "kind": "guest-surface",
+  "developer": "NousResearch",
+  "description": "MCP 优先的 agent 框架（fast-agent），这一行是它的 ACP 入口",
+  "collection": {
+    "id": "guest-surfaces",
+    "name": "客席终端",
+    "order": 40,
+    "i18n": {
+      "zh": "客席终端",
+      "en": "Guest Surfaces",
+      "ja": "ゲスト端末",
+      "zh-Hant": "客席終端"
+    }
+  },
+  "aliases": [
+    "fast-agent-guest",
+    "guest-fast-agent"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Guest-FastAgent/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Fast Agent",
+      "description": "MCP 优先的 agent 框架（fast-agent），这一行是它的 ACP 入口"
+    },
+    "en": {
+      "display_name": "Fast Agent",
+      "description": "MCP 优先的 agent 框架（fast-agent），这一行是它的 ACP 入口"
+    },
+    "ja": {
+      "display_name": "Fast Agent",
+      "description": "MCP 优先的 agent 框架（fast-agent），这一行是它的 ACP 入口"
+    },
+    "zh-Hant": {
+      "display_name": "Fast Agent",
+      "description": "MCP 优先的 agent 框架（fast-agent），这一行是它的 ACP 入口"
+    }
+  },
+  "guest": {
+    "id": "fast-agent",
+    "binary_name": "fast-agent-acp",
+    "command_env": "PLOBI_OFFLOAD_FAST_AGENT_COMMAND",
+    "extra_args_env": "PLOBI_OFFLOAD_FAST_AGENT_EXTRA_ARGS",
+    "offloadable": false,
+    "blurb": "MCP 优先的 agent 框架（fast-agent），这一行是它的 ACP 入口",
+    "install": {
+      "command": "uvx fast-agent-acp==0.10.1 -x",
+      "package": "fast-agent-acp==0.10.1",
+      "homepage": "https://fast-agent.ai",
+      "binary": "fast-agent-acp",
+      "note": "ACP 官方注册表收录（id「fast-agent」）；安装命令照官方分发写的（registry 现核），没在本机实测过。这一家还没接派活腿",
+      "verified": true
+    }
+  },
+  "software_id": "fast-agent",
+  "order": 32
+}

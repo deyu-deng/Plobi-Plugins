@@ -1,0 +1,70 @@
+{
+  "name": "Guest-Corust",
+  "display_name": "Corust Agent",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "acp-guest",
+  "kind": "guest-surface",
+  "developer": "NousResearch",
+  "description": "Rust 方向的编码 agent（Corust），官方自称「老练的 Rust 搭档一起写」",
+  "collection": {
+    "id": "guest-surfaces",
+    "name": "客席终端",
+    "order": 40,
+    "i18n": {
+      "zh": "客席终端",
+      "en": "Guest Surfaces",
+      "ja": "ゲスト端末",
+      "zh-Hant": "客席終端"
+    }
+  },
+  "aliases": [
+    "corust-guest",
+    "guest-corust"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Guest-Corust/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Corust Agent",
+      "description": "Rust 方向的编码 agent（Corust），官方自称「老练的 Rust 搭档一起写」"
+    },
+    "en": {
+      "display_name": "Corust Agent",
+      "description": "Rust 方向的编码 agent（Corust），官方自称「老练的 Rust 搭档一起写」"
+    },
+    "ja": {
+      "display_name": "Corust Agent",
+      "description": "Rust 方向的编码 agent（Corust），官方自称「老练的 Rust 搭档一起写」"
+    },
+    "zh-Hant": {
+      "display_name": "Corust Agent",
+      "description": "Rust 方向的编码 agent（Corust），官方自称「老练的 Rust 搭档一起写」"
+    }
+  },
+  "guest": {
+    "id": "corust",
+    "binary_name": "corust-agent-acp",
+    "command_env": "PLOBI_OFFLOAD_CORUST_COMMAND",
+    "extra_args_env": "PLOBI_OFFLOAD_CORUST_EXTRA_ARGS",
+    "blurb": "Rust 方向的编码 agent（Corust），官方自称「老练的 Rust 搭档一起写」",
+    "install": {
+      "homepage": "https://github.com/Corust-ai/corust-agent-release",
+      "binary": "corust-agent-acp",
+      "note": "ACP 官方注册表收录（id「corust-agent」）；官方分发是二进制压缩包，按官网装。派活腿走 ACP（入口 corust-agent-acp（入口就是它自己，无旗标），照官方注册表写的，未实测）",
+      "verified": true
+    },
+    "acp_registry_id": "corust-agent",
+    "acp_note": "官方 ACP 注册表收录（id「corust-agent」）；入口 corust-agent-acp（入口就是它自己，无旗标）（照注册表写的，本机没装 ⇒ 未实测）",
+    "legs": [
+      "acp"
+    ],
+    "resume_note": "这一家还没有实测过的回跳旗标"
+  },
+  "software_id": "corust",
+  "order": 26
+}

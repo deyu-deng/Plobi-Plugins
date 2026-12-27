@@ -1,0 +1,65 @@
+{
+  "name": "Guest-Crush",
+  "display_name": "Crush",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "acp-guest",
+  "kind": "guest-surface",
+  "developer": "NousResearch",
+  "description": "Charm 的终端编码 agent（Crush），agentic coding 主打好看好用",
+  "collection": {
+    "id": "guest-surfaces",
+    "name": "客席终端",
+    "order": 40,
+    "i18n": {
+      "zh": "客席终端",
+      "en": "Guest Surfaces",
+      "ja": "ゲスト端末",
+      "zh-Hant": "客席終端"
+    }
+  },
+  "aliases": [
+    "crush-guest",
+    "guest-crush"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Guest-Crush/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Crush",
+      "description": "Charm 的终端编码 agent（Crush），agentic coding 主打好看好用"
+    },
+    "en": {
+      "display_name": "Crush",
+      "description": "Charm 的终端编码 agent（Crush），agentic coding 主打好看好用"
+    },
+    "ja": {
+      "display_name": "Crush",
+      "description": "Charm 的终端编码 agent（Crush），agentic coding 主打好看好用"
+    },
+    "zh-Hant": {
+      "display_name": "Crush",
+      "description": "Charm 的终端编码 agent（Crush），agentic coding 主打好看好用"
+    }
+  },
+  "guest": {
+    "id": "crush",
+    "binary_name": "crush",
+    "command_env": "PLOBI_OFFLOAD_CRUSH_COMMAND",
+    "extra_args_env": "PLOBI_OFFLOAD_CRUSH_EXTRA_ARGS",
+    "offloadable": false,
+    "blurb": "Charm 的终端编码 agent（Crush），agentic coding 主打好看好用",
+    "install": {
+      "homepage": "https://charm.land/crush/",
+      "binary": "crush",
+      "note": "它不在 ACP 官方注册表里 ⇒ 这一家还没接派活腿；官方安装方式见官网（PyPI 上那个同名包是另一个库，不是它）",
+      "verified": true
+    }
+  },
+  "software_id": "crush",
+  "order": 19
+}

@@ -1,0 +1,71 @@
+{
+  "name": "Model-Groq",
+  "display_name": "Groq",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Plobi",
+  "description": "Groq 高速推理模型供应商插件。",
+  "collection": {
+    "id": "provider-api-keys",
+    "name": "API 密钥",
+    "order": 20,
+    "i18n": {
+      "zh": "API 密钥",
+      "en": "API Keys",
+      "ja": "API キー",
+      "zh-Hant": "API 金鑰"
+    }
+  },
+  "aliases": [
+    "groq-provider",
+    "provider-groq"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-Groq/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Groq",
+      "description": "Groq 高速推理模型供应商插件。"
+    },
+    "en": {
+      "display_name": "Groq",
+      "description": "Groq high-speed inference provider plugin."
+    },
+    "ja": {
+      "display_name": "Groq",
+      "description": "Groq 高速推論プロバイダープラグイン。"
+    },
+    "zh-Hant": {
+      "display_name": "Groq",
+      "description": "Groq 高速推理模型供應商外掛。"
+    }
+  },
+  "env_vars": [
+    {
+      "key": "GROQ_API_KEY",
+      "provider": "groq",
+      "provider_label": "Groq",
+      "category": "provider",
+      "description": "API key for Groq",
+      "url": "https://console.groq.com/keys",
+      "advanced": false,
+      "is_password": true
+    },
+    {
+      "key": "GROQ_BASE_URL",
+      "provider": "groq",
+      "provider_label": "Groq",
+      "category": "provider",
+      "description": "Optional Groq API base URL override",
+      "url": "https://console.groq.com/keys",
+      "advanced": true,
+      "is_password": false
+    }
+  ]
+}

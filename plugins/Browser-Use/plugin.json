@@ -1,0 +1,51 @@
+{
+  "name": "Browser-Use",
+  "display_name": "Browser Use",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "workspace",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "NousResearch",
+  "description": "Browser Use 云浏览器，让助手在云端开网页干活。",
+  "collection": {
+    "id": "browsers",
+    "name": "云浏览器",
+    "order": 35,
+    "i18n": {
+      "zh": "云浏览器",
+      "en": "云浏览器",
+      "ja": "云浏览器",
+      "zh-Hant": "云浏览器"
+    }
+  },
+  "aliases": [
+    "browser-browser-use"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Browser-Use/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Browser Use",
+      "description": "Browser Use 云浏览器，让助手在云端开网页干活。"
+    },
+    "en": {
+      "display_name": "Browser Use",
+      "description": "Browser Use 云浏览器，让助手在云端开网页干活。"
+    },
+    "ja": {
+      "display_name": "Browser Use",
+      "description": "Browser Use 云浏览器，让助手在云端开网页干活。"
+    },
+    "zh-Hant": {
+      "display_name": "Browser Use",
+      "description": "Browser Use 云浏览器，让助手在云端开网页干活。"
+    }
+  },
+  "provides_browser_providers": [
+    "browser-use"
+  ]
+}

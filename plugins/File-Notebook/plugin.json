@@ -1,0 +1,54 @@
+{
+  "name": "File-Notebook",
+  "display_name": "Notebook 与压缩包",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "workspace",
+  "runtime": "ui-only",
+  "kind": "ui",
+  "developer": "Plobi",
+  "description": "预览 Jupyter Notebook 并查看压缩包内容（.ipynb、.zip、.tar、.gz）。",
+  "collection": {
+    "id": "file-handlers",
+    "name": "文件处理器",
+    "order": 25,
+    "i18n": {
+      "zh": "文件处理器",
+      "en": "File Handlers",
+      "ja": "ファイルハンドラー",
+      "zh-Hant": "檔案處理器"
+    }
+  },
+  "aliases": [
+    "file-handler-notebook-archive"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/File-Notebook/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Notebook 与压缩包",
+      "description": "预览 Jupyter Notebook 并查看压缩包内容（.ipynb、.zip、.tar、.gz）。"
+    },
+    "en": {
+      "display_name": "Notebook & Archive",
+      "description": "Preview Jupyter Notebooks and inspect archive contents (.ipynb, .zip, .tar, .gz)."
+    },
+    "ja": {
+      "display_name": "Notebook とアーカイブ",
+      "description": "Jupyter Notebook のプレビューとアーカイブ内容の確認（.ipynb、.zip、.tar、.gz）。"
+    },
+    "zh-Hant": {
+      "display_name": "Notebook 與壓縮包",
+      "description": "預覽 Jupyter Notebook 並檢視壓縮檔內容（.ipynb、.zip、.tar、.gz）。"
+    }
+  },
+  "extensions": [
+    ".ipynb",
+    ".zip",
+    ".tar",
+    ".gz"
+  ]
+}

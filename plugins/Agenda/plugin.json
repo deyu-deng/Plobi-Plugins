@@ -1,0 +1,125 @@
+{
+  "name": "Agenda",
+  "display_name": "日程",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "productivity",
+  "runtime": "mcp-stdio",
+  "kind": "ui",
+  "developer": "Plobi",
+  "description": "在聊天里回一句确认，就能批掉待办，不必等模型。",
+  "aliases": [
+    "agenda"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Agenda/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "日程",
+      "description": "在聊天里回一句确认，就能批掉待办，不必等模型。"
+    },
+    "en": {
+      "display_name": "Agenda",
+      "description": "Confirm pending agenda items right from chat without waiting for the model."
+    },
+    "ja": {
+      "display_name": "予定",
+      "description": "チャットで確認の一言を返すだけで、モデルを待たずに予定を処理できます。"
+    },
+    "zh-Hant": {
+      "display_name": "行程",
+      "description": "在聊天裡回一句確認，就能批掉待辦，不必等模型。"
+    }
+  },
+  "slots": [
+    {
+      "slot": "agenda",
+      "id": "agenda",
+      "position": "settings",
+      "region": "sections",
+      "kind": "section",
+      "icon": "calendar",
+      "label": "日程",
+      "labelKey": "sidebar.nav.agenda",
+      "order": 60
+    },
+    {
+      "slot": "sidebar/bottom/agenda",
+      "id": "agenda",
+      "position": "sidebar",
+      "region": "bottom",
+      "kind": "status-item",
+      "order": 40,
+      "shape": {
+        "icon": true,
+        "label": false
+      },
+      "icon": "calendar",
+      "labelKey": "sidebar.nav.agenda",
+      "route": "/agenda",
+      "pipeline": "statusbar",
+      "opens": "overlay"
+    },
+    {
+      "slot": "workspace/tabs/agenda",
+      "id": "agenda",
+      "position": "workspace",
+      "region": "tabs",
+      "kind": "entry-row",
+      "order": 20,
+      "shape": {
+        "icon": true,
+        "label": true
+      },
+      "icon": "calendar",
+      "labelKey": "workbench.tabs.agenda",
+      "view": "agenda",
+      "shells": [
+        "l1",
+        "l2"
+      ],
+      "descriptionKey": "workbench.actions.agenda"
+    }
+  ],
+  "toolsets": [
+    {
+      "key": "agenda",
+      "label": "日程",
+      "description": "读写日程（`agenda_read` / `agenda_write`）。"
+    }
+  ],
+  "skills": [
+    "skills"
+  ],
+  "data_dirs": [
+    "agenda"
+  ],
+  "mcp": {
+    "transport": "stdio",
+    "command": "plobi",
+    "args": [
+      "mcp",
+      "agenda"
+    ]
+  },
+  "hooks": [
+    "pre_gateway_dispatch"
+  ],
+  "config": [
+    {
+      "key": "inline_replies",
+      "type": "boolean",
+      "label": "消息里当场结账",
+      "description": "开着时「确认 3 / 忽略 3」由插件自己办掉、同渠道回一句，不惊动模型； 关掉就交回对话，让模型自己看。"
+    },
+    {
+      "key": "usage_hint",
+      "type": "string",
+      "label": "格式不对时的回话",
+      "description": "回复看着像命令却读不出编号（「确认」「忽略12。」）时，原话回这一句。 会被当成纯文本发回去，别塞太多字。"
+    }
+  ]
+}

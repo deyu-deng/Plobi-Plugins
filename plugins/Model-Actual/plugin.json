@@ -1,0 +1,61 @@
+{
+  "name": "Model-Actual",
+  "display_name": "Actual",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Nous Research",
+  "description": "Actual Computer 模型接入。",
+  "collection": {
+    "id": "provider-api-keys",
+    "name": "API 密钥",
+    "order": 20,
+    "i18n": {
+      "zh": "API 密钥",
+      "en": "API Keys",
+      "ja": "API キー",
+      "zh-Hant": "API 金鑰"
+    }
+  },
+  "aliases": [
+    "actual-provider",
+    "provider-actual"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-Actual/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Actual",
+      "description": "Actual Computer 模型接入。"
+    },
+    "en": {
+      "display_name": "Actual",
+      "description": "Actual Computer model integration."
+    },
+    "ja": {
+      "display_name": "Actual",
+      "description": "Actual Computer モデル接続。"
+    },
+    "zh-Hant": {
+      "display_name": "Actual",
+      "description": "Actual Computer 模型接入。"
+    }
+  },
+  "env_vars": [
+    {
+      "key": "ACTUAL_API_KEY",
+      "provider": "actual",
+      "provider_label": "Actual Computer",
+      "category": "provider",
+      "description": "Actual Computer 模型接入。",
+      "url": "https://actual.inc",
+      "advanced": false,
+      "is_password": true
+    }
+  ]
+}

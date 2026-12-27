@@ -1,0 +1,52 @@
+{
+  "name": "Image-Xai",
+  "display_name": "xAI Images",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "media",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "Julien Talbot",
+  "description": "用 xAI 生成图片，文字描述直接出图。",
+  "collection": {
+    "id": "media-gen",
+    "name": "图像与视频生成",
+    "order": 30,
+    "i18n": {
+      "zh": "图像与视频生成",
+      "en": "Image & Video Generation",
+      "ja": "画像・動画生成",
+      "zh-Hant": "圖像與影片生成"
+    }
+  },
+  "aliases": [
+    "image-gen-xai",
+    "xai"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Image-Xai/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "xAI Images",
+      "description": "用 xAI 生成图片，文字描述直接出图。"
+    },
+    "en": {
+      "display_name": "xAI Images",
+      "description": "用 xAI 生成图片，文字描述直接出图。"
+    },
+    "ja": {
+      "display_name": "xAI 画像生成",
+      "description": "用 xAI 生成图片，文字描述直接出图。"
+    },
+    "zh-Hant": {
+      "display_name": "xAI 生成圖片",
+      "description": "用 xAI 生成图片，文字描述直接出图。"
+    }
+  },
+  "requires_env": [
+    "XAI_API_KEY"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "name": "Agents",
+  "display_name": "子代理",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "ui-only",
+  "kind": "orchestrator",
+  "developer": "Plobi",
+  "description": "子代理管理入口与委派参数设置，按需开关通用 leaf 子代理协作能力（delegate_task）。",
+  "aliases": [
+    "agents"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Agents/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "子代理",
+      "description": "子代理管理入口与委派参数设置，按需开关通用 leaf 子代理协作能力（delegate_task）。"
+    },
+    "en": {
+      "display_name": "Sub-agents",
+      "description": "Subagent management and delegation settings; toggle general leaf subagent collaboration (delegate_task) on demand."
+    },
+    "ja": {
+      "display_name": "サブエージェント",
+      "description": "サブエージェント管理と委任設定。汎用 leaf サブエージェント連携（delegate_task）を必要に応じて切り替えられます。"
+    },
+    "zh-Hant": {
+      "display_name": "子代理",
+      "description": "子代理管理入口與委派參數設定，按需開關通用 leaf 子代理協作能力（delegate_task）。"
+    }
+  },
+  "slots": [
+    {
+      "slot": "sidebar/bottom/agents",
+      "id": "agents",
+      "position": "sidebar",
+      "region": "bottom",
+      "kind": "status-item",
+      "order": 10,
+      "shape": {
+        "icon": true,
+        "label": false
+      },
+      "scope": "agent",
+      "icon": "organization",
+      "labelKey": "agents.title",
+      "route": "/agents",
+      "action": "nav.agents",
+      "pipeline": "statusbar"
+    },
+    {
+      "slot": "settings/sections/delegation",
+      "id": "delegation",
+      "position": "settings",
+      "region": "sections",
+      "kind": "section",
+      "order": 55,
+      "shape": {
+        "icon": true,
+        "label": true
+      },
+      "label": "Delegation",
+      "keys": [
+        "delegation.model",
+        "delegation.provider",
+        "delegation.base_url",
+        "delegation.api_key",
+        "delegation.api_mode",
+        "delegation.inherit_mcp_toolsets",
+        "delegation.max_iterations",
+        "delegation.max_summary_chars",
+        "delegation.child_timeout_seconds",
+        "delegation.reasoning_effort",
+        "delegation.max_concurrent_children",
+        "delegation.max_spawn_depth",
+        "delegation.orchestrator_enabled",
+        "delegation.subagent_auto_approve"
+      ]
+    }
+  ],
+  "toolsets": [
+    {
+      "key": "delegation",
+      "label": "子代理委派",
+      "description": "派发与管理子代理任务（`delegate_task`）。"
+    }
+  ],
+  "host_tools": [
+    "delegate_task"
+  ]
+}

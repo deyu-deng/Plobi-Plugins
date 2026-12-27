@@ -1,0 +1,52 @@
+{
+  "name": "Memory-Mem0",
+  "display_name": "Mem0 Memory",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "knowledge",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "Plobi",
+  "description": "自动从对话里抽取事实存成记忆，重复的合并。",
+  "collection": {
+    "id": "memory",
+    "name": "记忆后端",
+    "order": 10,
+    "i18n": {
+      "zh": "记忆后端",
+      "en": "Memory Backends",
+      "ja": "メモリバックエンド",
+      "zh-Hant": "記憶後端"
+    }
+  },
+  "aliases": [
+    "mem0",
+    "memory-mem0"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Memory-Mem0/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Mem0 Memory",
+      "description": "自动从对话里抽取事实存成记忆，重复的合并。"
+    },
+    "en": {
+      "display_name": "Mem0 Memory",
+      "description": "自动从对话里抽取事实存成记忆，重复的合并。"
+    },
+    "ja": {
+      "display_name": "Mem0 メモリ",
+      "description": "自动从对话里抽取事实存成记忆，重复的合并。"
+    },
+    "zh-Hant": {
+      "display_name": "Mem0 記憶",
+      "description": "自动从对话里抽取事实存成记忆，重复的合并。"
+    }
+  },
+  "pip_dependencies": [
+    "mem0ai>=2.0.10,<3"
+  ]
+}

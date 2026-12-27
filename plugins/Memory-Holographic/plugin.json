@@ -1,0 +1,52 @@
+{
+  "name": "Memory-Holographic",
+  "display_name": "Holographic Memory",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "knowledge",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "Plobi",
+  "description": "本地记事实的小库，按可信度排序后检索。",
+  "collection": {
+    "id": "memory",
+    "name": "记忆后端",
+    "order": 10,
+    "i18n": {
+      "zh": "记忆后端",
+      "en": "Memory Backends",
+      "ja": "メモリバックエンド",
+      "zh-Hant": "記憶後端"
+    }
+  },
+  "aliases": [
+    "holographic",
+    "memory-holographic"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Memory-Holographic/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Holographic Memory",
+      "description": "本地记事实的小库，按可信度排序后检索。"
+    },
+    "en": {
+      "display_name": "Holographic Memory",
+      "description": "本地记事实的小库，按可信度排序后检索。"
+    },
+    "ja": {
+      "display_name": "Holographic メモリ",
+      "description": "本地记事实的小库，按可信度排序后检索。"
+    },
+    "zh-Hant": {
+      "display_name": "Holographic 記憶",
+      "description": "本地记事实的小库，按可信度排序后检索。"
+    }
+  },
+  "hooks": [
+    "on_session_end"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "name": "Model-Fireworks",
+  "display_name": "Fireworks AI",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Alex Jestin Taylor (@alex-fireworks) + Plobi Agent",
+  "description": "Fireworks AI 上的开源与商用模型接入。",
+  "collection": {
+    "id": "provider-api-keys",
+    "name": "API 密钥",
+    "order": 20,
+    "i18n": {
+      "zh": "API 密钥",
+      "en": "API Keys",
+      "ja": "API キー",
+      "zh-Hant": "API 金鑰"
+    }
+  },
+  "aliases": [
+    "fireworks-provider",
+    "provider-fireworks"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-Fireworks/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Fireworks AI",
+      "description": "Fireworks AI 上的开源与商用模型接入。"
+    },
+    "en": {
+      "display_name": "Fireworks AI",
+      "description": "Open and commercial models on Fireworks AI."
+    },
+    "ja": {
+      "display_name": "Fireworks AI",
+      "description": "Fireworks AI のオープン・商用モデル接続。"
+    },
+    "zh-Hant": {
+      "display_name": "Fireworks AI",
+      "description": "Fireworks AI 上的開源與商用模型接入。"
+    }
+  },
+  "env_vars": [
+    {
+      "key": "FIREWORKS_API_KEY",
+      "provider": "fireworks",
+      "provider_label": "Fireworks AI",
+      "category": "provider",
+      "description": "Fireworks AI 上的开源与商用模型接入。",
+      "url": "https://app.fireworks.ai/settings/users/api-keys",
+      "advanced": false,
+      "is_password": true
+    }
+  ]
+}

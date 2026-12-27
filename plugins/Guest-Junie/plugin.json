@@ -1,0 +1,75 @@
+{
+  "name": "Guest-Junie",
+  "display_name": "Junie",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "acp-guest",
+  "kind": "guest-surface",
+  "developer": "NousResearch",
+  "description": "JetBrains 的 AI 编码 agent（Junie）",
+  "collection": {
+    "id": "guest-surfaces",
+    "name": "客席终端",
+    "order": 40,
+    "i18n": {
+      "zh": "客席终端",
+      "en": "Guest Surfaces",
+      "ja": "ゲスト端末",
+      "zh-Hant": "客席終端"
+    }
+  },
+  "aliases": [
+    "guest-junie",
+    "junie-guest"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Guest-Junie/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Junie",
+      "description": "JetBrains 的 AI 编码 agent（Junie）"
+    },
+    "en": {
+      "display_name": "Junie",
+      "description": "JetBrains 的 AI 编码 agent（Junie）"
+    },
+    "ja": {
+      "display_name": "Junie",
+      "description": "JetBrains 的 AI 编码 agent（Junie）"
+    },
+    "zh-Hant": {
+      "display_name": "Junie",
+      "description": "JetBrains 的 AI 编码 agent（Junie）"
+    }
+  },
+  "guest": {
+    "id": "junie",
+    "binary_name": "junie",
+    "command_env": "PLOBI_OFFLOAD_JUNIE_COMMAND",
+    "extra_args_env": "PLOBI_OFFLOAD_JUNIE_EXTRA_ARGS",
+    "blurb": "JetBrains 的 AI 编码 agent（Junie）",
+    "install": {
+      "command": "npm i -g @jetbrains/junie",
+      "package": "@jetbrains/junie",
+      "homepage": "https://github.com/JetBrains/junie",
+      "binary": "junie",
+      "note": "ACP 官方注册表收录（id「junie」）；本体在 npm 上有官方 scope 的包（registry 现核：「Junie command-line client」）⇒ 给这条命令；派活腿走 ACP（入口 junie --acp=true，照官方注册表写的，未实测）",
+      "verified": true
+    },
+    "acp_registry_id": "junie",
+    "acp_args": [
+      "--acp=true"
+    ],
+    "acp_note": "官方 ACP 注册表收录（id「junie」）；入口 junie --acp=true（照注册表写的，本机没装 ⇒ 未实测）",
+    "legs": [
+      "acp"
+    ],
+    "resume_note": "这一家还没有实测过的回跳旗标"
+  },
+  "software_id": "junie",
+  "order": 36
+}

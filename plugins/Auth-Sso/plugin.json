@@ -1,0 +1,53 @@
+{
+  "name": "Auth-Sso",
+  "display_name": "自建单点登录",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "core",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "NousResearch",
+  "description": "接入自建的单点登录系统作为面板登录方式。",
+  "collection": {
+    "id": "dashboard-auth",
+    "name": "面板鉴权",
+    "order": 40,
+    "i18n": {
+      "zh": "面板鉴权",
+      "en": "Dashboard Authentication",
+      "ja": "ダッシュボード認証",
+      "zh-Hant": "面板驗證"
+    }
+  },
+  "aliases": [
+    "auth-self-hosted",
+    "self-hosted"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Auth-Sso/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "自建单点登录",
+      "description": "接入自建的单点登录系统作为面板登录方式。"
+    },
+    "en": {
+      "display_name": "Self-hosted SSO",
+      "description": "接入自建的单点登录系统作为面板登录方式。"
+    },
+    "ja": {
+      "display_name": "自前のシングルサインオン",
+      "description": "接入自建的单点登录系统作为面板登录方式。"
+    },
+    "zh-Hant": {
+      "display_name": "自建單一登入",
+      "description": "接入自建的单点登录系统作为面板登录方式。"
+    }
+  },
+  "requires_env": [
+    "PLOBI_DASHBOARD_OIDC_ISSUER",
+    "PLOBI_DASHBOARD_OIDC_CLIENT_ID"
+  ]
+}

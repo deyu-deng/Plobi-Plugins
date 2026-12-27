@@ -1,0 +1,48 @@
+{
+  "name": "Cua-Macos",
+  "display_name": "Cua-Driver 桌面驱动",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "core",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "Plobi",
+  "description": "基于 Cua-Driver 的后台桌面控制官方插件（不抢占鼠标与窗口焦点），为 Agent 提供 computer_use 桌面操作能力，同时作为纯 GUI 客席（如 Marvis）的通用底层驱动腿。",
+  "aliases": [
+    "cua-driver"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Cua-Macos/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Cua-Driver 桌面驱动",
+      "description": "基于 Cua-Driver 的后台桌面控制官方插件（不抢占鼠标与窗口焦点），为 Agent 提供 computer_use 桌面操作能力，同时作为纯 GUI 客席（如 Marvis）的通用底层驱动腿。"
+    },
+    "en": {
+      "display_name": "Cua-Driver Desktop Driver",
+      "description": "Official background desktop control plugin powered by Cua-Driver (no mouse/focus hijacking), providing computer_use and a shared driver layer for GUI guests."
+    },
+    "ja": {
+      "display_name": "Cua-Driver デスクトップドライバー",
+      "description": "Cua-Driver ベースの公式バックグラウンドデスクトップ操作プラグイン（マウスやフォーカスを奪いません）。computer_use 機能と GUI ゲスト共通ドライバー層を提供します。"
+    },
+    "zh-Hant": {
+      "display_name": "Cua-Driver 桌面驅動",
+      "description": "基於 Cua-Driver 的背景桌面控制官方外掛（不搶佔滑鼠與視窗焦點），為 Agent 提供 computer_use 桌面操作能力，同時作為純 GUI 客席（如 Marvis）的通用底層驅動。"
+    }
+  },
+  "toolsets": [
+    {
+      "key": "computer_use",
+      "label": "桌面控制",
+      "description": "基于 Cua-Driver 的后台桌面操作工具。"
+    }
+  ],
+  "skills": [
+    "skills"
+  ],
+  "binary": "bin/cua-driver"
+}

@@ -1,0 +1,100 @@
+{
+  "name": "Note",
+  "display_name": "笔记",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "knowledge",
+  "runtime": "mcp-stdio",
+  "kind": "ui",
+  "developer": "Plobi",
+  "description": "管理与检索你的长期笔记，在侧栏与工作区页签中随时阅读与编辑，并向相关 Agent 提供自包含 MCP 工具与笔记索引。",
+  "aliases": [
+    "note"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Note/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "笔记",
+      "description": "管理与检索你的长期笔记，在侧栏与工作区页签中随时阅读与编辑，并向相关 Agent 提供自包含 MCP 工具与笔记索引。"
+    },
+    "en": {
+      "display_name": "Note",
+      "description": "Manage and search your long-term Markdown notes from the sidebar and workspace tabs, with self-contained MCP tools and indexing."
+    },
+    "ja": {
+      "display_name": "ノート",
+      "description": "長期メモをサイドバーやワークスペースタブで管理・検索し、自己完結型 MCP ツールとインデックスを提供します。"
+    },
+    "zh-Hant": {
+      "display_name": "筆記",
+      "description": "管理與檢索你的長期筆記，在側欄與工作區頁籤中隨時閱讀與編輯，並向相關 Agent 提供自包含 MCP 工具與筆記索引。"
+    }
+  },
+  "data_dirs": [
+    "notes",
+    "attachments"
+  ],
+  "mcp": {
+    "transport": "stdio",
+    "command": "plobi",
+    "args": [
+      "mcp",
+      "note"
+    ]
+  },
+  "skills": [
+    "skills"
+  ],
+  "slots": [
+    {
+      "slot": "sidebar/top/note",
+      "id": "note",
+      "position": "sidebar",
+      "region": "top",
+      "kind": "entry-row",
+      "order": 40,
+      "shape": {
+        "icon": true,
+        "label": true
+      },
+      "icon": "book",
+      "labelKey": "sidebar.nav.note",
+      "route": "/note",
+      "opens": "note",
+      "action": "nav.note"
+    },
+    {
+      "slot": "workspace/tabs/notes",
+      "id": "notes",
+      "position": "workspace",
+      "region": "tabs",
+      "kind": "entry-row",
+      "order": 60,
+      "shape": {
+        "icon": true,
+        "label": true
+      },
+      "icon": "notebook",
+      "labelKey": "workbench.tabs.notes",
+      "view": "notes",
+      "shells": [
+        "l2"
+      ],
+      "descriptionKey": "workbench.actions.notes"
+    }
+  ],
+  "toolsets": [
+    {
+      "key": "note",
+      "label": "笔记",
+      "description": "读写、搜索与管理本地 Markdown 笔记（`note_list` / `note_read` / `note_write` / `note_search` / `note_delete`）。"
+    }
+  ],
+  "provides_capabilities": [
+    "note.agent-notes"
+  ]
+}

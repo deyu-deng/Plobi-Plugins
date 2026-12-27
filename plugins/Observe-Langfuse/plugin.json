@@ -1,0 +1,61 @@
+{
+  "name": "Observe-Langfuse",
+  "display_name": "Langfuse Observability",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "core",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "NousResearch",
+  "description": "把对话与工具调用记到 Langfuse，便于回看排查。",
+  "collection": {
+    "id": "observability",
+    "name": "可观测性",
+    "order": 20,
+    "i18n": {
+      "zh": "可观测性",
+      "en": "Observability",
+      "ja": "オブザーバビリティ",
+      "zh-Hant": "可觀測性"
+    }
+  },
+  "aliases": [
+    "langfuse",
+    "observability-langfuse"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Observe-Langfuse/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Langfuse Observability",
+      "description": "把对话与工具调用记到 Langfuse，便于回看排查。"
+    },
+    "en": {
+      "display_name": "Langfuse Observability",
+      "description": "把对话与工具调用记到 Langfuse，便于回看排查。"
+    },
+    "ja": {
+      "display_name": "Langfuse 可観測性",
+      "description": "把对话与工具调用记到 Langfuse，便于回看排查。"
+    },
+    "zh-Hant": {
+      "display_name": "Langfuse 觀測",
+      "description": "把对话与工具调用记到 Langfuse，便于回看排查。"
+    }
+  },
+  "requires_env": [
+    "PLOBI_LANGFUSE_PUBLIC_KEY",
+    "PLOBI_LANGFUSE_SECRET_KEY"
+  ],
+  "hooks": [
+    "pre_api_request",
+    "post_api_request",
+    "pre_llm_call",
+    "post_llm_call",
+    "pre_tool_call",
+    "post_tool_call"
+  ]
+}

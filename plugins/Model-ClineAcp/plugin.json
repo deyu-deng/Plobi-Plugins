@@ -1,0 +1,57 @@
+{
+  "name": "Model-ClineAcp",
+  "display_name": "Cline（免费额度）",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Plobi",
+  "description": "借本机 Cline 进程用它的免费模型。",
+  "collection": {
+    "id": "provider-subscriptions",
+    "name": "额度聚合",
+    "order": 30,
+    "i18n": {
+      "zh": "额度聚合",
+      "en": "Quota Relays",
+      "ja": "クォータ集約",
+      "zh-Hant": "額度聚合"
+    }
+  },
+  "aliases": [
+    "cline-acp-provider",
+    "provider-cline-acp"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-ClineAcp/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Cline（免费额度）",
+      "description": "借本机 Cline 进程用它的免费模型。"
+    },
+    "en": {
+      "display_name": "Cline (Free Tier)",
+      "description": "Use free models through a local Cline process."
+    },
+    "ja": {
+      "display_name": "Cline（無料枠）",
+      "description": "ローカルの Cline プロセス経由で無料モデルを利用します。"
+    },
+    "zh-Hant": {
+      "display_name": "Cline（免費額度）",
+      "description": "借本機 Cline 程序用它的免費模型。"
+    }
+  },
+  "provider": {
+    "slug": "cline-acp",
+    "auth": "external_process",
+    "flow": "external",
+    "cli_command": "plobi auth add cline-acp",
+    "disconnect_command": null,
+    "docs_url": "https://cline.bot/"
+  }
+}

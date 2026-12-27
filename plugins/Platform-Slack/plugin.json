@@ -1,0 +1,91 @@
+{
+  "name": "Platform-Slack",
+  "display_name": "Slack",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "comms",
+  "runtime": "ui-only",
+  "kind": "platform",
+  "developer": "NousResearch",
+  "description": "Slack 消息渠道适配器（支持默认主页频道与通知投递）。",
+  "collection": {
+    "id": "platforms",
+    "name": "消息与渠道",
+    "order": 20,
+    "i18n": {
+      "zh": "消息与渠道",
+      "en": "Messaging & Channels",
+      "ja": "メッセージングとチャネル",
+      "zh-Hant": "訊息與管道"
+    }
+  },
+  "aliases": [
+    "platform-slack",
+    "slack-platform"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Platform-Slack/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Slack",
+      "description": "Slack 消息渠道适配器（支持默认主页频道与通知投递）。"
+    },
+    "en": {
+      "display_name": "Slack",
+      "description": "Slack 消息渠道适配器（支持默认主页频道与通知投递）。"
+    },
+    "ja": {
+      "display_name": "Slack",
+      "description": "Slack 消息渠道适配器（支持默认主页频道与通知投递）。"
+    },
+    "zh-Hant": {
+      "display_name": "Slack",
+      "description": "Slack 消息渠道适配器（支持默认主页频道与通知投递）。"
+    }
+  },
+  "requires_env": [
+    {
+      "name": "SLACK_BOT_TOKEN",
+      "description": "Slack bot token (xoxb-...)",
+      "prompt": "Slack Bot Token (xoxb-...)",
+      "url": "https://api.slack.com/apps",
+      "password": true
+    },
+    {
+      "name": "SLACK_APP_TOKEN",
+      "description": "Slack app-level token for Socket Mode (xapp-..., scope connections:write)",
+      "prompt": "Slack App Token (xapp-...)",
+      "url": "https://api.slack.com/apps",
+      "password": true
+    }
+  ],
+  "optional_env": [
+    {
+      "name": "SLACK_ALLOWED_USERS",
+      "description": "Comma-separated Slack member IDs allowed to talk to the bot",
+      "prompt": "Allowed users (comma-separated)",
+      "password": false
+    },
+    {
+      "name": "SLACK_ALLOW_ALL_USERS",
+      "description": "Allow any Slack user to trigger the bot (dev only)",
+      "prompt": "Allow all users? (true/false)",
+      "password": false
+    },
+    {
+      "name": "SLACK_HOME_CHANNEL",
+      "description": "Default channel ID for cron / notification delivery (starts with C)",
+      "prompt": "Home channel ID",
+      "password": false
+    },
+    {
+      "name": "SLACK_HOME_CHANNEL_NAME",
+      "description": "Display name for the Slack home channel",
+      "prompt": "Home channel display name",
+      "password": false
+    }
+  ]
+}

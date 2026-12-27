@@ -1,0 +1,67 @@
+{
+  "name": "Guest-Amp",
+  "display_name": "Amp",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "acp-guest",
+  "kind": "guest-surface",
+  "developer": "NousResearch",
+  "description": "Sourcegraph 的终端编码 agent（Amp；npm 包已迁到 @ampcode/cli）",
+  "collection": {
+    "id": "guest-surfaces",
+    "name": "客席终端",
+    "order": 40,
+    "i18n": {
+      "zh": "客席终端",
+      "en": "Guest Surfaces",
+      "ja": "ゲスト端末",
+      "zh-Hant": "客席終端"
+    }
+  },
+  "aliases": [
+    "amp-guest",
+    "guest-amp"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Guest-Amp/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Amp",
+      "description": "Sourcegraph 的终端编码 agent（Amp；npm 包已迁到 @ampcode/cli）"
+    },
+    "en": {
+      "display_name": "Amp",
+      "description": "Sourcegraph 的终端编码 agent（Amp；npm 包已迁到 @ampcode/cli）"
+    },
+    "ja": {
+      "display_name": "Amp",
+      "description": "Sourcegraph 的终端编码 agent（Amp；npm 包已迁到 @ampcode/cli）"
+    },
+    "zh-Hant": {
+      "display_name": "Amp",
+      "description": "Sourcegraph 的终端编码 agent（Amp；npm 包已迁到 @ampcode/cli）"
+    }
+  },
+  "guest": {
+    "id": "amp",
+    "binary_name": "amp",
+    "command_env": "PLOBI_OFFLOAD_AMP_COMMAND",
+    "extra_args_env": "PLOBI_OFFLOAD_AMP_EXTRA_ARGS",
+    "offloadable": false,
+    "blurb": "Sourcegraph 的终端编码 agent（Amp；npm 包已迁到 @ampcode/cli）",
+    "install": {
+      "command": "npm i -g @sourcegraph/amp",
+      "package": "@sourcegraph/amp",
+      "homepage": "https://ampcode.com/",
+      "binary": "amp",
+      "note": "ACP 官方注册表收录（id「amp-acp」，那是社区维护的适配器；本体这一家还没接派活腿）",
+      "verified": true
+    }
+  },
+  "software_id": "amp",
+  "order": 15
+}

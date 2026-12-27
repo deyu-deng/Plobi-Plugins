@@ -1,0 +1,41 @@
+{
+  "name": "Auth-Drain",
+  "display_name": "网关停机令牌",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "core",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "NousResearch",
+  "description": "为云端网关的停机请求提供令牌校验。",
+  "aliases": [
+    "auth-drain",
+    "drain"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Auth-Drain/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "网关停机令牌",
+      "description": "为云端网关的停机请求提供令牌校验。"
+    },
+    "en": {
+      "display_name": "Gateway Shutdown Token",
+      "description": "Token verification for cloud gateway graceful drain requests."
+    },
+    "ja": {
+      "display_name": "ゲートウェイ停止トークン",
+      "description": "クラウドゲートウェイの停止リクエスト用トークン検証。"
+    },
+    "zh-Hant": {
+      "display_name": "閘道停機權杖",
+      "description": "為雲端閘道的停機請求提供權杖校驗。"
+    }
+  },
+  "requires_env": [
+    "PLOBI_DASHBOARD_DRAIN_SECRET"
+  ]
+}

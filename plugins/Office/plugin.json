@@ -1,0 +1,136 @@
+{
+  "name": "Office",
+  "display_name": "Office 文档",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "workspace",
+  "runtime": "mcp-stdio",
+  "kind": "ui",
+  "developer": "Plobi",
+  "description": "预览与编辑 Office 文档、电子表格、演示文稿及分隔文本表（.docx、.xlsx、.xls、.pptx、.doc、.ppt、.csv、.tsv），内置自包含编辑界面、office-cli MCP 工具集与技能。",
+  "collection": {
+    "id": "file-handlers",
+    "name": "文件处理器",
+    "order": 25,
+    "i18n": {
+      "zh": "文件处理器",
+      "en": "File Handlers",
+      "ja": "ファイルハンドラー",
+      "zh-Hant": "檔案處理器"
+    }
+  },
+  "aliases": [
+    "office"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Office/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Office 文档",
+      "description": "预览与编辑 Office 文档、电子表格、演示文稿及分隔文本表（.docx、.xlsx、.xls、.pptx、.doc、.ppt、.csv、.tsv），内置自包含编辑界面、office-cli MCP 工具集与技能。"
+    },
+    "en": {
+      "display_name": "Office Suite",
+      "description": "Preview and edit Office documents, spreadsheets, presentations, and delimited tables (.docx, .xlsx, .xls, .pptx, .doc, .ppt, .csv, .tsv) with a self-contained editor UI, office-cli MCP tools, and skill."
+    },
+    "ja": {
+      "display_name": "Office ドキュメント",
+      "description": "Office 文書・表計算・プレゼン・区切りテキスト（.docx、.xlsx、.xls、.pptx、.doc、.ppt、.csv、.tsv）のプレビューと編集。編集 UI、office-cli MCP ツール、スキルを内蔵。"
+    },
+    "zh-Hant": {
+      "display_name": "Office 文件",
+      "description": "預覽與編輯 Office 文件、試算表、簡報與分隔文字表（.docx、.xlsx、.xls、.pptx、.doc、.ppt、.csv、.tsv），內建自包含編輯介面、office-cli MCP 工具集與技能。"
+    }
+  },
+  "ui_entry": "index.html",
+  "mcp": {
+    "transport": "stdio",
+    "command": "node",
+    "args": [
+      "server.mjs"
+    ]
+  },
+  "service": {
+    "transport": "http",
+    "command": "node",
+    "args": [
+      "office-host.mjs"
+    ],
+    "health": "/status"
+  },
+  "toolsets": [
+    {
+      "key": "office-cli",
+      "label": "Office CLI",
+      "description": "检查、结构化读取、原子编辑保存与转换 Office 文档（DOCX / XLSX / PPTX / CSV / TSV）。"
+    }
+  ],
+  "skills": [
+    "skills/office-cli"
+  ],
+  "capabilities": [
+    "fs:read",
+    "fs:write"
+  ],
+  "extensions": [
+    ".docx",
+    ".xlsx",
+    ".xls",
+    ".pptx",
+    ".doc",
+    ".ppt",
+    ".rtf",
+    ".odt",
+    ".odp",
+    ".xlsm",
+    ".csv",
+    ".tsv"
+  ],
+  "slots": [
+    {
+      "slotId": "file-handlers/office",
+      "id": "office",
+      "label": "Office",
+      "icon": "file-text",
+      "extensions": [
+        "docx",
+        "xlsx",
+        "pptx"
+      ]
+    }
+  ],
+  "settings_schema": [
+    {
+      "key": "engine",
+      "label": "渲染引擎",
+      "type": "select",
+      "default": "auto",
+      "description": "选择 Office 文档的预览与编辑引擎。切换后重新打开文档标签页生效。",
+      "options": [
+        {
+          "value": "auto",
+          "label": "自动（GenOffice 优先 + OfficeSDK / LibreOffice 兜底）"
+        },
+        {
+          "value": "genoffice",
+          "label": "GenOffice（开源高保真渲染 + 编辑）"
+        },
+        {
+          "value": "officesdk",
+          "label": "OfficeSDK（所见即所得编辑）"
+        },
+        {
+          "value": "libreoffice",
+          "label": "LibreOffice（高保真只读预览）"
+        },
+        {
+          "value": "builtin",
+          "label": "内置轻量编辑器（纯文本 / 表格）"
+        }
+      ]
+    }
+  ]
+}

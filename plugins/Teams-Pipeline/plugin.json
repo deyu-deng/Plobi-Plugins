@@ -1,0 +1,42 @@
+{
+  "name": "Teams-Pipeline",
+  "display_name": "Teams 会议纪要",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "ui-only",
+  "kind": "standalone",
+  "developer": "NousResearch",
+  "description": "自动整理 Teams 会议：记下要点，会后出纪要。",
+  "aliases": [
+    "teams_pipeline"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Teams-Pipeline/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Teams 会议纪要",
+      "description": "自动整理 Teams 会议：记下要点，会后出纪要。"
+    },
+    "en": {
+      "display_name": "Teams Meeting Notes",
+      "description": "自动整理 Teams 会议：记下要点，会后出纪要。"
+    },
+    "ja": {
+      "display_name": "Teams 会議メモ",
+      "description": "自动整理 Teams 会议：记下要点，会后出纪要。"
+    },
+    "zh-Hant": {
+      "display_name": "Teams 會議紀錄",
+      "description": "自动整理 Teams 会议：记下要点，会后出纪要。"
+    }
+  },
+  "platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ]
+}

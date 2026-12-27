@@ -1,0 +1,57 @@
+{
+  "name": "Model-CopilotAcp",
+  "display_name": "GitHub Copilot（本地）",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Nous Research",
+  "description": "借本机 GitHub Copilot 进程用它的模型。",
+  "collection": {
+    "id": "provider-subscriptions",
+    "name": "额度聚合",
+    "order": 30,
+    "i18n": {
+      "zh": "额度聚合",
+      "en": "Quota Relays",
+      "ja": "クォータ集約",
+      "zh-Hant": "額度聚合"
+    }
+  },
+  "aliases": [
+    "copilot-acp-provider",
+    "provider-copilot-acp"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-CopilotAcp/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "GitHub Copilot（本地）",
+      "description": "借本机 GitHub Copilot 进程用它的模型。"
+    },
+    "en": {
+      "display_name": "GitHub Copilot (Local)",
+      "description": "Use models through a local GitHub Copilot process."
+    },
+    "ja": {
+      "display_name": "GitHub Copilot（ローカル）",
+      "description": "ローカルの GitHub Copilot プロセス経由でモデルを利用します。"
+    },
+    "zh-Hant": {
+      "display_name": "GitHub Copilot（本機）",
+      "description": "借本機 GitHub Copilot 程序用它的模型。"
+    }
+  },
+  "provider": {
+    "slug": "copilot-acp",
+    "auth": "external_process",
+    "flow": "external",
+    "cli_command": "copilot /login",
+    "disconnect_command": null,
+    "docs_url": "https://docs.github.com/en/copilot"
+  }
+}

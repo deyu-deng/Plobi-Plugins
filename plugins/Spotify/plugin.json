@@ -1,0 +1,64 @@
+{
+  "name": "Spotify",
+  "display_name": "Spotify 音乐",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "media",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "NousResearch",
+  "description": "连上 Spotify，让助手放歌、搜歌、管歌单。",
+  "collection": {
+    "id": "subscriptions",
+    "name": "订阅服务",
+    "order": 50,
+    "i18n": {
+      "zh": "订阅服务",
+      "en": "Subscriptions",
+      "ja": "サブスク",
+      "zh-Hant": "訂閱服務"
+    }
+  },
+  "aliases": [
+    "spotify"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Spotify/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Spotify 音乐",
+      "description": "连上 Spotify，让助手放歌、搜歌、管歌单。"
+    },
+    "en": {
+      "display_name": "Spotify Music",
+      "description": "连上 Spotify，让助手放歌、搜歌、管歌单。"
+    },
+    "ja": {
+      "display_name": "Spotify ミュージック",
+      "description": "连上 Spotify，让助手放歌、搜歌、管歌单。"
+    },
+    "zh-Hant": {
+      "display_name": "Spotify 音樂",
+      "description": "连上 Spotify，让助手放歌、搜歌、管歌单。"
+    }
+  },
+  "toolsets": [
+    {
+      "key": "spotify",
+      "label": "Spotify",
+      "description": "Spotify 播放控制、队列、搜索与歌单工具。"
+    }
+  ],
+  "provides_tools": [
+    "spotify_playback",
+    "spotify_devices",
+    "spotify_queue",
+    "spotify_search",
+    "spotify_playlists",
+    "spotify_albums",
+    "spotify_library"
+  ]
+}

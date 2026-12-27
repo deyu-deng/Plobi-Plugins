@@ -1,0 +1,81 @@
+{
+  "name": "Model-Anthropic",
+  "display_name": "Anthropic Claude",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Nous Research",
+  "description": "Anthropic Claude 系列模型，含最新 Claude 家族。",
+  "collection": {
+    "id": "provider-api-keys",
+    "name": "API 密钥",
+    "order": 20,
+    "i18n": {
+      "zh": "API 密钥",
+      "en": "API Keys",
+      "ja": "API キー",
+      "zh-Hant": "API 金鑰"
+    }
+  },
+  "aliases": [
+    "anthropic-provider",
+    "provider-anthropic"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-Anthropic/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Anthropic Claude",
+      "description": "Anthropic Claude 系列模型，含最新 Claude 家族。"
+    },
+    "en": {
+      "display_name": "Anthropic Claude",
+      "description": "Anthropic Claude model family, including the latest Claude releases."
+    },
+    "ja": {
+      "display_name": "Anthropic Claude",
+      "description": "Anthropic Claude シリーズ（最新 Claude ファミリー含む）。"
+    },
+    "zh-Hant": {
+      "display_name": "Anthropic Claude",
+      "description": "Anthropic Claude 系列模型，含最新 Claude 家族。"
+    }
+  },
+  "env_vars": [
+    {
+      "key": "ANTHROPIC_API_KEY",
+      "provider": "anthropic",
+      "provider_label": "Anthropic",
+      "category": "provider",
+      "description": "Anthropic Claude 系列模型，含最新 Claude 家族。",
+      "url": null,
+      "advanced": false,
+      "is_password": true
+    },
+    {
+      "key": "ANTHROPIC_TOKEN",
+      "provider": "anthropic",
+      "provider_label": "Anthropic",
+      "category": "provider",
+      "description": "Anthropic Claude 系列模型，含最新 Claude 家族。",
+      "url": null,
+      "advanced": true,
+      "is_password": true
+    },
+    {
+      "key": "CLAUDE_CODE_OAUTH_TOKEN",
+      "provider": "anthropic",
+      "provider_label": "Anthropic",
+      "category": "provider",
+      "description": "Anthropic Claude 系列模型，含最新 Claude 家族。",
+      "url": null,
+      "advanced": true,
+      "is_password": true
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Web-Ddgs",
+  "display_name": "DuckDuckGo 搜索",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "sources",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "NousResearch",
+  "description": "DuckDuckGo 搜索，不需要任何密钥。",
+  "collection": {
+    "id": "web-search",
+    "name": "联网搜索与抓取",
+    "order": 15,
+    "i18n": {
+      "zh": "联网搜索与抓取",
+      "en": "Web Search & Fetch",
+      "ja": "Web 検索・取得",
+      "zh-Hant": "聯網搜尋與擷取"
+    }
+  },
+  "aliases": [
+    "web-ddgs"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Web-Ddgs/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "DuckDuckGo 搜索",
+      "description": "DuckDuckGo 搜索，不需要任何密钥。"
+    },
+    "en": {
+      "display_name": "DuckDuckGo Search",
+      "description": "DuckDuckGo 搜索，不需要任何密钥。"
+    },
+    "ja": {
+      "display_name": "DuckDuckGo 検索",
+      "description": "DuckDuckGo 搜索，不需要任何密钥。"
+    },
+    "zh-Hant": {
+      "display_name": "DuckDuckGo 搜尋",
+      "description": "DuckDuckGo 搜索，不需要任何密钥。"
+    }
+  },
+  "provides_web_providers": [
+    "ddgs"
+  ]
+}

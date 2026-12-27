@@ -1,0 +1,71 @@
+{
+  "name": "Model-SiliconFlow",
+  "display_name": "硅基流动",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Plobi",
+  "description": "硅基流动（SiliconFlow）API 模型供应商插件。",
+  "collection": {
+    "id": "provider-api-keys",
+    "name": "API 密钥",
+    "order": 20,
+    "i18n": {
+      "zh": "API 密钥",
+      "en": "API Keys",
+      "ja": "API キー",
+      "zh-Hant": "API 金鑰"
+    }
+  },
+  "aliases": [
+    "provider-siliconflow",
+    "siliconflow-provider"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-SiliconFlow/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "硅基流动",
+      "description": "硅基流动（SiliconFlow）API 模型供应商插件。"
+    },
+    "en": {
+      "display_name": "SiliconFlow",
+      "description": "SiliconFlow API model provider plugin."
+    },
+    "ja": {
+      "display_name": "SiliconFlow",
+      "description": "SiliconFlow API プロバイダープラグイン。"
+    },
+    "zh-Hant": {
+      "display_name": "矽基流動",
+      "description": "矽基流動（SiliconFlow）API 模型供應商外掛。"
+    }
+  },
+  "env_vars": [
+    {
+      "key": "SILICONFLOW_API_KEY",
+      "provider": "siliconflow",
+      "provider_label": "SiliconFlow",
+      "category": "provider",
+      "description": "API key for SiliconFlow",
+      "url": "https://cloud.siliconflow.cn/account/ak",
+      "advanced": false,
+      "is_password": true
+    },
+    {
+      "key": "SILICONFLOW_BASE_URL",
+      "provider": "siliconflow",
+      "provider_label": "SiliconFlow",
+      "category": "provider",
+      "description": "Optional SiliconFlow API base URL override",
+      "url": "https://cloud.siliconflow.cn/account/ak",
+      "advanced": true,
+      "is_password": false
+    }
+  ]
+}

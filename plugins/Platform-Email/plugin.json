@@ -1,0 +1,95 @@
+{
+  "name": "Platform-Email",
+  "display_name": "邮件",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "comms",
+  "runtime": "ui-only",
+  "kind": "platform",
+  "developer": "NousResearch",
+  "description": "邮件消息渠道适配器（支持定时任务与通知默认收件地址）。",
+  "collection": {
+    "id": "platforms",
+    "name": "消息与渠道",
+    "order": 20,
+    "i18n": {
+      "zh": "消息与渠道",
+      "en": "Messaging & Channels",
+      "ja": "メッセージングとチャネル",
+      "zh-Hant": "訊息與管道"
+    }
+  },
+  "aliases": [
+    "email-platform",
+    "platform-email"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Platform-Email/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "邮件",
+      "description": "邮件消息渠道适配器（支持定时任务与通知默认收件地址）。"
+    },
+    "en": {
+      "display_name": "Email",
+      "description": "邮件消息渠道适配器（支持定时任务与通知默认收件地址）。"
+    },
+    "ja": {
+      "display_name": "メール",
+      "description": "邮件消息渠道适配器（支持定时任务与通知默认收件地址）。"
+    },
+    "zh-Hant": {
+      "display_name": "郵件",
+      "description": "邮件消息渠道适配器（支持定时任务与通知默认收件地址）。"
+    }
+  },
+  "requires_env": [
+    {
+      "name": "EMAIL_ADDRESS",
+      "description": "Email account address",
+      "prompt": "Email address",
+      "password": false
+    },
+    {
+      "name": "EMAIL_PASSWORD",
+      "description": "Email account password / app password",
+      "prompt": "Email password",
+      "password": true
+    },
+    {
+      "name": "EMAIL_SMTP_HOST",
+      "description": "SMTP host (e.g. smtp.gmail.com)",
+      "prompt": "SMTP host",
+      "password": false
+    }
+  ],
+  "optional_env": [
+    {
+      "name": "EMAIL_SMTP_PORT",
+      "description": "SMTP port (default 587)",
+      "prompt": "SMTP port",
+      "password": false
+    },
+    {
+      "name": "EMAIL_IMAP_HOST",
+      "description": "IMAP host for inbound polling (e.g. imap.gmail.com)",
+      "prompt": "IMAP host",
+      "password": false
+    },
+    {
+      "name": "EMAIL_ALLOWED_USERS",
+      "description": "Comma-separated email addresses allowed to talk to the bot",
+      "prompt": "Allowed users (comma-separated)",
+      "password": false
+    },
+    {
+      "name": "EMAIL_HOME_ADDRESS",
+      "description": "Default address for cron / notification delivery",
+      "prompt": "Home address",
+      "password": false
+    }
+  ]
+}

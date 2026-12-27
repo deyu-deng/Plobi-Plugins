@@ -1,0 +1,58 @@
+{
+  "name": "Review",
+  "display_name": "代码评审",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "productivity",
+  "runtime": "ui-only",
+  "kind": "ui",
+  "developer": "Plobi",
+  "description": "给工作区加上代码评审页签，不想要可以关掉。",
+  "aliases": [
+    "review"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Review/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "代码评审",
+      "description": "给工作区加上代码评审页签，不想要可以关掉。"
+    },
+    "en": {
+      "display_name": "Code Review",
+      "description": "Adds a code review tab to the workspace; turn it off anytime."
+    },
+    "ja": {
+      "display_name": "コードレビュー",
+      "description": "ワークスペースにコードレビュータブを追加します。不要ならオフにできます。"
+    },
+    "zh-Hant": {
+      "display_name": "程式碼審查",
+      "description": "給工作區加上程式碼審查頁籤，不想要可以關掉。"
+    }
+  },
+  "slots": [
+    {
+      "slot": "workspace/tabs/review",
+      "id": "review",
+      "position": "workspace",
+      "region": "tabs",
+      "kind": "entry-row",
+      "order": 30,
+      "shape": {
+        "icon": true,
+        "label": true
+      },
+      "icon": "git-pull-request",
+      "labelKey": "workbench.tabs.review",
+      "view": "review",
+      "descriptionKey": "workbench.actions.review",
+      "shells": [
+        "l2"
+      ]
+    }
+  ]
+}

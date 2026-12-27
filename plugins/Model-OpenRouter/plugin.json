@@ -1,0 +1,61 @@
+{
+  "name": "Model-OpenRouter",
+  "display_name": "OpenRouter",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Nous Research",
+  "description": "OpenRouter 聚合的数百个模型，一把密钥全用。",
+  "collection": {
+    "id": "provider-api-keys",
+    "name": "API 密钥",
+    "order": 20,
+    "i18n": {
+      "zh": "API 密钥",
+      "en": "API Keys",
+      "ja": "API キー",
+      "zh-Hant": "API 金鑰"
+    }
+  },
+  "aliases": [
+    "openrouter-provider",
+    "provider-openrouter"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-OpenRouter/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "OpenRouter",
+      "description": "OpenRouter 聚合的数百个模型，一把密钥全用。"
+    },
+    "en": {
+      "display_name": "OpenRouter",
+      "description": "Access hundreds of models aggregated by OpenRouter with a single API key."
+    },
+    "ja": {
+      "display_name": "OpenRouter",
+      "description": "OpenRouter 経由で数百モデルを1つの API キーで利用。"
+    },
+    "zh-Hant": {
+      "display_name": "OpenRouter",
+      "description": "OpenRouter 聚合的數百個模型，一把金鑰全用。"
+    }
+  },
+  "env_vars": [
+    {
+      "key": "OPENROUTER_API_KEY",
+      "provider": "openrouter",
+      "provider_label": "OpenRouter",
+      "category": "provider",
+      "description": "OpenRouter 聚合的数百个模型，一把密钥全用。",
+      "url": "https://openrouter.ai/keys",
+      "advanced": false,
+      "is_password": true
+    }
+  ]
+}

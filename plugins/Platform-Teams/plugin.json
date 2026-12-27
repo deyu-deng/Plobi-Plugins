@@ -1,0 +1,103 @@
+{
+  "name": "Platform-Teams",
+  "display_name": "Microsoft Teams",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "comms",
+  "runtime": "ui-only",
+  "kind": "platform",
+  "developer": "Aamir Jawaid",
+  "description": "Microsoft Teams 消息渠道适配器（支持默认主页频道与通知投递）。",
+  "collection": {
+    "id": "platforms",
+    "name": "消息与渠道",
+    "order": 20,
+    "i18n": {
+      "zh": "消息与渠道",
+      "en": "Messaging & Channels",
+      "ja": "メッセージングとチャネル",
+      "zh-Hant": "訊息與管道"
+    }
+  },
+  "aliases": [
+    "platform-teams",
+    "teams-platform"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Platform-Teams/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Microsoft Teams",
+      "description": "Microsoft Teams 消息渠道适配器（支持默认主页频道与通知投递）。"
+    },
+    "en": {
+      "display_name": "Microsoft Teams",
+      "description": "Microsoft Teams 消息渠道适配器（支持默认主页频道与通知投递）。"
+    },
+    "ja": {
+      "display_name": "Microsoft Teams",
+      "description": "Microsoft Teams 消息渠道适配器（支持默认主页频道与通知投递）。"
+    },
+    "zh-Hant": {
+      "display_name": "Microsoft Teams",
+      "description": "Microsoft Teams 消息渠道适配器（支持默认主页频道与通知投递）。"
+    }
+  },
+  "requires_env": [
+    {
+      "name": "TEAMS_CLIENT_ID",
+      "description": "Azure AD application (Bot Framework) client ID",
+      "prompt": "Teams / Azure AD client ID",
+      "url": "https://portal.azure.com/",
+      "password": false
+    },
+    {
+      "name": "TEAMS_CLIENT_SECRET",
+      "description": "Azure AD application client secret",
+      "prompt": "Teams / Azure AD client secret",
+      "url": "https://portal.azure.com/",
+      "password": true
+    },
+    {
+      "name": "TEAMS_TENANT_ID",
+      "description": "Azure AD tenant ID hosting the bot application",
+      "prompt": "Teams / Azure AD tenant ID",
+      "password": false
+    }
+  ],
+  "optional_env": [
+    {
+      "name": "TEAMS_PORT",
+      "description": "Webhook listen port (Bot Framework default: 3978)",
+      "prompt": "Webhook port",
+      "password": false
+    },
+    {
+      "name": "TEAMS_ALLOWED_USERS",
+      "description": "Comma-separated Teams user IDs / UPNs allowed to talk to the bot",
+      "prompt": "Allowed users (comma-separated)",
+      "password": false
+    },
+    {
+      "name": "TEAMS_ALLOW_ALL_USERS",
+      "description": "Allow any Teams user to trigger the bot (dev only)",
+      "prompt": "Allow all users? (true/false)",
+      "password": false
+    },
+    {
+      "name": "TEAMS_HOME_CHANNEL",
+      "description": "Default chat/channel ID for cron / notification delivery",
+      "prompt": "Home channel (or empty)",
+      "password": false
+    },
+    {
+      "name": "TEAMS_HOME_CHANNEL_NAME",
+      "description": "Display name for the Teams home channel",
+      "prompt": "Home channel display name",
+      "password": false
+    }
+  ]
+}

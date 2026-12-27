@@ -1,0 +1,51 @@
+{
+  "name": "Web-Brave",
+  "display_name": "Brave 搜索",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "sources",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "NousResearch",
+  "description": "Brave 免费搜索额度，适合日常检索。",
+  "collection": {
+    "id": "web-search",
+    "name": "联网搜索与抓取",
+    "order": 15,
+    "i18n": {
+      "zh": "联网搜索与抓取",
+      "en": "Web Search & Fetch",
+      "ja": "Web 検索・取得",
+      "zh-Hant": "聯網搜尋與擷取"
+    }
+  },
+  "aliases": [
+    "web-brave-free"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Web-Brave/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Brave 搜索",
+      "description": "Brave 免费搜索额度，适合日常检索。"
+    },
+    "en": {
+      "display_name": "Brave Search",
+      "description": "Brave 免费搜索额度，适合日常检索。"
+    },
+    "ja": {
+      "display_name": "Brave 検索",
+      "description": "Brave 免费搜索额度，适合日常检索。"
+    },
+    "zh-Hant": {
+      "display_name": "Brave 搜尋",
+      "description": "Brave 免费搜索额度，适合日常检索。"
+    }
+  },
+  "provides_web_providers": [
+    "brave-free"
+  ]
+}

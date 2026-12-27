@@ -1,0 +1,113 @@
+{
+  "name": "Platform-Irc",
+  "display_name": "IRC",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "comms",
+  "runtime": "ui-only",
+  "kind": "platform",
+  "developer": "Nous Research",
+  "description": "IRC 消息渠道适配器（支持定时任务与通知频道投递）。",
+  "collection": {
+    "id": "platforms",
+    "name": "消息与渠道",
+    "order": 20,
+    "i18n": {
+      "zh": "消息与渠道",
+      "en": "Messaging & Channels",
+      "ja": "メッセージングとチャネル",
+      "zh-Hant": "訊息與管道"
+    }
+  },
+  "aliases": [
+    "irc-platform",
+    "platform-irc"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Platform-Irc/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "IRC",
+      "description": "IRC 消息渠道适配器（支持定时任务与通知频道投递）。"
+    },
+    "en": {
+      "display_name": "IRC",
+      "description": "IRC 消息渠道适配器（支持定时任务与通知频道投递）。"
+    },
+    "ja": {
+      "display_name": "IRC",
+      "description": "IRC 消息渠道适配器（支持定时任务与通知频道投递）。"
+    },
+    "zh-Hant": {
+      "display_name": "IRC",
+      "description": "IRC 消息渠道适配器（支持定时任务与通知频道投递）。"
+    }
+  },
+  "requires_env": [
+    {
+      "name": "IRC_SERVER",
+      "description": "IRC server hostname (e.g. irc.libera.chat)",
+      "prompt": "IRC server",
+      "password": false
+    },
+    {
+      "name": "IRC_CHANNEL",
+      "description": "Channel to join (e.g. #plobi — comma-separate for multiple)",
+      "prompt": "IRC channel",
+      "password": false
+    },
+    {
+      "name": "IRC_NICKNAME",
+      "description": "Bot nickname on IRC (default: plobi-bot)",
+      "prompt": "Bot nickname",
+      "password": false
+    }
+  ],
+  "optional_env": [
+    {
+      "name": "IRC_PORT",
+      "description": "IRC server port (default: 6697 with TLS, 6667 without)",
+      "prompt": "IRC port",
+      "password": false
+    },
+    {
+      "name": "IRC_USE_TLS",
+      "description": "Use TLS for the IRC connection (1/true/yes to enable, default: true on port 6697)",
+      "prompt": "Use TLS? (true/false)",
+      "password": false
+    },
+    {
+      "name": "IRC_SERVER_PASSWORD",
+      "description": "Server password for the IRC PASS command (optional)",
+      "prompt": "Server password (optional)",
+      "password": true
+    },
+    {
+      "name": "IRC_NICKSERV_PASSWORD",
+      "description": "NickServ password for automatic IDENTIFY on connect (optional)",
+      "prompt": "NickServ password (optional)",
+      "password": true
+    },
+    {
+      "name": "IRC_ALLOWED_USERS",
+      "description": "Comma-separated IRC nicks allowed to talk to the bot",
+      "prompt": "Allowed nicks (comma-separated)",
+      "password": false
+    },
+    {
+      "name": "IRC_ALLOW_ALL_USERS",
+      "description": "Allow anyone in the channel to talk to the bot (dev only)",
+      "prompt": "Allow all users? (true/false)",
+      "password": false
+    },
+    {
+      "name": "IRC_HOME_CHANNEL",
+      "description": "Channel for cron / notification delivery (defaults to IRC_CHANNEL)",
+      "prompt": "Home channel (or empty)",
+      "password": false
+    }
+  ]
+}

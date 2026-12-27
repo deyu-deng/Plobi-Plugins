@@ -1,0 +1,74 @@
+{
+  "name": "Guest-VsCode",
+  "display_name": "VS Code",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "acp-guest",
+  "kind": "guest-surface",
+  "developer": "Plobi",
+  "description": "在客席设置里挂上 Visual Studio Code（支持 CLI 探测与桌面应用识别）。",
+  "collection": {
+    "id": "guest-surfaces",
+    "name": "客席终端",
+    "order": 40,
+    "i18n": {
+      "zh": "客席终端",
+      "en": "Guest Surfaces",
+      "ja": "ゲスト端末",
+      "zh-Hant": "客席終端"
+    }
+  },
+  "aliases": [
+    "guest-vscode",
+    "vscode-guest"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Guest-VsCode/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "VS Code",
+      "description": "在客席设置里挂上 Visual Studio Code（支持 CLI 探测与桌面应用识别）。"
+    },
+    "en": {
+      "display_name": "VS Code",
+      "description": "在客席设置里挂上 Visual Studio Code（支持 CLI 探测与桌面应用识别）。"
+    },
+    "ja": {
+      "display_name": "VS Code",
+      "description": "在客席设置里挂上 Visual Studio Code（支持 CLI 探测与桌面应用识别）。"
+    },
+    "zh-Hant": {
+      "display_name": "VS Code",
+      "description": "在客席设置里挂上 Visual Studio Code（支持 CLI 探测与桌面应用识别）。"
+    }
+  },
+  "guest": {
+    "id": "vscode",
+    "binary_name": "code",
+    "gui_app": "Visual Studio Code",
+    "cli_dirs": [
+      "/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
+    ],
+    "command_env": "",
+    "extra_args_env": "",
+    "offloadable": false,
+    "blurb": "Visual Studio Code 编辑器（可探测 code CLI 与桌面应用）。",
+    "legs": [
+      "cli",
+      "gui"
+    ],
+    "prefer_leg": "cli",
+    "resume_note": "这一家还没有实测过的回跳旗标",
+    "install": {
+      "binary": "code",
+      "homepage": "https://code.visualstudio.com/",
+      "note": "装完 Visual Studio Code 后可通过 Shell Command 安装 code 到 PATH"
+    }
+  },
+  "software_id": "vscode",
+  "order": 51
+}

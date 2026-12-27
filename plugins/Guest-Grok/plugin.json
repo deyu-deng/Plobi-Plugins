@@ -1,0 +1,75 @@
+{
+  "name": "Guest-Grok",
+  "display_name": "Grok Build",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "acp-guest",
+  "kind": "guest-surface",
+  "developer": "NousResearch",
+  "description": "xAI 的编码 agent 与命令行（Grok Build）",
+  "collection": {
+    "id": "guest-surfaces",
+    "name": "客席终端",
+    "order": 40,
+    "i18n": {
+      "zh": "客席终端",
+      "en": "Guest Surfaces",
+      "ja": "ゲスト端末",
+      "zh-Hant": "客席終端"
+    }
+  },
+  "aliases": [
+    "grok-guest",
+    "guest-grok"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Guest-Grok/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Grok Build",
+      "description": "xAI 的编码 agent 与命令行（Grok Build）"
+    },
+    "en": {
+      "display_name": "Grok Build",
+      "description": "xAI 的编码 agent 与命令行（Grok Build）"
+    },
+    "ja": {
+      "display_name": "Grok Build",
+      "description": "xAI 的编码 agent 与命令行（Grok Build）"
+    },
+    "zh-Hant": {
+      "display_name": "Grok Build",
+      "description": "xAI 的编码 agent 与命令行（Grok Build）"
+    }
+  },
+  "guest": {
+    "id": "grok",
+    "binary_name": "grok",
+    "command_env": "PLOBI_OFFLOAD_GROK_COMMAND",
+    "extra_args_env": "PLOBI_OFFLOAD_GROK_EXTRA_ARGS",
+    "blurb": "xAI 的编码 agent 与命令行（Grok Build）",
+    "install": {
+      "command": "npm i -g @xai-official/grok@1.0.87",
+      "package": "@xai-official/grok",
+      "binary": "grok",
+      "note": "ACP 官方注册表收录（id「grok-build」）；11-15 本机实测：握手通了，但开会话被拒——它自己说没登录（authMethods 里是 grok.com 网页登录）⇒ 派活腿走 ACP（11-16 接上）",
+      "verified": true
+    },
+    "acp_registry_id": "grok-build",
+    "acp_args": [
+      "agent",
+      "stdio"
+    ],
+    "acp_note": "11-15 本机实测：握手通了，但开会话被拒——它自己说没登录（authMethods 里是 grok.com 网页登录）；11-16 它的派活腿接上 ACP（这一族没有一条跑通的命令行腿）",
+    "legs": [
+      "acp"
+    ],
+    "resume_note": "这一家还没有实测过的回跳旗标"
+  },
+  "software_id": "grok",
+  "order": 34
+}

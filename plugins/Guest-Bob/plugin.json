@@ -1,0 +1,75 @@
+{
+  "name": "Guest-Bob",
+  "display_name": "IBM Bob",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "acp-guest",
+  "kind": "guest-surface",
+  "developer": "NousResearch",
+  "description": "IBM 的 AI 开发助手（Bob）",
+  "collection": {
+    "id": "guest-surfaces",
+    "name": "客席终端",
+    "order": 40,
+    "i18n": {
+      "zh": "客席终端",
+      "en": "Guest Surfaces",
+      "ja": "ゲスト端末",
+      "zh-Hant": "客席終端"
+    }
+  },
+  "aliases": [
+    "bob-guest",
+    "guest-bob"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Guest-Bob/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "IBM Bob",
+      "description": "IBM 的 AI 开发助手（Bob）"
+    },
+    "en": {
+      "display_name": "IBM Bob",
+      "description": "IBM 的 AI 开发助手（Bob）"
+    },
+    "ja": {
+      "display_name": "IBM Bob",
+      "description": "IBM 的 AI 开发助手（Bob）"
+    },
+    "zh-Hant": {
+      "display_name": "IBM Bob",
+      "description": "IBM 的 AI 开发助手（Bob）"
+    }
+  },
+  "guest": {
+    "id": "bob",
+    "binary_name": "bob",
+    "command_env": "PLOBI_OFFLOAD_BOB_COMMAND",
+    "extra_args_env": "PLOBI_OFFLOAD_BOB_EXTRA_ARGS",
+    "blurb": "IBM 的 AI 开发助手（Bob）",
+    "install": {
+      "command": "npm i -g @ibm/bob@2.1.0",
+      "package": "@ibm/bob",
+      "homepage": "https://bob.ibm.com",
+      "binary": "bob",
+      "note": "ACP 官方注册表收录（id「bob」）；安装命令照官方分发写的（registry 与 npm 现核），没在本机实测过。派活腿走 ACP（入口 bob acp，照官方注册表写的，未实测）",
+      "verified": true
+    },
+    "acp_registry_id": "bob",
+    "acp_args": [
+      "acp"
+    ],
+    "acp_note": "官方 ACP 注册表收录（id「bob」）；入口 bob acp（照注册表写的，本机没装 ⇒ 未实测）",
+    "legs": [
+      "acp"
+    ],
+    "resume_note": "这一家还没有实测过的回跳旗标"
+  },
+  "software_id": "bob",
+  "order": 24
+}

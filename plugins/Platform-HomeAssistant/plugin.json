@@ -1,0 +1,65 @@
+{
+  "name": "Platform-HomeAssistant",
+  "display_name": "Home Assistant",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "comms",
+  "runtime": "ui-only",
+  "kind": "platform",
+  "developer": "NousResearch",
+  "description": "Home Assistant 智能家居渠道适配器（默认 http://homeassistant.local:8123）。",
+  "collection": {
+    "id": "platforms",
+    "name": "消息与渠道",
+    "order": 20,
+    "i18n": {
+      "zh": "消息与渠道",
+      "en": "Messaging & Channels",
+      "ja": "メッセージングとチャネル",
+      "zh-Hant": "訊息與管道"
+    }
+  },
+  "aliases": [
+    "homeassistant-platform",
+    "platform-homeassistant"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Platform-HomeAssistant/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Home Assistant",
+      "description": "Home Assistant 智能家居渠道适配器（默认 http://homeassistant.local:8123）。"
+    },
+    "en": {
+      "display_name": "Home Assistant",
+      "description": "Home Assistant 智能家居渠道适配器（默认 http://homeassistant.local:8123）。"
+    },
+    "ja": {
+      "display_name": "Home Assistant",
+      "description": "Home Assistant 智能家居渠道适配器（默认 http://homeassistant.local:8123）。"
+    },
+    "zh-Hant": {
+      "display_name": "Home Assistant",
+      "description": "Home Assistant 智能家居渠道适配器（默认 http://homeassistant.local:8123）。"
+    }
+  },
+  "requires_env": [
+    {
+      "name": "HASS_TOKEN",
+      "description": "Home Assistant Long-Lived Access Token",
+      "prompt": "Home Assistant Long-Lived Access Token",
+      "password": true
+    }
+  ],
+  "optional_env": [
+    {
+      "name": "HASS_URL",
+      "description": "Home Assistant base URL (default: http://homeassistant.local:8123)",
+      "prompt": "Home Assistant URL",
+      "password": false
+    }
+  ]
+}

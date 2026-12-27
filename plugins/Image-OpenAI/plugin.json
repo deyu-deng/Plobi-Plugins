@@ -1,0 +1,52 @@
+{
+  "name": "Image-OpenAI",
+  "display_name": "OpenAI Images",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "media",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "NousResearch",
+  "description": "用 OpenAI 生成图片，成品自动存到本机。",
+  "collection": {
+    "id": "media-gen",
+    "name": "图像与视频生成",
+    "order": 30,
+    "i18n": {
+      "zh": "图像与视频生成",
+      "en": "Image & Video Generation",
+      "ja": "画像・動画生成",
+      "zh-Hant": "圖像與影片生成"
+    }
+  },
+  "aliases": [
+    "image-gen-openai",
+    "openai"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Image-OpenAI/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "OpenAI Images",
+      "description": "用 OpenAI 生成图片，成品自动存到本机。"
+    },
+    "en": {
+      "display_name": "OpenAI Images",
+      "description": "用 OpenAI 生成图片，成品自动存到本机。"
+    },
+    "ja": {
+      "display_name": "OpenAI 画像生成",
+      "description": "用 OpenAI 生成图片，成品自动存到本机。"
+    },
+    "zh-Hant": {
+      "display_name": "OpenAI 生成圖片",
+      "description": "用 OpenAI 生成图片，成品自动存到本机。"
+    }
+  },
+  "requires_env": [
+    "OPENAI_API_KEY"
+  ]
+}

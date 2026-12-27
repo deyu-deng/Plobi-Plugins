@@ -1,0 +1,57 @@
+{
+  "name": "Model-Vertex",
+  "display_name": "Google Vertex AI",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Steve Lawton (@slawt), Plobi Agent",
+  "description": "Google Vertex AI 上的 Gemini 模型接入。",
+  "collection": {
+    "id": "provider-accounts",
+    "name": "账号",
+    "order": 10,
+    "i18n": {
+      "zh": "账号",
+      "en": "Accounts",
+      "ja": "アカウント",
+      "zh-Hant": "帳號"
+    }
+  },
+  "aliases": [
+    "provider-vertex",
+    "vertex-provider"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-Vertex/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Google Vertex AI",
+      "description": "Google Vertex AI 上的 Gemini 模型接入。"
+    },
+    "en": {
+      "display_name": "Google Vertex AI",
+      "description": "Gemini models hosted on Google Vertex AI."
+    },
+    "ja": {
+      "display_name": "Google Vertex AI",
+      "description": "Google Vertex AI 上の Gemini モデル接続。"
+    },
+    "zh-Hant": {
+      "display_name": "Google Vertex AI",
+      "description": "Google Vertex AI 上的 Gemini 模型接入。"
+    }
+  },
+  "provider": {
+    "slug": "vertex",
+    "auth": "external_process",
+    "flow": "external",
+    "cli_command": "plobi auth add vertex",
+    "disconnect_command": null,
+    "docs_url": "https://cloud.google.com/vertex-ai/docs"
+  }
+}

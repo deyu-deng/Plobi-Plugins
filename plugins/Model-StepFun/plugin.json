@@ -1,0 +1,61 @@
+{
+  "name": "Model-StepFun",
+  "display_name": "阶跃星辰",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Nous Research",
+  "description": "阶跃星辰 Step 系列模型接入。",
+  "collection": {
+    "id": "provider-api-keys",
+    "name": "API 密钥",
+    "order": 20,
+    "i18n": {
+      "zh": "API 密钥",
+      "en": "API Keys",
+      "ja": "API キー",
+      "zh-Hant": "API 金鑰"
+    }
+  },
+  "aliases": [
+    "provider-stepfun",
+    "stepfun-provider"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-StepFun/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "阶跃星辰",
+      "description": "阶跃星辰 Step 系列模型接入。"
+    },
+    "en": {
+      "display_name": "StepFun",
+      "description": "StepFun Step-series model integration."
+    },
+    "ja": {
+      "display_name": "StepFun",
+      "description": "StepFun Step シリーズ接続。"
+    },
+    "zh-Hant": {
+      "display_name": "階躍星辰",
+      "description": "階躍星辰 Step 系列模型接入。"
+    }
+  },
+  "env_vars": [
+    {
+      "key": "STEPFUN_API_KEY",
+      "provider": "stepfun",
+      "provider_label": "StepFun",
+      "category": "provider",
+      "description": "阶跃星辰 Step 系列模型接入。",
+      "url": null,
+      "advanced": false,
+      "is_password": true
+    }
+  ]
+}

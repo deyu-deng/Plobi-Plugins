@@ -1,0 +1,84 @@
+{
+  "name": "Platform-Discord",
+  "display_name": "Discord",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "comms",
+  "runtime": "ui-only",
+  "kind": "platform",
+  "developer": "NousResearch",
+  "description": "Discord 消息渠道适配器（支持默认主页频道与通知投递）。",
+  "collection": {
+    "id": "platforms",
+    "name": "消息与渠道",
+    "order": 20,
+    "i18n": {
+      "zh": "消息与渠道",
+      "en": "Messaging & Channels",
+      "ja": "メッセージングとチャネル",
+      "zh-Hant": "訊息與管道"
+    }
+  },
+  "aliases": [
+    "discord-platform",
+    "platform-discord"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Platform-Discord/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Discord",
+      "description": "Discord 消息渠道适配器（支持默认主页频道与通知投递）。"
+    },
+    "en": {
+      "display_name": "Discord",
+      "description": "Discord 消息渠道适配器（支持默认主页频道与通知投递）。"
+    },
+    "ja": {
+      "display_name": "Discord",
+      "description": "Discord 消息渠道适配器（支持默认主页频道与通知投递）。"
+    },
+    "zh-Hant": {
+      "display_name": "Discord",
+      "description": "Discord 消息渠道适配器（支持默认主页频道与通知投递）。"
+    }
+  },
+  "requires_env": [
+    {
+      "name": "DISCORD_BOT_TOKEN",
+      "description": "Discord bot token",
+      "prompt": "Discord bot token",
+      "url": "https://discord.com/developers/applications",
+      "password": true
+    }
+  ],
+  "optional_env": [
+    {
+      "name": "DISCORD_ALLOWED_USERS",
+      "description": "Comma-separated Discord user IDs allowed to talk to the bot",
+      "prompt": "Allowed users (comma-separated)",
+      "password": false
+    },
+    {
+      "name": "DISCORD_ALLOW_ALL_USERS",
+      "description": "Allow any Discord user to trigger the bot (dev only)",
+      "prompt": "Allow all users? (true/false)",
+      "password": false
+    },
+    {
+      "name": "DISCORD_HOME_CHANNEL",
+      "description": "Default channel ID for cron / notification delivery",
+      "prompt": "Home channel ID",
+      "password": false
+    },
+    {
+      "name": "DISCORD_HOME_CHANNEL_NAME",
+      "description": "Display name for the Discord home channel",
+      "prompt": "Home channel display name",
+      "password": false
+    }
+  ]
+}

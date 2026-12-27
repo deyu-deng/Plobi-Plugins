@@ -1,0 +1,67 @@
+{
+  "name": "Guest-Iflow",
+  "display_name": "iFlow",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "acp-guest",
+  "kind": "guest-surface",
+  "developer": "NousResearch",
+  "description": "心流（iFlow）的终端编码 CLI：读仓库、做编码活、串工作流自动化",
+  "collection": {
+    "id": "guest-surfaces",
+    "name": "客席终端",
+    "order": 40,
+    "i18n": {
+      "zh": "客席终端",
+      "en": "Guest Surfaces",
+      "ja": "ゲスト端末",
+      "zh-Hant": "客席終端"
+    }
+  },
+  "aliases": [
+    "guest-iflow",
+    "iflow-guest"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Guest-Iflow/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "iFlow",
+      "description": "心流（iFlow）的终端编码 CLI：读仓库、做编码活、串工作流自动化"
+    },
+    "en": {
+      "display_name": "iFlow",
+      "description": "心流（iFlow）的终端编码 CLI：读仓库、做编码活、串工作流自动化"
+    },
+    "ja": {
+      "display_name": "iFlow",
+      "description": "心流（iFlow）的终端编码 CLI：读仓库、做编码活、串工作流自动化"
+    },
+    "zh-Hant": {
+      "display_name": "iFlow",
+      "description": "心流（iFlow）的终端编码 CLI：读仓库、做编码活、串工作流自动化"
+    }
+  },
+  "guest": {
+    "id": "iflow",
+    "binary_name": "iflow",
+    "command_env": "PLOBI_OFFLOAD_IFLOW_COMMAND",
+    "extra_args_env": "PLOBI_OFFLOAD_IFLOW_EXTRA_ARGS",
+    "offloadable": false,
+    "blurb": "心流（iFlow）的终端编码 CLI：读仓库、做编码活、串工作流自动化",
+    "install": {
+      "command": "npm i -g @iflow-ai/iflow-cli",
+      "package": "@iflow-ai/iflow-cli",
+      "homepage": "https://github.com/iflow-ai/iflow-cli",
+      "binary": "iflow",
+      "note": "官方 CLI 自带实验性 ACP（iflow --experimental-acp），但不在 ACP 官方注册表里；这一家还没接派活腿",
+      "verified": true
+    }
+  },
+  "software_id": "iflow",
+  "order": 16
+}

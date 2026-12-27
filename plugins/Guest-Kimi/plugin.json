@@ -1,0 +1,73 @@
+{
+  "name": "Guest-Kimi",
+  "display_name": "Kimi CLI",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "acp-guest",
+  "kind": "guest-surface",
+  "developer": "NousResearch",
+  "description": "月之暗面的 Kimi CLI：官方已归档，指到 Kimi Code 去了",
+  "collection": {
+    "id": "guest-surfaces",
+    "name": "客席终端",
+    "order": 40,
+    "i18n": {
+      "zh": "客席终端",
+      "en": "Guest Surfaces",
+      "ja": "ゲスト端末",
+      "zh-Hant": "客席終端"
+    }
+  },
+  "aliases": [
+    "guest-kimi",
+    "kimi-guest"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Guest-Kimi/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Kimi CLI",
+      "description": "月之暗面的 Kimi CLI：官方已归档，指到 Kimi Code 去了"
+    },
+    "en": {
+      "display_name": "Kimi CLI",
+      "description": "月之暗面的 Kimi CLI：官方已归档，指到 Kimi Code 去了"
+    },
+    "ja": {
+      "display_name": "Kimi CLI",
+      "description": "月之暗面的 Kimi CLI：官方已归档，指到 Kimi Code 去了"
+    },
+    "zh-Hant": {
+      "display_name": "Kimi CLI",
+      "description": "月之暗面的 Kimi CLI：官方已归档，指到 Kimi Code 去了"
+    }
+  },
+  "guest": {
+    "id": "kimi",
+    "binary_name": "kimi",
+    "command_env": "PLOBI_OFFLOAD_KIMI_COMMAND",
+    "extra_args_env": "PLOBI_OFFLOAD_KIMI_EXTRA_ARGS",
+    "blurb": "月之暗面的 Kimi CLI：官方已归档，指到 Kimi Code 去了",
+    "install": {
+      "homepage": "https://moonshotai.github.io/kimi-cli/",
+      "binary": "kimi",
+      "note": "ACP 官方注册表收录（id「kimi」）；官方分发是二进制压缩包，按官网装。派活腿走 ACP（入口 kimi acp，照官方注册表写的，未实测）",
+      "verified": true
+    },
+    "acp_registry_id": "kimi",
+    "acp_args": [
+      "acp"
+    ],
+    "acp_note": "官方 ACP 注册表收录（id「kimi」）；入口 kimi acp（照注册表写的，本机没装 ⇒ 未实测）",
+    "legs": [
+      "acp"
+    ],
+    "resume_note": "这一家还没有实测过的回跳旗标"
+  },
+  "software_id": "kimi",
+  "order": 38
+}

@@ -1,0 +1,91 @@
+{
+  "name": "Guest-Glm",
+  "display_name": "GLM Agent",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "acp-guest",
+  "kind": "guest-surface",
+  "developer": "NousResearch",
+  "description": "智谱 GLM 编码套餐驱动的 ACP agent（GLM Agent）",
+  "collection": {
+    "id": "guest-surfaces",
+    "name": "客席终端",
+    "order": 40,
+    "i18n": {
+      "zh": "客席终端",
+      "en": "Guest Surfaces",
+      "ja": "ゲスト端末",
+      "zh-Hant": "客席終端"
+    }
+  },
+  "aliases": [
+    "glm-guest",
+    "guest-glm"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Guest-Glm/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "GLM Agent",
+      "description": "智谱 GLM 编码套餐驱动的 ACP agent（GLM Agent）"
+    },
+    "en": {
+      "display_name": "GLM Agent",
+      "description": "智谱 GLM 编码套餐驱动的 ACP agent（GLM Agent）"
+    },
+    "ja": {
+      "display_name": "GLM Agent",
+      "description": "智谱 GLM 编码套餐驱动的 ACP agent（GLM Agent）"
+    },
+    "zh-Hant": {
+      "display_name": "GLM Agent",
+      "description": "智谱 GLM 编码套餐驱动的 ACP agent（GLM Agent）"
+    }
+  },
+  "guest": {
+    "id": "glm",
+    "binary_name": "glm-acp-agent",
+    "command_env": "PLOBI_OFFLOAD_GLM_COMMAND",
+    "extra_args_env": "PLOBI_OFFLOAD_GLM_EXTRA_ARGS",
+    "blurb": "智谱 GLM 编码套餐驱动的 ACP agent（GLM Agent）",
+    "install": {
+      "command": "npm i -g glm-acp-agent@1.17.1",
+      "package": "glm-acp-agent",
+      "homepage": "https://github.com/stefandevo/glm-acp-agent",
+      "binary": "glm-acp-agent",
+      "note": "ACP 官方注册表收录（id「glm-acp-agent」）；11-15 本机实测：握手通了，也开出了会话，权限档是 ACP 的 session mode（default／accept_edits／bypass_permissions）；但发一句 prompt 报「No API key found」⇒ 派活腿走 ACP（11-16 接上）",
+      "verified": true
+    },
+    "acp_registry_id": "glm-acp-agent",
+    "acp_note": "11-15 本机实测：握手通了，也开出了会话，权限档是 ACP 的 session mode（default／accept_edits／bypass_permissions）；但发一句 prompt 报「No API key found」；11-16 它的派活腿接上 ACP（这一族没有一条跑通的命令行腿）",
+    "legs": [
+      "acp"
+    ],
+    "acp_modes": {
+      "kind": "permission",
+      "mapping": [
+        [
+          "read_only",
+          "default"
+        ],
+        [
+          "edit",
+          "accept_edits"
+        ],
+        [
+          "full_auto",
+          "bypass_permissions"
+        ]
+      ],
+      "default": "bypass_permissions",
+      "note": "11-15 现读：它的三档就是权限档（default＝问一句；accept_edits＝自动改文件；bypass_permissions＝全放开）"
+    },
+    "resume_note": "这一家还没有实测过的回跳旗标"
+  },
+  "software_id": "glm",
+  "order": 33
+}

@@ -1,0 +1,71 @@
+{
+  "name": "Model-Tencent",
+  "display_name": "腾讯云 TokenPlan",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Plobi",
+  "description": "腾讯 TokenPlan 订阅模型接入。",
+  "collection": {
+    "id": "provider-api-keys",
+    "name": "API 密钥",
+    "order": 20,
+    "i18n": {
+      "zh": "API 密钥",
+      "en": "API Keys",
+      "ja": "API キー",
+      "zh-Hant": "API 金鑰"
+    }
+  },
+  "aliases": [
+    "provider-tencent-tokenplan",
+    "tencent-tokenplan-provider"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-Tencent/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "腾讯云 TokenPlan",
+      "description": "腾讯 TokenPlan 订阅模型接入。"
+    },
+    "en": {
+      "display_name": "Tencent Cloud TokenPlan",
+      "description": "Tencent TokenPlan subscription model integration."
+    },
+    "ja": {
+      "display_name": "Tencent Cloud TokenPlan",
+      "description": "Tencent TokenPlan サブスクリプション接続。"
+    },
+    "zh-Hant": {
+      "display_name": "騰訊雲 TokenPlan",
+      "description": "騰訊 TokenPlan 訂閱模型接入。"
+    }
+  },
+  "env_vars": [
+    {
+      "key": "TOKENPLAN_API_KEY",
+      "provider": "tencent-tokenplan",
+      "provider_label": "Tencent TokenPlan",
+      "category": "provider",
+      "description": "腾讯 TokenPlan 订阅模型接入。",
+      "url": "https://cloud.tencent.com/",
+      "advanced": false,
+      "is_password": true
+    },
+    {
+      "key": "TOKENPLAN_BASE_URL",
+      "provider": "tencent-tokenplan",
+      "provider_label": "Tencent TokenPlan",
+      "category": "provider",
+      "description": "腾讯 TokenPlan 订阅模型接入。",
+      "url": "https://cloud.tencent.com/",
+      "advanced": true,
+      "is_password": false
+    }
+  ]
+}

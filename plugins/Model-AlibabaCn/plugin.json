@@ -1,0 +1,71 @@
+{
+  "name": "Model-AlibabaCn",
+  "display_name": "阿里云百炼（国内）",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Plobi",
+  "description": "阿里云 DashScope（中国大陆账号）模型接入。",
+  "collection": {
+    "id": "provider-api-keys",
+    "name": "API 密钥",
+    "order": 20,
+    "i18n": {
+      "zh": "API 密钥",
+      "en": "API Keys",
+      "ja": "API キー",
+      "zh-Hant": "API 金鑰"
+    }
+  },
+  "aliases": [
+    "alibaba-cn-provider",
+    "provider-alibaba-cn"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-AlibabaCn/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "阿里云百炼（国内）",
+      "description": "阿里云 DashScope（中国大陆账号）模型接入。"
+    },
+    "en": {
+      "display_name": "Alibaba Cloud China",
+      "description": "Alibaba Cloud DashScope (Mainland China) model integration."
+    },
+    "ja": {
+      "display_name": "Alibaba Cloud 中国",
+      "description": "Alibaba Cloud DashScope（中国本土アカウント）接続。"
+    },
+    "zh-Hant": {
+      "display_name": "阿里雲百煉（國內）",
+      "description": "阿里雲 DashScope（中國大陸帳號）模型接入。"
+    }
+  },
+  "env_vars": [
+    {
+      "key": "DASHSCOPE_CN_API_KEY",
+      "provider": "alibaba-cn",
+      "provider_label": "Qwen Cloud (China)",
+      "category": "provider",
+      "description": "阿里云 DashScope（中国大陆账号）模型接入。",
+      "url": "https://bailian.console.aliyun.com/",
+      "advanced": false,
+      "is_password": true
+    },
+    {
+      "key": "DASHSCOPE_CN_BASE_URL",
+      "provider": "alibaba-cn",
+      "provider_label": "Qwen Cloud (China)",
+      "category": "provider",
+      "description": "阿里云 DashScope（中国大陆账号）模型接入。",
+      "url": "https://bailian.console.aliyun.com/",
+      "advanced": true,
+      "is_password": false
+    }
+  ]
+}

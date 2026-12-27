@@ -1,0 +1,57 @@
+{
+  "name": "Model-OpenCodeAcp",
+  "display_name": "OpenCode（免费额度）",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Plobi",
+  "description": "借本机 OpenCode 进程用它的免费模型。",
+  "collection": {
+    "id": "provider-subscriptions",
+    "name": "额度聚合",
+    "order": 30,
+    "i18n": {
+      "zh": "额度聚合",
+      "en": "Quota Relays",
+      "ja": "クォータ集約",
+      "zh-Hant": "額度聚合"
+    }
+  },
+  "aliases": [
+    "opencode-acp-provider",
+    "provider-opencode-acp"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-OpenCodeAcp/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "OpenCode（免费额度）",
+      "description": "借本机 OpenCode 进程用它的免费模型。"
+    },
+    "en": {
+      "display_name": "OpenCode (Free Tier)",
+      "description": "Use free models through a local OpenCode process."
+    },
+    "ja": {
+      "display_name": "OpenCode（無料枠）",
+      "description": "ローカルの OpenCode プロセス経由で無料モデルを利用します。"
+    },
+    "zh-Hant": {
+      "display_name": "OpenCode（免費額度）",
+      "description": "借本機 OpenCode 程序用它的免費模型。"
+    }
+  },
+  "provider": {
+    "slug": "opencode-acp",
+    "auth": "external_process",
+    "flow": "external",
+    "cli_command": "plobi auth add opencode-acp",
+    "disconnect_command": null,
+    "docs_url": "https://opencode.ai/"
+  }
+}

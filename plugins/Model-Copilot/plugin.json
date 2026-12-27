@@ -1,0 +1,89 @@
+{
+  "name": "Model-Copilot",
+  "display_name": "GitHub Copilot",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Nous Research",
+  "description": "GitHub Copilot 账号的模型接入。",
+  "collection": {
+    "id": "provider-accounts",
+    "name": "账号",
+    "order": 10,
+    "i18n": {
+      "zh": "账号",
+      "en": "Accounts",
+      "ja": "アカウント",
+      "zh-Hant": "帳號"
+    }
+  },
+  "aliases": [
+    "copilot-provider",
+    "provider-copilot"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-Copilot/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "GitHub Copilot",
+      "description": "GitHub Copilot 账号的模型接入。"
+    },
+    "en": {
+      "display_name": "GitHub Copilot",
+      "description": "GitHub Copilot account model integration."
+    },
+    "ja": {
+      "display_name": "GitHub Copilot",
+      "description": "GitHub Copilot アカウントのモデル接続。"
+    },
+    "zh-Hant": {
+      "display_name": "GitHub Copilot",
+      "description": "GitHub Copilot 帳號的模型接入。"
+    }
+  },
+  "provider": {
+    "slug": "copilot",
+    "auth": "copilot",
+    "flow": "external",
+    "cli_command": "gh auth login",
+    "disconnect_command": "gh auth logout",
+    "docs_url": "https://docs.github.com/en/copilot"
+  },
+  "env_vars": [
+    {
+      "key": "COPILOT_GITHUB_TOKEN",
+      "provider": "copilot",
+      "provider_label": "GitHub Copilot",
+      "category": "provider",
+      "description": "GitHub Copilot 账号的模型接入。",
+      "url": null,
+      "advanced": false,
+      "is_password": true
+    },
+    {
+      "key": "GH_TOKEN",
+      "provider": "copilot",
+      "provider_label": "GitHub Copilot",
+      "category": "provider",
+      "description": "GitHub Copilot 账号的模型接入。",
+      "url": null,
+      "advanced": true,
+      "is_password": true
+    },
+    {
+      "key": "GITHUB_TOKEN",
+      "provider": "copilot",
+      "provider_label": "GitHub Copilot",
+      "category": "provider",
+      "description": "GitHub Copilot 账号的模型接入。",
+      "url": null,
+      "advanced": true,
+      "is_password": true
+    }
+  ]
+}

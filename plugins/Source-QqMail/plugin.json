@@ -1,0 +1,90 @@
+{
+  "name": "Source-QqMail",
+  "display_name": "QQ 邮箱采集",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "sources",
+  "runtime": "mcp-stdio",
+  "kind": "backend",
+  "developer": "Plobi",
+  "description": "通过 IMAP 协议拉取 QQ 邮箱邮件。",
+  "collection": {
+    "id": "sources",
+    "name": "信源",
+    "order": 10,
+    "i18n": {
+      "zh": "信源",
+      "en": "Sources",
+      "ja": "情報ソース",
+      "zh-Hant": "信源"
+    }
+  },
+  "aliases": [
+    "email_qq-source",
+    "source-email-qq"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Source-QqMail/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "QQ 邮箱采集",
+      "description": "通过 IMAP 协议拉取 QQ 邮箱邮件。"
+    },
+    "en": {
+      "display_name": "QQ Mail Source",
+      "description": "通过 IMAP 协议拉取 QQ 邮箱邮件。"
+    },
+    "ja": {
+      "display_name": "QQ メール収集",
+      "description": "通过 IMAP 协议拉取 QQ 邮箱邮件。"
+    },
+    "zh-Hant": {
+      "display_name": "QQ 信箱採集",
+      "description": "通过 IMAP 协议拉取 QQ 邮箱邮件。"
+    }
+  },
+  "data_dirs": [
+    "cache"
+  ],
+  "skills": [
+    "skills"
+  ],
+  "toolsets": [
+    {
+      "key": "email_qq-source",
+      "label": "QQ 邮箱",
+      "description": "Check status and collect QQ Mail messages via IMAP into the unified Plobi source pool.（`email_qq_status` / `email_qq_collect`）"
+    }
+  ],
+  "settings_schema": [
+    {
+      "key": "username",
+      "label": "QQ 邮箱账号",
+      "type": "string",
+      "required": true
+    },
+    {
+      "key": "password",
+      "label": "IMAP 授权码",
+      "type": "password",
+      "required": true,
+      "description": "QQ 邮箱设置 -> 账户中生成的 16 位授权码。"
+    },
+    {
+      "key": "folder",
+      "label": "监听文件夹",
+      "type": "string",
+      "default": "INBOX"
+    }
+  ],
+  "mcp": {
+    "transport": "stdio",
+    "command": "python3",
+    "args": [
+      "mcp_server.py"
+    ]
+  }
+}

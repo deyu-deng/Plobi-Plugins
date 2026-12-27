@@ -1,0 +1,51 @@
+{
+  "name": "File-Pdf",
+  "display_name": "PDF 阅读器",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "workspace",
+  "runtime": "ui-only",
+  "kind": "ui",
+  "developer": "Plobi",
+  "description": "预览、搜索、高亮和批注 PDF 文档（.pdf）。",
+  "collection": {
+    "id": "file-handlers",
+    "name": "文件处理器",
+    "order": 25,
+    "i18n": {
+      "zh": "文件处理器",
+      "en": "File Handlers",
+      "ja": "ファイルハンドラー",
+      "zh-Hant": "檔案處理器"
+    }
+  },
+  "aliases": [
+    "file-handler-pdf"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/File-Pdf/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "PDF 阅读器",
+      "description": "预览、搜索、高亮和批注 PDF 文档（.pdf）。"
+    },
+    "en": {
+      "display_name": "PDF Viewer",
+      "description": "Preview, search, highlight, and annotate PDF documents (.pdf)."
+    },
+    "ja": {
+      "display_name": "PDF ビューアー",
+      "description": "PDF ドキュメントのプレビュー、検索、ハイライト、注釈（.pdf）。"
+    },
+    "zh-Hant": {
+      "display_name": "PDF 閱讀器",
+      "description": "預覽、搜尋、醒目提示與批註 PDF 文件（.pdf）。"
+    }
+  },
+  "extensions": [
+    ".pdf"
+  ]
+}

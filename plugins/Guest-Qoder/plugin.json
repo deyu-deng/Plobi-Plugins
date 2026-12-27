@@ -1,0 +1,143 @@
+{
+  "name": "Guest-Qoder",
+  "display_name": "Qoder",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "acp-guest",
+  "kind": "guest-surface",
+  "developer": "NousResearch",
+  "description": "在客席设置里挂上 Qoder，首席可以指挥它里面的会话。",
+  "collection": {
+    "id": "guest-surfaces",
+    "name": "客席终端",
+    "order": 40,
+    "i18n": {
+      "zh": "客席终端",
+      "en": "Guest Surfaces",
+      "ja": "ゲスト端末",
+      "zh-Hant": "客席終端"
+    }
+  },
+  "aliases": [
+    "guest-qoder",
+    "qoder-guest"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Guest-Qoder/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Qoder",
+      "description": "在客席设置里挂上 Qoder，首席可以指挥它里面的会话。"
+    },
+    "en": {
+      "display_name": "Qoder",
+      "description": "在客席设置里挂上 Qoder，首席可以指挥它里面的会话。"
+    },
+    "ja": {
+      "display_name": "Qoder",
+      "description": "在客席设置里挂上 Qoder，首席可以指挥它里面的会话。"
+    },
+    "zh-Hant": {
+      "display_name": "Qoder",
+      "description": "在客席设置里挂上 Qoder，首席可以指挥它里面的会话。"
+    }
+  },
+  "projection": {
+    "skills_dir": "~/.qoder/skills",
+    "skills_strategy": "symlink"
+  },
+  "guest": {
+    "id": "qoder",
+    "blurb": "阿里编程 IDE Qoder：主要接代码类活，支持 CLI（qodercli）与 ACP 续聊。",
+    "binary_name": "qodercli",
+    "gui_app": "Qoder",
+    "cli_dirs": [
+      "/Applications/Qoder.app/Contents/Resources/app/bin"
+    ],
+    "command_env": "PLOBI_OFFLOAD_QODER_COMMAND",
+    "extra_args_env": "PLOBI_OFFLOAD_QODER_EXTRA_ARGS",
+    "install": {
+      "command": "npm i -g @qoder-ai/qodercli",
+      "package": "@qoder-ai/qodercli",
+      "homepage": "https://qoder.com/cli",
+      "binary": "qodercli",
+      "note": "node 全局包（11-15 在 npm registry 现核：1.1.89）",
+      "verified": true
+    },
+    "permission_modes": [
+      "default",
+      "accept_edits",
+      "bypass_permissions",
+      "dont_ask",
+      "auto"
+    ],
+    "default_permission_mode": "default",
+    "permission_mode_env": "PLOBI_OFFLOAD_QODER_PERMISSION_MODE",
+    "permission_shape": "sep",
+    "scrub_env": [
+      "QODER_AGENT_SDK_ENTRYPOINT",
+      "QODER_AGENT_SDK_DAEMON",
+      "QODER_AGENT_SDK_VERSION"
+    ],
+    "artifact_required": false,
+    "argv_template": [
+      "{flags}",
+      "--output-format",
+      "json",
+      "{extra}",
+      "-p",
+      "{task}"
+    ],
+    "login_probe": [
+      "--list-models"
+    ],
+    "login_hints": [
+      "~/.qoder/.auth"
+    ],
+    "acp_registry_id": "qoder",
+    "acp_args": [
+      "--acp"
+    ],
+    "acp_note": "11-16 真跑：开了会话，但发一句 prompt 它自己拒了，原话「Sorry, something went wrong. Please try again. Report Issue」；11-16 它的派活腿接上 ACP",
+    "legs": [
+      "cli",
+      "acp"
+    ],
+    "resume_argv": [
+      "--resume",
+      "{session_id}"
+    ],
+    "session": {
+      "vendor": "qoder",
+      "shape": "jsonl-dir",
+      "transcript_shape": "jsonl-dialogue",
+      "order": 1,
+      "root_rule": {
+        "candidates": [
+          "env:QODER_CONFIG_DIR|projects",
+          "home:.qoder|projects"
+        ]
+      },
+      "root_resolver": "qoder_root",
+      "title_source": "jsonl-role",
+      "project_mode": "jsonl-workspace",
+      "updated_mode": "state-json",
+      "sendable_mode": "has-project",
+      "accept_types": [
+        "user",
+        "assistant"
+      ],
+      "role_from_type": true,
+      "content_path": "message.content",
+      "content_fallback": "content",
+      "ts_field": "timestamp",
+      "transcript_glob": "*/{session_id}.jsonl"
+    }
+  },
+  "software_id": "qoder",
+  "order": 9
+}

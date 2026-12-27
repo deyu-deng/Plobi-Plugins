@@ -1,0 +1,69 @@
+{
+  "name": "Model-QwenOAuth",
+  "display_name": "Qwen Portal",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Nous Research",
+  "description": "通义千问门户账号登录后使用模型。",
+  "collection": {
+    "id": "provider-accounts",
+    "name": "账号",
+    "order": 10,
+    "i18n": {
+      "zh": "账号",
+      "en": "Accounts",
+      "ja": "アカウント",
+      "zh-Hant": "帳號"
+    }
+  },
+  "aliases": [
+    "provider-qwen-oauth",
+    "qwen-oauth-provider"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-QwenOAuth/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Qwen Portal",
+      "description": "通义千问门户账号登录后使用模型。"
+    },
+    "en": {
+      "display_name": "Qwen Portal",
+      "description": "Use Qwen models via Qwen portal account sign-in."
+    },
+    "ja": {
+      "display_name": "Qwen Portal",
+      "description": "Qwen ポータルアカウントログインでモデルを利用します。"
+    },
+    "zh-Hant": {
+      "display_name": "Qwen Portal",
+      "description": "通義千問入口網站帳號登入後使用模型。"
+    }
+  },
+  "provider": {
+    "slug": "qwen-oauth",
+    "auth": "oauth_external",
+    "flow": "external",
+    "cli_command": "plobi auth add qwen-oauth",
+    "disconnect_command": "plobi auth remove qwen-oauth",
+    "docs_url": "https://github.com/QwenLM/qwen-code"
+  },
+  "env_vars": [
+    {
+      "key": "QWEN_API_KEY",
+      "provider": "qwen-oauth",
+      "provider_label": "Qwen Portal",
+      "category": "provider",
+      "description": "通义千问门户账号登录后使用模型。",
+      "url": null,
+      "advanced": false,
+      "is_password": true
+    }
+  ]
+}

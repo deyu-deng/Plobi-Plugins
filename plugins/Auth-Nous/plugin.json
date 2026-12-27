@@ -1,0 +1,52 @@
+{
+  "name": "Auth-Nous",
+  "display_name": "Nous Account Sign-in",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "core",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "NousResearch",
+  "description": "用 Nous 门户账号登录面板。",
+  "collection": {
+    "id": "dashboard-auth",
+    "name": "面板鉴权",
+    "order": 40,
+    "i18n": {
+      "zh": "面板鉴权",
+      "en": "Dashboard Authentication",
+      "ja": "ダッシュボード認証",
+      "zh-Hant": "面板驗證"
+    }
+  },
+  "aliases": [
+    "auth-nous",
+    "nous"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Auth-Nous/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Nous Account Sign-in",
+      "description": "用 Nous 门户账号登录面板。"
+    },
+    "en": {
+      "display_name": "Nous Account Sign-in",
+      "description": "用 Nous 门户账号登录面板。"
+    },
+    "ja": {
+      "display_name": "Nous アカウントログイン",
+      "description": "用 Nous 门户账号登录面板。"
+    },
+    "zh-Hant": {
+      "display_name": "Nous 帳號登入",
+      "description": "用 Nous 门户账号登录面板。"
+    }
+  },
+  "requires_env": [
+    "PLOBI_DASHBOARD_OAUTH_CLIENT_ID"
+  ]
+}

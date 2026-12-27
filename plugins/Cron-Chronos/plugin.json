@@ -1,0 +1,38 @@
+{
+  "name": "Cron-Chronos",
+  "display_name": "云端定时",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "core",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "Nous Research",
+  "description": "云端待机也能按时跑定时任务，到点自动唤醒。",
+  "aliases": [
+    "chronos",
+    "cron-chronos"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Cron-Chronos/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "云端定时",
+      "description": "云端待机也能按时跑定时任务，到点自动唤醒。"
+    },
+    "en": {
+      "display_name": "Cloud Scheduler",
+      "description": "Runs scheduled jobs on time even when the cloud gateway is idle, waking automatically."
+    },
+    "ja": {
+      "display_name": "クラウド定時実行",
+      "description": "クラウド待機中でも定期タスクを定刻に自動起動して実行します。"
+    },
+    "zh-Hant": {
+      "display_name": "雲端定時",
+      "description": "雲端待機也能按時跑排程任務，到點自動喚醒。"
+    }
+  }
+}

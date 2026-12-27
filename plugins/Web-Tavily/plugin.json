@@ -1,0 +1,51 @@
+{
+  "name": "Web-Tavily",
+  "display_name": "Tavily 搜索",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "sources",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "NousResearch",
+  "description": "Tavily 搜索、抓取与站点爬取，一次配齐。",
+  "collection": {
+    "id": "web-search",
+    "name": "联网搜索与抓取",
+    "order": 15,
+    "i18n": {
+      "zh": "联网搜索与抓取",
+      "en": "Web Search & Fetch",
+      "ja": "Web 検索・取得",
+      "zh-Hant": "聯網搜尋與擷取"
+    }
+  },
+  "aliases": [
+    "web-tavily"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Web-Tavily/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Tavily 搜索",
+      "description": "Tavily 搜索、抓取与站点爬取，一次配齐。"
+    },
+    "en": {
+      "display_name": "Tavily Search",
+      "description": "Tavily 搜索、抓取与站点爬取，一次配齐。"
+    },
+    "ja": {
+      "display_name": "Tavily 検索",
+      "description": "Tavily 搜索、抓取与站点爬取，一次配齐。"
+    },
+    "zh-Hant": {
+      "display_name": "Tavily 搜尋",
+      "description": "Tavily 搜索、抓取与站点爬取，一次配齐。"
+    }
+  },
+  "provides_web_providers": [
+    "tavily"
+  ]
+}

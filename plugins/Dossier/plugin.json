@@ -1,0 +1,68 @@
+{
+  "name": "Dossier",
+  "display_name": "档案",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "knowledge",
+  "runtime": "ui-only",
+  "kind": "ui",
+  "developer": "Plobi",
+  "description": "每个助手做过什么、现在怎样，一页看完。",
+  "aliases": [
+    "dossier"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Dossier/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "档案",
+      "description": "每个助手做过什么、现在怎样，一页看完。"
+    },
+    "en": {
+      "display_name": "Dossier",
+      "description": "See what each assistant has done and its current status on one page."
+    },
+    "ja": {
+      "display_name": "ドシエ",
+      "description": "各アシスタントの履歴と現在の状態を1ページで確認できます。"
+    },
+    "zh-Hant": {
+      "display_name": "檔案",
+      "description": "每個助手做過什麼、現在怎樣，一頁看完。"
+    }
+  },
+  "slots": [
+    {
+      "slot": "chat-card/top-right/dossier",
+      "id": "dossier",
+      "position": "chat-card",
+      "region": "top-right",
+      "kind": "entry-row",
+      "order": 10,
+      "shape": {
+        "icon": true,
+        "label": false
+      },
+      "icon": "book",
+      "labelKey": "surface.agentDossier",
+      "view": "dossier",
+      "opens": "dossier",
+      "shells": [
+        "l2"
+      ]
+    }
+  ],
+  "toolsets": [
+    {
+      "key": "dossier",
+      "label": "档案",
+      "description": "读写 Agent 档案（`dossier_read` / `dossier_write` / `dossier_list` / `dossier_task_toggle` / `dossier_stage_update`）。"
+    }
+  ],
+  "optional_capabilities": [
+    "note.agent-notes"
+  ]
+}

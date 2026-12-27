@@ -1,0 +1,61 @@
+{
+  "name": "Model-Arcee",
+  "display_name": "Arcee AI",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Nous Research",
+  "description": "Arcee AI 托管模型的接入入口。",
+  "collection": {
+    "id": "provider-api-keys",
+    "name": "API 密钥",
+    "order": 20,
+    "i18n": {
+      "zh": "API 密钥",
+      "en": "API Keys",
+      "ja": "API キー",
+      "zh-Hant": "API 金鑰"
+    }
+  },
+  "aliases": [
+    "arcee-provider",
+    "provider-arcee"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-Arcee/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Arcee AI",
+      "description": "Arcee AI 托管模型的接入入口。"
+    },
+    "en": {
+      "display_name": "Arcee AI",
+      "description": "Arcee AI hosted model integration."
+    },
+    "ja": {
+      "display_name": "Arcee AI",
+      "description": "Arcee AI ホステッドモデル接続。"
+    },
+    "zh-Hant": {
+      "display_name": "Arcee AI",
+      "description": "Arcee AI 託管模型的接入入口。"
+    }
+  },
+  "env_vars": [
+    {
+      "key": "ARCEEAI_API_KEY",
+      "provider": "arcee",
+      "provider_label": "Arcee",
+      "category": "provider",
+      "description": "Arcee AI 托管模型的接入入口。",
+      "url": null,
+      "advanced": false,
+      "is_password": true
+    }
+  ]
+}

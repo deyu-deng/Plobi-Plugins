@@ -1,0 +1,52 @@
+{
+  "name": "Image-Fal",
+  "display_name": "FAL.ai Images",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "media",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "NousResearch",
+  "description": "用 FAL.ai 生成图片，支持多种主流出图模型。",
+  "collection": {
+    "id": "media-gen",
+    "name": "图像与视频生成",
+    "order": 30,
+    "i18n": {
+      "zh": "图像与视频生成",
+      "en": "Image & Video Generation",
+      "ja": "画像・動画生成",
+      "zh-Hant": "圖像與影片生成"
+    }
+  },
+  "aliases": [
+    "fal",
+    "image-gen-fal"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Image-Fal/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "FAL.ai Images",
+      "description": "用 FAL.ai 生成图片，支持多种主流出图模型。"
+    },
+    "en": {
+      "display_name": "FAL.ai Images",
+      "description": "用 FAL.ai 生成图片，支持多种主流出图模型。"
+    },
+    "ja": {
+      "display_name": "FAL.ai 画像生成",
+      "description": "用 FAL.ai 生成图片，支持多种主流出图模型。"
+    },
+    "zh-Hant": {
+      "display_name": "FAL.ai 生成圖片",
+      "description": "用 FAL.ai 生成图片，支持多种主流出图模型。"
+    }
+  },
+  "requires_env": [
+    "FAL_KEY"
+  ]
+}

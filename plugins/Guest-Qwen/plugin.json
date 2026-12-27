@@ -1,0 +1,91 @@
+{
+  "name": "Guest-Qwen",
+  "display_name": "Qwen Code",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "acp-guest",
+  "kind": "guest-surface",
+  "developer": "NousResearch",
+  "description": "阿里 Qwen 的终端编码 agent（Qwen Code）",
+  "collection": {
+    "id": "guest-surfaces",
+    "name": "客席终端",
+    "order": 40,
+    "i18n": {
+      "zh": "客席终端",
+      "en": "Guest Surfaces",
+      "ja": "ゲスト端末",
+      "zh-Hant": "客席終端"
+    }
+  },
+  "aliases": [
+    "guest-qwen",
+    "qwen-guest"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Guest-Qwen/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Qwen Code",
+      "description": "阿里 Qwen 的终端编码 agent（Qwen Code）"
+    },
+    "en": {
+      "display_name": "Qwen Code",
+      "description": "阿里 Qwen 的终端编码 agent（Qwen Code）"
+    },
+    "ja": {
+      "display_name": "Qwen Code",
+      "description": "阿里 Qwen 的终端编码 agent（Qwen Code）"
+    },
+    "zh-Hant": {
+      "display_name": "Qwen Code",
+      "description": "阿里 Qwen 的终端编码 agent（Qwen Code）"
+    }
+  },
+  "guest": {
+    "id": "qwen",
+    "binary_name": "qwen",
+    "command_env": "PLOBI_OFFLOAD_QWEN_COMMAND",
+    "extra_args_env": "PLOBI_OFFLOAD_QWEN_EXTRA_ARGS",
+    "blurb": "阿里 Qwen 的终端编码 agent（Qwen Code）",
+    "install": {
+      "command": "npm i -g @qwen-code/qwen-code",
+      "package": "@qwen-code/qwen-code",
+      "homepage": "https://github.com/QwenLM/qwen-code",
+      "binary": "qwen",
+      "verified": true
+    },
+    "skip_flag": [
+      "--approval-mode",
+      "yolo"
+    ],
+    "skip_permissions_env": "PLOBI_OFFLOAD_QWEN_YOLO",
+    "artifact_required": false,
+    "argv_template": [
+      "-o",
+      "json",
+      "{flags}",
+      "{extra}",
+      "{task}"
+    ],
+    "login_hints": [
+      "~/.qwen/oauth_creds.json"
+    ],
+    "acp_registry_id": "qwen-code",
+    "acp_args": [
+      "--acp"
+    ],
+    "acp_note": "11-16 真跑：session/new 被拒，原话「Authentication required: Use Qwen Code CLI to authenticate first.」（它自己说没登录）；11-16 它的派活腿接上 ACP",
+    "legs": [
+      "cli",
+      "acp"
+    ],
+    "resume_note": "这一家还没有实测过的回跳旗标"
+  },
+  "software_id": "qwen",
+  "order": 12
+}

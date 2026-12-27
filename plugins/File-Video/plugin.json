@@ -1,0 +1,63 @@
+{
+  "name": "File-Video",
+  "display_name": "视频处理器",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "workspace",
+  "runtime": "node",
+  "kind": "hybrid",
+  "developer": "Plobi",
+  "description": "增强视频播放（倍速、逐帧、循环、截图）及 ffmpeg MCP 工具（探测、抽帧、裁剪、转码、提取音频、GIF）。",
+  "collection": {
+    "id": "file-handlers",
+    "name": "文件处理器",
+    "order": 28,
+    "i18n": {
+      "zh": "文件处理器",
+      "en": "File Handlers",
+      "ja": "ファイルハンドラー",
+      "zh-Hant": "檔案處理器"
+    }
+  },
+  "aliases": [
+    "file-handler-video"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/File-Video/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "视频处理器",
+      "description": "增强视频播放（倍速、逐帧、循环、截图）及 ffmpeg MCP 工具（探测、抽帧、裁剪、转码、提取音频、GIF）。"
+    },
+    "en": {
+      "display_name": "Video Handler",
+      "description": "Enhanced video playback (speed, frame step, loop, snapshot) and ffmpeg MCP tools (probe, frame extract, trim, transcode, audio extract, GIF)."
+    },
+    "ja": {
+      "display_name": "動画ハンドラー",
+      "description": "動画再生強化（倍速・コマ送り・ループ・スナップショット）と ffmpeg MCP ツール（解析・フレーム抽出・トリミング・変換・音声抽出・GIF）。"
+    },
+    "zh-Hant": {
+      "display_name": "影片處理器",
+      "description": "增強影片播放（倍速、逐幀、循環、截圖）及 ffmpeg MCP 工具（探測、抽幀、裁剪、轉碼、擷取音訊、GIF）。"
+    }
+  },
+  "extensions": [
+    ".mp4",
+    ".webm",
+    ".mov",
+    ".m4v",
+    ".mkv",
+    ".avi"
+  ],
+  "mcp": {
+    "transport": "stdio",
+    "command": "node",
+    "args": [
+      "server.mjs"
+    ]
+  }
+}

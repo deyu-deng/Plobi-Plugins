@@ -1,0 +1,41 @@
+{
+  "name": "Disk-Cleanup",
+  "display_name": "临时文件清理",
+  "version": "0.1.0",
+  "origin": "system",
+  "category": "core",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "NousResearch",
+  "description": "自动清掉会话里产生的临时文件和脚本。",
+  "aliases": [
+    "disk-cleanup"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Disk-Cleanup/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "临时文件清理",
+      "description": "自动清掉会话里产生的临时文件和脚本。"
+    },
+    "en": {
+      "display_name": "Temp File Cleanup",
+      "description": "Automatically cleans up temporary files and scripts created during sessions."
+    },
+    "ja": {
+      "display_name": "一時ファイル整理",
+      "description": "セッション中に生成された一時ファイルやスクリプトを自動削除します。"
+    },
+    "zh-Hant": {
+      "display_name": "暫存檔清理",
+      "description": "自動清掉工作階段裡產生的暫存檔和指令碼。"
+    }
+  },
+  "hooks": [
+    "post_tool_call",
+    "on_session_end"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "name": "Guest-DimCode",
+  "display_name": "DimCode",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "acp-guest",
+  "kind": "guest-surface",
+  "developer": "NousResearch",
+  "description": "DimCode：把前沿模型接到手边来干编码活的 agent",
+  "collection": {
+    "id": "guest-surfaces",
+    "name": "客席终端",
+    "order": 40,
+    "i18n": {
+      "zh": "客席终端",
+      "en": "Guest Surfaces",
+      "ja": "ゲスト端末",
+      "zh-Hant": "客席終端"
+    }
+  },
+  "aliases": [
+    "dimcode-guest",
+    "guest-dimcode"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Guest-DimCode/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "DimCode",
+      "description": "DimCode：把前沿模型接到手边来干编码活的 agent"
+    },
+    "en": {
+      "display_name": "DimCode",
+      "description": "DimCode：把前沿模型接到手边来干编码活的 agent"
+    },
+    "ja": {
+      "display_name": "DimCode",
+      "description": "DimCode：把前沿模型接到手边来干编码活的 agent"
+    },
+    "zh-Hant": {
+      "display_name": "DimCode",
+      "description": "DimCode：把前沿模型接到手边来干编码活的 agent"
+    }
+  },
+  "guest": {
+    "id": "dimcode",
+    "binary_name": "dimcode",
+    "command_env": "PLOBI_OFFLOAD_DIMCODE_COMMAND",
+    "extra_args_env": "PLOBI_OFFLOAD_DIMCODE_EXTRA_ARGS",
+    "blurb": "DimCode：把前沿模型接到手边来干编码活的 agent",
+    "install": {
+      "command": "npm i -g dimcode@0.5.28",
+      "package": "dimcode",
+      "homepage": "https://dimagent.cn/",
+      "binary": "dimcode",
+      "note": "ACP 官方注册表收录（id「dimcode」）；安装命令照官方分发写的（registry 与 npm 现核），没在本机实测过。派活腿走 ACP（入口 dimcode acp，照官方注册表写的，未实测）",
+      "verified": true
+    },
+    "acp_registry_id": "dimcode",
+    "acp_args": [
+      "acp"
+    ],
+    "acp_note": "官方 ACP 注册表收录（id「dimcode」）；入口 dimcode acp（照注册表写的，本机没装 ⇒ 未实测）",
+    "legs": [
+      "acp"
+    ],
+    "resume_note": "这一家还没有实测过的回跳旗标"
+  },
+  "software_id": "dimcode",
+  "order": 30
+}

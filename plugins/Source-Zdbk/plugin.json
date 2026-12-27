@@ -1,0 +1,83 @@
+{
+  "name": "Source-Zdbk",
+  "display_name": "本科教学管理信息服务平台",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "sources",
+  "runtime": "mcp-stdio",
+  "kind": "backend",
+  "developer": "Plobi",
+  "description": "采集浙大本科教学管理信息服务平台的课程、考试与校历。",
+  "collection": {
+    "id": "sources",
+    "name": "信源",
+    "order": 10,
+    "i18n": {
+      "zh": "信源",
+      "en": "Sources",
+      "ja": "情報ソース",
+      "zh-Hant": "信源"
+    }
+  },
+  "aliases": [
+    "source-zdbk",
+    "zdbk-source"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Source-Zdbk/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "本科教学管理信息服务平台",
+      "description": "采集浙大本科教学管理信息服务平台的课程、考试与校历。"
+    },
+    "en": {
+      "display_name": "ZJU Academic Portal",
+      "description": "采集浙大本科教学管理信息服务平台的课程、考试与校历。"
+    },
+    "ja": {
+      "display_name": "浙江大学 教務ポータル",
+      "description": "采集浙大本科教学管理信息服务平台的课程、考试与校历。"
+    },
+    "zh-Hant": {
+      "display_name": "本科教學管理資訊服務平台",
+      "description": "采集浙大本科教学管理信息服务平台的课程、考试与校历。"
+    }
+  },
+  "data_dirs": [
+    "cache"
+  ],
+  "skills": [
+    "skills"
+  ],
+  "toolsets": [
+    {
+      "key": "zdbk-source",
+      "label": "浙大教务",
+      "description": "Check status and collect ZJU academic portal courses/exams into the unified Plobi source pool.（`zdbk_status` / `zdbk_collect`）"
+    }
+  ],
+  "settings_schema": [
+    {
+      "key": "username",
+      "label": "学号",
+      "type": "string",
+      "required": true
+    },
+    {
+      "key": "password",
+      "label": "统一身份认证密码",
+      "type": "password",
+      "description": "登录凭证（Cookie）由插件自动获取与续期，无需手动抓包填写。"
+    }
+  ],
+  "mcp": {
+    "transport": "stdio",
+    "command": "python3",
+    "args": [
+      "mcp_server.py"
+    ]
+  }
+}

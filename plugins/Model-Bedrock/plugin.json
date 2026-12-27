@@ -1,0 +1,57 @@
+{
+  "name": "Model-Bedrock",
+  "display_name": "AWS Bedrock",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Nous Research",
+  "description": "AWS Bedrock 上的各家模型接入。",
+  "collection": {
+    "id": "provider-accounts",
+    "name": "账号",
+    "order": 10,
+    "i18n": {
+      "zh": "账号",
+      "en": "Accounts",
+      "ja": "アカウント",
+      "zh-Hant": "帳號"
+    }
+  },
+  "aliases": [
+    "bedrock-provider",
+    "provider-bedrock"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-Bedrock/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "AWS Bedrock",
+      "description": "AWS Bedrock 上的各家模型接入。"
+    },
+    "en": {
+      "display_name": "AWS Bedrock",
+      "description": "Multi-vendor models hosted on AWS Bedrock."
+    },
+    "ja": {
+      "display_name": "AWS Bedrock",
+      "description": "AWS Bedrock 上の各種モデル接続。"
+    },
+    "zh-Hant": {
+      "display_name": "AWS Bedrock",
+      "description": "AWS Bedrock 上的各家模型接入。"
+    }
+  },
+  "provider": {
+    "slug": "bedrock",
+    "auth": "external_process",
+    "flow": "external",
+    "cli_command": "plobi auth add bedrock",
+    "disconnect_command": null,
+    "docs_url": "https://docs.aws.amazon.com/bedrock/"
+  }
+}

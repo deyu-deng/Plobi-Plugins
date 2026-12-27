@@ -1,0 +1,55 @@
+{
+  "name": "Memory-RetainDB",
+  "display_name": "RetainDB Memory",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "knowledge",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "Plobi",
+  "description": "云端记忆服务，分门别类存取并混合检索。",
+  "collection": {
+    "id": "memory",
+    "name": "记忆后端",
+    "order": 10,
+    "i18n": {
+      "zh": "记忆后端",
+      "en": "Memory Backends",
+      "ja": "メモリバックエンド",
+      "zh-Hant": "記憶後端"
+    }
+  },
+  "aliases": [
+    "memory-retaindb",
+    "retaindb"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Memory-RetainDB/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "RetainDB Memory",
+      "description": "云端记忆服务，分门别类存取并混合检索。"
+    },
+    "en": {
+      "display_name": "RetainDB Memory",
+      "description": "云端记忆服务，分门别类存取并混合检索。"
+    },
+    "ja": {
+      "display_name": "RetainDB メモリ",
+      "description": "云端记忆服务，分门别类存取并混合检索。"
+    },
+    "zh-Hant": {
+      "display_name": "RetainDB 記憶",
+      "description": "云端记忆服务，分门别类存取并混合检索。"
+    }
+  },
+  "requires_env": [
+    "RETAINDB_API_KEY"
+  ],
+  "pip_dependencies": [
+    "requests"
+  ]
+}

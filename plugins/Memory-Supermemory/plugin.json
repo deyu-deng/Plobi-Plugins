@@ -1,0 +1,52 @@
+{
+  "name": "Memory-Supermemory",
+  "display_name": "Supermemory",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "knowledge",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "Plobi",
+  "description": "长期记住你的画像，需要时召回相关片段。",
+  "collection": {
+    "id": "memory",
+    "name": "记忆后端",
+    "order": 10,
+    "i18n": {
+      "zh": "记忆后端",
+      "en": "Memory Backends",
+      "ja": "メモリバックエンド",
+      "zh-Hant": "記憶後端"
+    }
+  },
+  "aliases": [
+    "memory-supermemory",
+    "supermemory"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Memory-Supermemory/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Supermemory",
+      "description": "长期记住你的画像，需要时召回相关片段。"
+    },
+    "en": {
+      "display_name": "Supermemory",
+      "description": "长期记住你的画像，需要时召回相关片段。"
+    },
+    "ja": {
+      "display_name": "Supermemory メモリ",
+      "description": "长期记住你的画像，需要时召回相关片段。"
+    },
+    "zh-Hant": {
+      "display_name": "Supermemory 記憶",
+      "description": "长期记住你的画像，需要时召回相关片段。"
+    }
+  },
+  "pip_dependencies": [
+    "supermemory"
+  ]
+}

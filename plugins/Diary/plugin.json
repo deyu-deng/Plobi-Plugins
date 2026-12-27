@@ -1,0 +1,63 @@
+{
+  "name": "Diary",
+  "display_name": "日记",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "productivity",
+  "runtime": "ui-only",
+  "kind": "ui",
+  "developer": "Plobi",
+  "description": "按天记一页的日记，从侧栏打开。",
+  "aliases": [
+    "diary"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Diary/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "日记",
+      "description": "按天记一页的日记，从侧栏打开。"
+    },
+    "en": {
+      "display_name": "Diary",
+      "description": "Journal writing, one page per day, opened from the sidebar."
+    },
+    "ja": {
+      "display_name": "日記",
+      "description": "1日1ページの日記。サイドバーから開きます。"
+    },
+    "zh-Hant": {
+      "display_name": "日記",
+      "description": "按天記一頁的日記，從側欄開啟。"
+    }
+  },
+  "slots": [
+    {
+      "slot": "sidebar/top/diary",
+      "id": "diary",
+      "position": "sidebar",
+      "region": "top",
+      "kind": "entry-row",
+      "order": 50,
+      "shape": {
+        "icon": true,
+        "label": true
+      },
+      "icon": "edit",
+      "labelKey": "sidebar.nav.diary",
+      "route": "/diary",
+      "opens": "diary",
+      "action": "nav.diary"
+    }
+  ],
+  "toolsets": [
+    {
+      "key": "diary",
+      "label": "日记",
+      "description": "读写日记（`diary_read` / `diary_write` / `diary_list` / `diary_append`）。"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Image-Krea",
+  "display_name": "Krea Images",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "media",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "NousResearch",
+  "description": "用 Krea 生成图片，含多档画质与速度的模型。",
+  "collection": {
+    "id": "media-gen",
+    "name": "图像与视频生成",
+    "order": 30,
+    "i18n": {
+      "zh": "图像与视频生成",
+      "en": "Image & Video Generation",
+      "ja": "画像・動画生成",
+      "zh-Hant": "圖像與影片生成"
+    }
+  },
+  "aliases": [
+    "image-gen-krea",
+    "krea"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Image-Krea/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Krea Images",
+      "description": "用 Krea 生成图片，含多档画质与速度的模型。"
+    },
+    "en": {
+      "display_name": "Krea Images",
+      "description": "用 Krea 生成图片，含多档画质与速度的模型。"
+    },
+    "ja": {
+      "display_name": "Krea 画像生成",
+      "description": "用 Krea 生成图片，含多档画质与速度的模型。"
+    },
+    "zh-Hant": {
+      "display_name": "Krea 生成圖片",
+      "description": "用 Krea 生成图片，含多档画质与速度的模型。"
+    }
+  },
+  "requires_env": [
+    "KREA_API_KEY"
+  ]
+}

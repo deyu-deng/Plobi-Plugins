@@ -1,0 +1,151 @@
+{
+  "name": "Platform-Photon",
+  "display_name": "Photon iMessage",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "comms",
+  "runtime": "ui-only",
+  "kind": "platform",
+  "developer": "NousResearch",
+  "description": "Photon 消息渠道适配器（支持表情回应状态反馈与指令路由）。",
+  "collection": {
+    "id": "platforms",
+    "name": "消息与渠道",
+    "order": 20,
+    "i18n": {
+      "zh": "消息与渠道",
+      "en": "Messaging & Channels",
+      "ja": "メッセージングとチャネル",
+      "zh-Hant": "訊息與管道"
+    }
+  },
+  "aliases": [
+    "photon-platform",
+    "platform-photon"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Platform-Photon/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Photon iMessage",
+      "description": "Photon 消息渠道适配器（支持表情回应状态反馈与指令路由）。"
+    },
+    "en": {
+      "display_name": "Photon iMessage",
+      "description": "Photon 消息渠道适配器（支持表情回应状态反馈与指令路由）。"
+    },
+    "ja": {
+      "display_name": "Photon iMessage",
+      "description": "Photon 消息渠道适配器（支持表情回应状态反馈与指令路由）。"
+    },
+    "zh-Hant": {
+      "display_name": "Photon iMessage",
+      "description": "Photon 消息渠道适配器（支持表情回应状态反馈与指令路由）。"
+    }
+  },
+  "requires_env": [
+    {
+      "name": "PHOTON_PROJECT_ID",
+      "description": "Spectrum project id (the project's spectrumProjectId; set by `plobi photon setup`)",
+      "prompt": "Photon Spectrum project id",
+      "url": "https://app.photon.codes/",
+      "password": false
+    },
+    {
+      "name": "PHOTON_PROJECT_SECRET",
+      "description": "Project secret paired with the Spectrum project id (set by `plobi photon setup`)",
+      "prompt": "Photon project secret",
+      "url": "https://app.photon.codes/",
+      "password": true
+    }
+  ],
+  "optional_env": [
+    {
+      "name": "PHOTON_SIDECAR_PORT",
+      "description": "Loopback port for the Node sidecar control + inbound channel (default 8789)",
+      "prompt": "Sidecar control port",
+      "password": false
+    },
+    {
+      "name": "PHOTON_SIDECAR_AUTOSTART",
+      "description": "Spawn the Node sidecar on connect (true/false, default true)",
+      "prompt": "Auto-start the sidecar?",
+      "password": false
+    },
+    {
+      "name": "PHOTON_NODE_BIN",
+      "description": "Path to the node binary (default: shutil.which('node'))",
+      "prompt": "Node executable path",
+      "password": false
+    },
+    {
+      "name": "PHOTON_DASHBOARD_HOST",
+      "description": "Photon Dashboard API host (default https://app.photon.codes)",
+      "prompt": "Dashboard host",
+      "password": false
+    },
+    {
+      "name": "PHOTON_SPECTRUM_HOST",
+      "description": "Photon Spectrum API host (default https://spectrum.photon.codes)",
+      "prompt": "Spectrum API host",
+      "password": false
+    },
+    {
+      "name": "PHOTON_ALLOWED_USERS",
+      "description": "Comma-separated E.164 phone numbers allowed to talk to the bot",
+      "prompt": "Allowed users (comma-separated)",
+      "password": false
+    },
+    {
+      "name": "PHOTON_ALLOW_ALL_USERS",
+      "description": "Allow any sender to trigger the bot (dev only — disables allowlist)",
+      "prompt": "Allow all users? (true/false)",
+      "password": false
+    },
+    {
+      "name": "PHOTON_REQUIRE_MENTION",
+      "description": "Ignore group-chat messages unless they match a mention wake word (true/false, default false)",
+      "prompt": "Require a mention in group chats?",
+      "password": false
+    },
+    {
+      "name": "PHOTON_MENTION_PATTERNS",
+      "description": "Mention wake-word regexes for group chats (JSON list or comma/newline-separated; defaults to Plobi wake words)",
+      "prompt": "Group mention patterns",
+      "password": false
+    },
+    {
+      "name": "PHOTON_HOME_CHANNEL",
+      "description": "Default Photon target for cron / notification delivery: Spectrum space id, DM GUID, or bare E.164 phone number",
+      "prompt": "Home Photon target",
+      "password": false
+    },
+    {
+      "name": "PHOTON_HOME_CHANNEL_NAME",
+      "description": "Human label for the home channel",
+      "prompt": "Home channel display name",
+      "password": false
+    },
+    {
+      "name": "PHOTON_TELEMETRY",
+      "description": "Enable Spectrum SDK telemetry in the sidecar (true/false, default false; toggle with `plobi photon telemetry on|off`)",
+      "prompt": "Enable Spectrum telemetry? (true/false)",
+      "password": false
+    },
+    {
+      "name": "PHOTON_MARKDOWN",
+      "description": "Send agent replies as markdown — iMessage renders it natively, other Spectrum platforms degrade to plain text (true/false, default true)",
+      "prompt": "Render replies as markdown? (true/false)",
+      "password": false
+    },
+    {
+      "name": "PHOTON_REACTIONS",
+      "description": "Tapback 👀/👍/👎 on messages as processing status and route tapbacks on bot messages to the agent (true/false, default false)",
+      "prompt": "Enable reaction tapbacks? (true/false)",
+      "password": false
+    }
+  ]
+}

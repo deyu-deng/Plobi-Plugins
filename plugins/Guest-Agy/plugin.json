@@ -1,0 +1,155 @@
+{
+  "name": "Guest-Agy",
+  "display_name": "Antigravity",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "acp-guest",
+  "kind": "guest-surface",
+  "developer": "NousResearch",
+  "description": "在客席设置里挂上 Google Antigravity CLI（agy，2026-06-18 起取代个人/Pro/Ultra 版 Gemini CLI），支持 headless stream-json、ACP 与 MCP 投影。",
+  "collection": {
+    "id": "guest-surfaces",
+    "name": "客席终端",
+    "order": 40,
+    "i18n": {
+      "zh": "客席终端",
+      "en": "Guest Surfaces",
+      "ja": "ゲスト端末",
+      "zh-Hant": "客席終端"
+    }
+  },
+  "aliases": [
+    "agy-guest",
+    "guest-agy"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Guest-Agy/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Antigravity",
+      "description": "在客席设置里挂上 Google Antigravity CLI（agy，2026-06-18 起取代个人/Pro/Ultra 版 Gemini CLI），支持 headless stream-json、ACP 与 MCP 投影。"
+    },
+    "en": {
+      "display_name": "Antigravity",
+      "description": "在客席设置里挂上 Google Antigravity CLI（agy，2026-06-18 起取代个人/Pro/Ultra 版 Gemini CLI），支持 headless stream-json、ACP 与 MCP 投影。"
+    },
+    "ja": {
+      "display_name": "Antigravity",
+      "description": "在客席设置里挂上 Google Antigravity CLI（agy，2026-06-18 起取代个人/Pro/Ultra 版 Gemini CLI），支持 headless stream-json、ACP 与 MCP 投影。"
+    },
+    "zh-Hant": {
+      "display_name": "Antigravity",
+      "description": "在客席设置里挂上 Google Antigravity CLI（agy，2026-06-18 起取代个人/Pro/Ultra 版 Gemini CLI），支持 headless stream-json、ACP 与 MCP 投影。"
+    }
+  },
+  "projection": {
+    "skills_dir": "~/.gemini/skills",
+    "skills_strategy": "symlink",
+    "mcp_config_path": "~/.gemini/config/mcp_config.json",
+    "mcp_format": "json",
+    "mcp_root_key": "mcpServers"
+  },
+  "guest": {
+    "id": "agy",
+    "blurb": "Google Antigravity CLI 与桌面 Agent（个人/Pro/Ultra 账号官方主力入口，支持 headless stream-json、ACP、agy mcp 及本地会话索引）。",
+    "binary_name": "agy",
+    "gui_app": "Antigravity",
+    "cli_dirs": [
+      "/Applications/Antigravity.app/Contents/Resources/app/bin"
+    ],
+    "command_env": "PLOBI_OFFLOAD_AGY_COMMAND",
+    "extra_args_env": "PLOBI_OFFLOAD_AGY_EXTRA_ARGS",
+    "install": {
+      "command": "winget install --id Google.AntigravityCLI",
+      "homepage": "https://antigravity.google/docs/cli/headless/",
+      "binary": "agy",
+      "note": "2026-06-18 起取代个人/Pro/Ultra 版 Gemini CLI。Windows 走 winget（Google.AntigravityCLI）；macOS 请按官方文档安装或随 Antigravity.app 提供。",
+      "verified": true
+    },
+    "skip_flag": [
+      "--dangerously-skip-permissions"
+    ],
+    "skip_permissions_env": "PLOBI_OFFLOAD_AGY_SKIP_PERMISSIONS",
+    "argv_template": [
+      "-p",
+      "{task}",
+      "--output-format",
+      "stream-json",
+      "{flags}",
+      "{extra}"
+    ],
+    "login_probe": [
+      "models"
+    ],
+    "login_hints": [
+      "json-expiry:~/.gemini/antigravity-cli/antigravity-oauth-token#token.expiry"
+    ],
+    "acp_registry_id": "antigravity-acp",
+    "acp_args": [
+      "acp"
+    ],
+    "acp_note": "11-16 真跑通了：回「OK」、它问了 1 次授权（我们答了）、用量报上来了（14,645 token）；握手探针 25s 不够（它起得慢）⇒ 探针那一格照实说「探不到」",
+    "legs": [
+      "cli",
+      "acp"
+    ],
+    "prefer_leg": "cli",
+    "resume_argv": [
+      "--conversation",
+      "{session_id}"
+    ],
+    "session": {
+      "vendor": "agy",
+      "shape": "sqlite-rows",
+      "transcript_shape": "jsonl-steps",
+      "order": 5,
+      "db_rule": {
+        "candidates": [
+          "env:AGY_HOME|conversation_summaries.db",
+          "home:.gemini/antigravity-cli|conversation_summaries.db"
+        ]
+      },
+      "transcript_root_rule": {
+        "candidates": [
+          "env:AGY_HOME|brain",
+          "home:.gemini/antigravity-cli|brain"
+        ]
+      },
+      "db_resolver": "agy_db",
+      "transcript_root_resolver": "agy_brain_root",
+      "id_column": "conversation_id",
+      "title_column": "title",
+      "title_fallback_column": "preview",
+      "title_write": "sqlite-column",
+      "project_mode": "json-uri-list",
+      "project_column": "workspace_uris",
+      "updated_mode": "column-local",
+      "updated_column": "last_modified_time",
+      "table": "conversation_summaries",
+      "order_by": "last_modified_time desc",
+      "readable_mode": "db-exists",
+      "missing_reason": "没找到 agy 的会话摘要库",
+      "transcript_glob": "{session_id}/.system_generated/logs/transcript.jsonl",
+      "kind_roles": [
+        [
+          "USER_INPUT",
+          "user"
+        ],
+        [
+          "PLANNER_RESPONSE",
+          "assistant"
+        ]
+      ],
+      "strip_wrapper": "<USER_REQUEST>",
+      "skip_contents": [
+        "None"
+      ]
+    }
+  },
+  "software_id": "agy",
+  "order": 1
+}

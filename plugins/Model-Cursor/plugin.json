@@ -1,0 +1,58 @@
+{
+  "name": "Model-Cursor",
+  "display_name": "Cursor（订阅额度）",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Nous Research",
+  "description": "用本机 Cursor 订阅额度里的模型，额度网关记账。",
+  "collection": {
+    "id": "provider-subscriptions",
+    "name": "额度聚合",
+    "order": 30,
+    "i18n": {
+      "zh": "额度聚合",
+      "en": "Quota Relays",
+      "ja": "クォータ集約",
+      "zh-Hant": "額度聚合"
+    }
+  },
+  "aliases": [
+    "cursor-provider",
+    "provider-cursor"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-Cursor/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Cursor（订阅额度）",
+      "description": "用本机 Cursor 订阅额度里的模型，额度网关记账。"
+    },
+    "en": {
+      "display_name": "Cursor (Subscription)",
+      "description": "Use models from your local Cursor subscription quota via the quota gateway."
+    },
+    "ja": {
+      "display_name": "Cursor（サブスク枠）",
+      "description": "ローカルの Cursor サブスクリプション枠をクォータゲートウェイ経由で利用します。"
+    },
+    "zh-Hant": {
+      "display_name": "Cursor（訂閱額度）",
+      "description": "用本機 Cursor 訂閱額度裡的模型，額度閘道記帳。"
+    }
+  },
+  "provider": {
+    "slug": "cursor",
+    "auth": "external_process",
+    "flow": "external",
+    "cli_command": "plobi auth add cursor",
+    "disconnect_command": null,
+    "docs_url": "https://cursor.com/"
+  },
+  "software_id": "cursor"
+}

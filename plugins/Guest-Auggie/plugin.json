@@ -1,0 +1,75 @@
+{
+  "name": "Guest-Auggie",
+  "display_name": "Auggie CLI",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "acp-guest",
+  "kind": "guest-surface",
+  "developer": "NousResearch",
+  "description": "Augment Code 的软件 agent（Auggie CLI），靠它自家的代码上下文引擎",
+  "collection": {
+    "id": "guest-surfaces",
+    "name": "客席终端",
+    "order": 40,
+    "i18n": {
+      "zh": "客席终端",
+      "en": "Guest Surfaces",
+      "ja": "ゲスト端末",
+      "zh-Hant": "客席終端"
+    }
+  },
+  "aliases": [
+    "auggie-guest",
+    "guest-auggie"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Guest-Auggie/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Auggie CLI",
+      "description": "Augment Code 的软件 agent（Auggie CLI），靠它自家的代码上下文引擎"
+    },
+    "en": {
+      "display_name": "Auggie CLI",
+      "description": "Augment Code 的软件 agent（Auggie CLI），靠它自家的代码上下文引擎"
+    },
+    "ja": {
+      "display_name": "Auggie CLI",
+      "description": "Augment Code 的软件 agent（Auggie CLI），靠它自家的代码上下文引擎"
+    },
+    "zh-Hant": {
+      "display_name": "Auggie CLI",
+      "description": "Augment Code 的软件 agent（Auggie CLI），靠它自家的代码上下文引擎"
+    }
+  },
+  "guest": {
+    "id": "auggie",
+    "binary_name": "auggie",
+    "command_env": "PLOBI_OFFLOAD_AUGGIE_COMMAND",
+    "extra_args_env": "PLOBI_OFFLOAD_AUGGIE_EXTRA_ARGS",
+    "blurb": "Augment Code 的软件 agent（Auggie CLI），靠它自家的代码上下文引擎",
+    "install": {
+      "command": "npm i -g @augmentcode/auggie@0.37.0",
+      "package": "@augmentcode/auggie",
+      "homepage": "https://www.augmentcode.com/",
+      "binary": "auggie",
+      "note": "ACP 官方注册表收录（id「auggie」）；11-15 本机实测：握手通了，但登录/派活被拒——它自己说「要在终端里 auggie login，ACP 里登不了」⇒ 派活腿走 ACP（11-16 接上）",
+      "verified": true
+    },
+    "acp_registry_id": "auggie",
+    "acp_args": [
+      "--acp"
+    ],
+    "acp_note": "11-15 本机实测：握手通了，但登录/派活被拒——它自己说「要在终端里 auggie login，ACP 里登不了」；11-16 它的派活腿接上 ACP（这一族没有一条跑通的命令行腿）",
+    "legs": [
+      "acp"
+    ],
+    "resume_note": "这一家还没有实测过的回跳旗标"
+  },
+  "software_id": "auggie",
+  "order": 22
+}

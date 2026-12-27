@@ -1,0 +1,43 @@
+{
+  "name": "Delegation-Guard",
+  "display_name": "派活限额",
+  "version": "0.1.0",
+  "origin": "system",
+  "category": "core",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "Plobi",
+  "description": "限制同时派出的子代理数量，避免一次跑爆额度。",
+  "aliases": [
+    "delegation-guard"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Delegation-Guard/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "派活限额",
+      "description": "限制同时派出的子代理数量，避免一次跑爆额度。"
+    },
+    "en": {
+      "display_name": "Delegation Limits",
+      "description": "Caps concurrent spawned subagents to prevent quota spikes."
+    },
+    "ja": {
+      "display_name": "委任上限",
+      "description": "同時に起動するサブエージェント数を制限し、クォータ消費の急増を防ぎます。"
+    },
+    "zh-Hant": {
+      "display_name": "派工上限",
+      "description": "限制同時派出的子代理數量，避免一次跑爆額度。"
+    }
+  },
+  "hooks": [
+    "pre_tool_call",
+    "subagent_start",
+    "subagent_stop",
+    "on_session_end"
+  ]
+}

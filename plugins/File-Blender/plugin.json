@@ -1,0 +1,51 @@
+{
+  "name": "File-Blender",
+  "display_name": "Blender 工程",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "workspace",
+  "runtime": "ui-only",
+  "kind": "ui",
+  "developer": "Plobi",
+  "description": "Blender 工程文件（.blend）元信息查看与启动器。",
+  "collection": {
+    "id": "file-handlers",
+    "name": "文件处理器",
+    "order": 26,
+    "i18n": {
+      "zh": "文件处理器",
+      "en": "File Handlers",
+      "ja": "ファイルハンドラー",
+      "zh-Hant": "檔案處理器"
+    }
+  },
+  "aliases": [
+    "file-handler-blender"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/File-Blender/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Blender 工程",
+      "description": "Blender 工程文件（.blend）元信息查看与启动器。"
+    },
+    "en": {
+      "display_name": "Blender Project",
+      "description": "Metadata viewer and launcher for Blender project files (.blend)."
+    },
+    "ja": {
+      "display_name": "Blender プロジェクト",
+      "description": "Blender プロジェクトファイル（.blend）のメタデータ表示・ランチャー。"
+    },
+    "zh-Hant": {
+      "display_name": "Blender 專案",
+      "description": "Blender 專案檔案（.blend）中繼資料檢視與啟動器。"
+    }
+  },
+  "extensions": [
+    ".blend"
+  ]
+}

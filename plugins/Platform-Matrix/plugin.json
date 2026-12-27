@@ -1,0 +1,95 @@
+{
+  "name": "Platform-Matrix",
+  "display_name": "Matrix",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "comms",
+  "runtime": "ui-only",
+  "kind": "platform",
+  "developer": "NousResearch",
+  "description": "Matrix 消息渠道适配器（支持默认主页房间与通知投递）。",
+  "collection": {
+    "id": "platforms",
+    "name": "消息与渠道",
+    "order": 20,
+    "i18n": {
+      "zh": "消息与渠道",
+      "en": "Messaging & Channels",
+      "ja": "メッセージングとチャネル",
+      "zh-Hant": "訊息與管道"
+    }
+  },
+  "aliases": [
+    "matrix-platform",
+    "platform-matrix"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Platform-Matrix/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Matrix",
+      "description": "Matrix 消息渠道适配器（支持默认主页房间与通知投递）。"
+    },
+    "en": {
+      "display_name": "Matrix",
+      "description": "Matrix 消息渠道适配器（支持默认主页房间与通知投递）。"
+    },
+    "ja": {
+      "display_name": "Matrix",
+      "description": "Matrix 消息渠道适配器（支持默认主页房间与通知投递）。"
+    },
+    "zh-Hant": {
+      "display_name": "Matrix",
+      "description": "Matrix 消息渠道适配器（支持默认主页房间与通知投递）。"
+    }
+  },
+  "requires_env": [
+    {
+      "name": "MATRIX_HOMESERVER",
+      "description": "Matrix homeserver URL (e.g. https://matrix.org)",
+      "prompt": "Matrix homeserver URL",
+      "password": false
+    },
+    {
+      "name": "MATRIX_ACCESS_TOKEN",
+      "description": "Matrix access token (or use MATRIX_PASSWORD for password login)",
+      "prompt": "Matrix access token",
+      "password": true
+    }
+  ],
+  "optional_env": [
+    {
+      "name": "MATRIX_PASSWORD",
+      "description": "Matrix account password (alternative to MATRIX_ACCESS_TOKEN)",
+      "prompt": "Matrix password",
+      "password": true
+    },
+    {
+      "name": "MATRIX_ALLOWED_USERS",
+      "description": "Comma-separated Matrix user IDs allowed to talk to the bot",
+      "prompt": "Allowed users (comma-separated)",
+      "password": false
+    },
+    {
+      "name": "MATRIX_ALLOW_ALL_USERS",
+      "description": "Allow any Matrix user to trigger the bot (dev only)",
+      "prompt": "Allow all users? (true/false)",
+      "password": false
+    },
+    {
+      "name": "MATRIX_HOME_CHANNEL",
+      "description": "Default room ID for cron / notification delivery",
+      "prompt": "Home room ID",
+      "password": false
+    },
+    {
+      "name": "MATRIX_HOME_CHANNEL_NAME",
+      "description": "Display name for the Matrix home room",
+      "prompt": "Home room display name",
+      "password": false
+    }
+  ]
+}

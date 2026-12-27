@@ -1,0 +1,51 @@
+{
+  "name": "Video-Fal",
+  "display_name": "FAL.ai 出视频",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "media",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "NousResearch",
+  "description": "用 FAL.ai 生成视频，含 Veo、可灵等多种模型。",
+  "collection": {
+    "id": "media-gen",
+    "name": "图像与视频生成",
+    "order": 30,
+    "i18n": {
+      "zh": "图像与视频生成",
+      "en": "Image & Video Generation",
+      "ja": "画像・動画生成",
+      "zh-Hant": "圖像與影片生成"
+    }
+  },
+  "aliases": [
+    "video-gen-fal"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Video-Fal/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "FAL.ai 出视频",
+      "description": "用 FAL.ai 生成视频，含 Veo、可灵等多种模型。"
+    },
+    "en": {
+      "display_name": "FAL.ai Video",
+      "description": "用 FAL.ai 生成视频，含 Veo、可灵等多种模型。"
+    },
+    "ja": {
+      "display_name": "FAL.ai 動画生成",
+      "description": "用 FAL.ai 生成视频，含 Veo、可灵等多种模型。"
+    },
+    "zh-Hant": {
+      "display_name": "FAL.ai 生成影片",
+      "description": "用 FAL.ai 生成视频，含 Veo、可灵等多种模型。"
+    }
+  },
+  "requires_env": [
+    "FAL_KEY"
+  ]
+}

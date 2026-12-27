@@ -1,0 +1,73 @@
+{
+  "name": "Guest-Goose",
+  "display_name": "Goose",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "acp-guest",
+  "kind": "guest-surface",
+  "developer": "NousResearch",
+  "description": "本地可扩展的开源工程 agent（goose），在机器上自己跑活",
+  "collection": {
+    "id": "guest-surfaces",
+    "name": "客席终端",
+    "order": 40,
+    "i18n": {
+      "zh": "客席终端",
+      "en": "Guest Surfaces",
+      "ja": "ゲスト端末",
+      "zh-Hant": "客席終端"
+    }
+  },
+  "aliases": [
+    "goose-guest",
+    "guest-goose"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Guest-Goose/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Goose",
+      "description": "本地可扩展的开源工程 agent（goose），在机器上自己跑活"
+    },
+    "en": {
+      "display_name": "Goose",
+      "description": "本地可扩展的开源工程 agent（goose），在机器上自己跑活"
+    },
+    "ja": {
+      "display_name": "Goose",
+      "description": "本地可扩展的开源工程 agent（goose），在机器上自己跑活"
+    },
+    "zh-Hant": {
+      "display_name": "Goose",
+      "description": "本地可扩展的开源工程 agent（goose），在机器上自己跑活"
+    }
+  },
+  "guest": {
+    "id": "goose",
+    "binary_name": "goose",
+    "command_env": "PLOBI_OFFLOAD_GOOSE_COMMAND",
+    "extra_args_env": "PLOBI_OFFLOAD_GOOSE_EXTRA_ARGS",
+    "blurb": "本地可扩展的开源工程 agent（goose），在机器上自己跑活",
+    "install": {
+      "homepage": "https://block.github.io/goose",
+      "binary": "goose",
+      "note": "ACP 官方注册表收录（id「goose」）；官方分发是二进制压缩包，按官网装。派活腿走 ACP（入口 goose acp，照官方注册表写的，未实测）",
+      "verified": true
+    },
+    "acp_registry_id": "goose",
+    "acp_args": [
+      "acp"
+    ],
+    "acp_note": "官方 ACP 注册表收录（id「goose」）；入口 goose acp（照注册表写的，本机没装 ⇒ 未实测）",
+    "legs": [
+      "acp"
+    ],
+    "resume_note": "这一家还没有实测过的回跳旗标"
+  },
+  "software_id": "goose",
+  "order": 18
+}

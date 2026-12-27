@@ -1,0 +1,88 @@
+{
+  "name": "Guest-Claude",
+  "display_name": "Claude Code",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "acp-guest",
+  "kind": "guest-surface",
+  "developer": "NousResearch",
+  "description": "Anthropic 的 Claude 编码 agent，这一行是它的 ACP 包装",
+  "collection": {
+    "id": "guest-surfaces",
+    "name": "客席终端",
+    "order": 40,
+    "i18n": {
+      "zh": "客席终端",
+      "en": "Guest Surfaces",
+      "ja": "ゲスト端末",
+      "zh-Hant": "客席終端"
+    }
+  },
+  "aliases": [
+    "claude-guest",
+    "guest-claude"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Guest-Claude/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Claude Code",
+      "description": "Anthropic 的 Claude 编码 agent，这一行是它的 ACP 包装"
+    },
+    "en": {
+      "display_name": "Claude Code",
+      "description": "Anthropic 的 Claude 编码 agent，这一行是它的 ACP 包装"
+    },
+    "ja": {
+      "display_name": "Claude Code",
+      "description": "Anthropic 的 Claude 编码 agent，这一行是它的 ACP 包装"
+    },
+    "zh-Hant": {
+      "display_name": "Claude Code",
+      "description": "Anthropic 的 Claude 编码 agent，这一行是它的 ACP 包装"
+    }
+  },
+  "projection": {
+    "skills_dir": "~/.claude/skills",
+    "skills_strategy": "symlink",
+    "mcp_config_path": "~/.claude/mcp_servers.json",
+    "mcp_format": "json",
+    "mcp_root_key": "mcpServers",
+    "instructions_path": "~/.claude/CLAUDE.md"
+  },
+  "guest": {
+    "id": "claude",
+    "binary_name": "claude",
+    "command_env": "PLOBI_OFFLOAD_CLAUDE_COMMAND",
+    "extra_args_env": "PLOBI_OFFLOAD_CLAUDE_EXTRA_ARGS",
+    "blurb": "Anthropic 的 Claude 编码 agent，这一行是它的 ACP 包装",
+    "install": {
+      "command": "npm i -g @anthropic-ai/claude-code",
+      "package": "@anthropic-ai/claude-code",
+      "homepage": "https://github.com/anthropics/claude-code",
+      "binary": "claude",
+      "verified": true
+    },
+    "skip_flag": [
+      "--dangerously-skip-permissions"
+    ],
+    "skip_permissions_env": "PLOBI_OFFLOAD_CLAUDE_SKIP_PERMISSIONS",
+    "artifact_required": false,
+    "acp_registry_id": "claude-acp",
+    "acp_command": [
+      "claude-agent-acp"
+    ],
+    "acp_note": "官方 ACP 注册表里**有**这一家（id 是 claude-acp；11-14 那次按产品名找漏了）；11-16 真跑：入口起得来（**另一个可执行文件** claude-agent-acp），也开了会话，但它说「Authentication required」⇒ 没登录；11-16 它的派活腿接上 ACP",
+    "legs": [
+      "cli",
+      "acp"
+    ],
+    "resume_note": "这一家还没有实测过的回跳旗标"
+  },
+  "software_id": "claude",
+  "order": 8
+}

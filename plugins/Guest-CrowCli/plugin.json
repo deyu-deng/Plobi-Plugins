@@ -1,0 +1,73 @@
+{
+  "name": "Guest-CrowCli",
+  "display_name": "Crow CLI",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "acp-guest",
+  "kind": "guest-surface",
+  "developer": "NousResearch",
+  "description": "极简的 ACP 原生编码 agent（crow-cli）",
+  "collection": {
+    "id": "guest-surfaces",
+    "name": "客席终端",
+    "order": 40,
+    "i18n": {
+      "zh": "客席终端",
+      "en": "Guest Surfaces",
+      "ja": "ゲスト端末",
+      "zh-Hant": "客席終端"
+    }
+  },
+  "aliases": [
+    "crow-cli-guest",
+    "guest-crow-cli"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Guest-CrowCli/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Crow CLI",
+      "description": "极简的 ACP 原生编码 agent（crow-cli）"
+    },
+    "en": {
+      "display_name": "Crow CLI",
+      "description": "极简的 ACP 原生编码 agent（crow-cli）"
+    },
+    "ja": {
+      "display_name": "Crow CLI",
+      "description": "极简的 ACP 原生编码 agent（crow-cli）"
+    },
+    "zh-Hant": {
+      "display_name": "Crow CLI",
+      "description": "极简的 ACP 原生编码 agent（crow-cli）"
+    }
+  },
+  "guest": {
+    "id": "crow-cli",
+    "binary_name": "crow-cli",
+    "command_env": "PLOBI_OFFLOAD_CROW_CLI_COMMAND",
+    "extra_args_env": "PLOBI_OFFLOAD_CROW_CLI_EXTRA_ARGS",
+    "blurb": "极简的 ACP 原生编码 agent（crow-cli）",
+    "install": {
+      "homepage": "https://crow-ai.dev",
+      "binary": "crow-cli",
+      "note": "ACP 官方注册表收录（id「crow-cli」）；官方分发是二进制压缩包，按官网装。派活腿走 ACP（入口 crow-cli acp，照官方注册表写的，未实测）",
+      "verified": true
+    },
+    "acp_registry_id": "crow-cli",
+    "acp_args": [
+      "acp"
+    ],
+    "acp_note": "官方 ACP 注册表收录（id「crow-cli」）；入口 crow-cli acp（照注册表写的，本机没装 ⇒ 未实测）",
+    "legs": [
+      "acp"
+    ],
+    "resume_note": "这一家还没有实测过的回跳旗标"
+  },
+  "software_id": "crow-cli",
+  "order": 27
+}

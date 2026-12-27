@@ -1,0 +1,71 @@
+{
+  "name": "Model-Novita",
+  "display_name": "Novita AI",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Nous Research",
+  "description": "Novita AI 云上的模型接入。",
+  "collection": {
+    "id": "provider-api-keys",
+    "name": "API 密钥",
+    "order": 20,
+    "i18n": {
+      "zh": "API 密钥",
+      "en": "API Keys",
+      "ja": "API キー",
+      "zh-Hant": "API 金鑰"
+    }
+  },
+  "aliases": [
+    "novita-provider",
+    "provider-novita"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-Novita/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Novita AI",
+      "description": "Novita AI 云上的模型接入。"
+    },
+    "en": {
+      "display_name": "Novita AI",
+      "description": "Novita AI cloud model integration."
+    },
+    "ja": {
+      "display_name": "Novita AI",
+      "description": "Novita AI クラウド接続。"
+    },
+    "zh-Hant": {
+      "display_name": "Novita AI",
+      "description": "Novita AI 雲上的模型接入。"
+    }
+  },
+  "env_vars": [
+    {
+      "key": "NOVITA_API_KEY",
+      "provider": "novita",
+      "provider_label": "NovitaAI",
+      "category": "provider",
+      "description": "Novita AI 云上的模型接入。",
+      "url": "https://novita.ai/settings/key-management",
+      "advanced": false,
+      "is_password": true
+    },
+    {
+      "key": "NOVITA_BASE_URL",
+      "provider": "novita",
+      "provider_label": "NovitaAI",
+      "category": "provider",
+      "description": "Novita AI 云上的模型接入。",
+      "url": "https://novita.ai/settings/key-management",
+      "advanced": true,
+      "is_password": false
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "name": "Source-Zju",
+  "display_name": "学在浙大",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "sources",
+  "runtime": "mcp-stdio",
+  "kind": "backend",
+  "developer": "Plobi",
+  "description": "采集学在浙大的作业与截止时间提醒。",
+  "collection": {
+    "id": "sources",
+    "name": "信源",
+    "order": 10,
+    "i18n": {
+      "zh": "信源",
+      "en": "Sources",
+      "ja": "情報ソース",
+      "zh-Hant": "信源"
+    }
+  },
+  "aliases": [
+    "source-zju",
+    "zju-source"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Source-Zju/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "学在浙大",
+      "description": "采集学在浙大的作业与截止时间提醒。"
+    },
+    "en": {
+      "display_name": "Learning in ZJU",
+      "description": "采集学在浙大的作业与截止时间提醒。"
+    },
+    "ja": {
+      "display_name": "学在浙大",
+      "description": "采集学在浙大的作业与截止时间提醒。"
+    },
+    "zh-Hant": {
+      "display_name": "學在浙大",
+      "description": "采集学在浙大的作业与截止时间提醒。"
+    }
+  },
+  "data_dirs": [
+    "cache"
+  ],
+  "skills": [
+    "skills"
+  ],
+  "toolsets": [
+    {
+      "key": "zju-source",
+      "label": "学在浙大",
+      "description": "Check status and collect Learning in ZJU assignments/deadlines into the unified Plobi source pool.（`zju_status` / `zju_collect`）"
+    }
+  ],
+  "settings_schema": [
+    {
+      "key": "username",
+      "label": "学号",
+      "type": "string",
+      "required": true
+    },
+    {
+      "key": "password",
+      "label": "统一身份认证密码",
+      "type": "password",
+      "description": "登录凭证（Cookie）由插件自动获取与续期，无需手动抓包填写。"
+    }
+  ],
+  "mcp": {
+    "transport": "stdio",
+    "command": "python3",
+    "args": [
+      "mcp_server.py"
+    ]
+  }
+}

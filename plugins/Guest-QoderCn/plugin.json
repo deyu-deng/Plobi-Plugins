@@ -1,0 +1,88 @@
+{
+  "name": "Guest-QoderCn",
+  "display_name": "Qoder 中国版",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "acp-guest",
+  "kind": "guest-surface",
+  "developer": "NousResearch",
+  "description": "在客席设置里挂上 Qoder 中国版，首席可以指挥它里面的会话。",
+  "collection": {
+    "id": "guest-surfaces",
+    "name": "客席终端",
+    "order": 40,
+    "i18n": {
+      "zh": "客席终端",
+      "en": "Guest Surfaces",
+      "ja": "ゲスト端末",
+      "zh-Hant": "客席終端"
+    }
+  },
+  "aliases": [
+    "guest-qoder-cn",
+    "qoder-cn-guest"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Guest-QoderCn/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Qoder 中国版",
+      "description": "在客席设置里挂上 Qoder 中国版，首席可以指挥它里面的会话。"
+    },
+    "en": {
+      "display_name": "Qoder China",
+      "description": "在客席设置里挂上 Qoder 中国版，首席可以指挥它里面的会话。"
+    },
+    "ja": {
+      "display_name": "Qoder 中国版",
+      "description": "在客席设置里挂上 Qoder 中国版，首席可以指挥它里面的会话。"
+    },
+    "zh-Hant": {
+      "display_name": "Qoder 中國版",
+      "description": "在客席设置里挂上 Qoder 中国版，首席可以指挥它里面的会话。"
+    }
+  },
+  "guest": {
+    "id": "qoder-cn",
+    "blurb": "Qoder 中国版：支持读取本地历史会话记录，续聊通道待独立配置。",
+    "binary_name": "qodercn",
+    "gui_app": "Qoder CN",
+    "command_env": "",
+    "extra_args_env": "",
+    "offloadable": false,
+    "install": {
+      "binary": "qodercn",
+      "note": "Qoder 中国版（这台机器上是 qodercn.cmd）；官方安装包没核到 ⇒ 不给一条可能是错的命令"
+    },
+    "session": {
+      "vendor": "qoder-cn",
+      "shape": "jsonl-dir",
+      "transcript_shape": "jsonl-dialogue",
+      "order": 9,
+      "root_rule": {
+        "candidates": [
+          "home:.qoder-cn|projects"
+        ]
+      },
+      "root_resolver": "qoder_cn_root",
+      "title_source": "jsonl-role",
+      "project_mode": "jsonl-workspace",
+      "updated_mode": "state-json",
+      "accept_types": [
+        "user",
+        "assistant"
+      ],
+      "role_from_type": true,
+      "content_path": "message.content",
+      "content_fallback": "content",
+      "ts_field": "timestamp",
+      "transcript_glob": "*/{session_id}.jsonl"
+    }
+  },
+  "software_id": "qoder-cn",
+  "order": 10
+}

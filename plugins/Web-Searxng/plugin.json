@@ -1,0 +1,51 @@
+{
+  "name": "Web-Searxng",
+  "display_name": "SearXNG 搜索",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "sources",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "NousResearch",
+  "description": "自己搭的 SearXNG 搜索，数据不经第三方。",
+  "collection": {
+    "id": "web-search",
+    "name": "联网搜索与抓取",
+    "order": 15,
+    "i18n": {
+      "zh": "联网搜索与抓取",
+      "en": "Web Search & Fetch",
+      "ja": "Web 検索・取得",
+      "zh-Hant": "聯網搜尋與擷取"
+    }
+  },
+  "aliases": [
+    "web-searxng"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Web-Searxng/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "SearXNG 搜索",
+      "description": "自己搭的 SearXNG 搜索，数据不经第三方。"
+    },
+    "en": {
+      "display_name": "SearXNG Search",
+      "description": "自己搭的 SearXNG 搜索，数据不经第三方。"
+    },
+    "ja": {
+      "display_name": "SearXNG 検索",
+      "description": "自己搭的 SearXNG 搜索，数据不经第三方。"
+    },
+    "zh-Hant": {
+      "display_name": "SearXNG 搜尋",
+      "description": "自己搭的 SearXNG 搜索，数据不经第三方。"
+    }
+  },
+  "provides_web_providers": [
+    "searxng"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Google-Meet",
+  "display_name": "Google Meet",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "comms",
+  "runtime": "ui-only",
+  "kind": "standalone",
+  "developer": "NousResearch",
+  "description": "让助手进 Google Meet 开会，实时转写并代你发言。",
+  "aliases": [
+    "google_meet"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Google-Meet/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Google Meet",
+      "description": "让助手进 Google Meet 开会，实时转写并代你发言。"
+    },
+    "en": {
+      "display_name": "Google Meet",
+      "description": "让助手进 Google Meet 开会，实时转写并代你发言。"
+    },
+    "ja": {
+      "display_name": "Google Meet 会議",
+      "description": "让助手进 Google Meet 开会，实时转写并代你发言。"
+    },
+    "zh-Hant": {
+      "display_name": "Google Meet 會議",
+      "description": "让助手进 Google Meet 开会，实时转写并代你发言。"
+    }
+  },
+  "hooks": [
+    "on_session_end"
+  ],
+  "platforms": [
+    "linux",
+    "macos"
+  ],
+  "provides_tools": [
+    "meet_join",
+    "meet_leave",
+    "meet_status",
+    "meet_transcript",
+    "meet_say"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "File-Model3d",
+  "display_name": "3D 模型预览",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "workspace",
+  "runtime": "ui-only",
+  "kind": "ui",
+  "developer": "Plobi",
+  "description": "交互式 3D 模型预览（.glb、.gltf、.obj、.stl、.fbx）。",
+  "collection": {
+    "id": "file-handlers",
+    "name": "文件处理器",
+    "order": 25,
+    "i18n": {
+      "zh": "文件处理器",
+      "en": "File Handlers",
+      "ja": "ファイルハンドラー",
+      "zh-Hant": "檔案處理器"
+    }
+  },
+  "aliases": [
+    "file-handler-model-3d"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/File-Model3d/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "3D 模型预览",
+      "description": "交互式 3D 模型预览（.glb、.gltf、.obj、.stl、.fbx）。"
+    },
+    "en": {
+      "display_name": "3D Model Viewer",
+      "description": "Interactive 3D model preview (.glb, .gltf, .obj, .stl, .fbx)."
+    },
+    "ja": {
+      "display_name": "3D モデルプレビュー",
+      "description": "インタラクティブな 3D モデルプレビュー（.glb、.gltf、.obj、.stl、.fbx）。"
+    },
+    "zh-Hant": {
+      "display_name": "3D 模型預覽",
+      "description": "互動式 3D 模型預覽（.glb、.gltf、.obj、.stl、.fbx）。"
+    }
+  },
+  "extensions": [
+    ".glb",
+    ".gltf",
+    ".obj",
+    ".stl",
+    ".fbx"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "name": "Model-Volcengine",
+  "display_name": "火山方舟",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Plobi",
+  "description": "火山方舟（Volcengine Ark）模型供应商插件。",
+  "collection": {
+    "id": "provider-api-keys",
+    "name": "API 密钥",
+    "order": 20,
+    "i18n": {
+      "zh": "API 密钥",
+      "en": "API Keys",
+      "ja": "API キー",
+      "zh-Hant": "API 金鑰"
+    }
+  },
+  "aliases": [
+    "provider-volcengine",
+    "volcengine-provider"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-Volcengine/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "火山方舟",
+      "description": "火山方舟（Volcengine Ark）模型供应商插件。"
+    },
+    "en": {
+      "display_name": "Volcengine Ark",
+      "description": "Volcengine Ark model provider plugin."
+    },
+    "ja": {
+      "display_name": "Volcengine Ark",
+      "description": "Volcengine Ark プロバイダープラグイン。"
+    },
+    "zh-Hant": {
+      "display_name": "火山方舟",
+      "description": "火山方舟（Volcengine Ark）模型供應商外掛。"
+    }
+  },
+  "env_vars": [
+    {
+      "key": "ARK_API_KEY",
+      "provider": "volcengine",
+      "provider_label": "Volcano Ark",
+      "category": "provider",
+      "description": "API key for Volcano Ark",
+      "url": "https://console.volcengine.com/ark",
+      "advanced": false,
+      "is_password": true
+    },
+    {
+      "key": "ARK_BASE_URL",
+      "provider": "volcengine",
+      "provider_label": "Volcano Ark",
+      "category": "provider",
+      "description": "Optional Volcano Ark API base URL override",
+      "url": "https://console.volcengine.com/ark",
+      "advanced": true,
+      "is_password": false
+    }
+  ]
+}

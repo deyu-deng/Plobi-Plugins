@@ -1,0 +1,103 @@
+{
+  "name": "Source-Imap",
+  "display_name": "自定义 IMAP 邮箱采集",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "sources",
+  "runtime": "mcp-stdio",
+  "kind": "backend",
+  "developer": "Plobi",
+  "description": "通过自定义 IMAP 服务器拉取任意邮箱邮件。",
+  "collection": {
+    "id": "sources",
+    "name": "信源",
+    "order": 10,
+    "i18n": {
+      "zh": "信源",
+      "en": "Sources",
+      "ja": "情報ソース",
+      "zh-Hant": "信源"
+    }
+  },
+  "aliases": [
+    "email_imap-source",
+    "source-email-imap"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Source-Imap/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "自定义 IMAP 邮箱采集",
+      "description": "通过自定义 IMAP 服务器拉取任意邮箱邮件。"
+    },
+    "en": {
+      "display_name": "Custom IMAP Source",
+      "description": "通过自定义 IMAP 服务器拉取任意邮箱邮件。"
+    },
+    "ja": {
+      "display_name": "カスタム IMAP 収集",
+      "description": "通过自定义 IMAP 服务器拉取任意邮箱邮件。"
+    },
+    "zh-Hant": {
+      "display_name": "自訂 IMAP 信箱採集",
+      "description": "通过自定义 IMAP 服务器拉取任意邮箱邮件。"
+    }
+  },
+  "data_dirs": [
+    "cache"
+  ],
+  "skills": [
+    "skills"
+  ],
+  "toolsets": [
+    {
+      "key": "email_imap-source",
+      "label": "IMAP 邮箱",
+      "description": "Check status and collect custom IMAP mailbox messages into the unified Plobi source pool.（`email_imap_status` / `email_imap_collect`）"
+    }
+  ],
+  "settings_schema": [
+    {
+      "key": "host",
+      "label": "IMAP 服务器",
+      "type": "string",
+      "required": true,
+      "description": "IMAP 服务器地址，例如 imap.example.com。"
+    },
+    {
+      "key": "port",
+      "label": "端口",
+      "type": "number",
+      "default": 993,
+      "description": "SSL/TLS IMAP 端口，默认 993。"
+    },
+    {
+      "key": "username",
+      "label": "邮箱账号",
+      "type": "string",
+      "required": true
+    },
+    {
+      "key": "password",
+      "label": "授权码 / 密码",
+      "type": "password",
+      "required": true
+    },
+    {
+      "key": "folder",
+      "label": "监听文件夹",
+      "type": "string",
+      "default": "INBOX"
+    }
+  ],
+  "mcp": {
+    "transport": "stdio",
+    "command": "python3",
+    "args": [
+      "mcp_server.py"
+    ]
+  }
+}

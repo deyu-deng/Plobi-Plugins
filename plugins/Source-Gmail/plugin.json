@@ -1,0 +1,90 @@
+{
+  "name": "Source-Gmail",
+  "display_name": "Gmail 邮箱采集",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "sources",
+  "runtime": "mcp-stdio",
+  "kind": "backend",
+  "developer": "Plobi",
+  "description": "通过 IMAP 协议拉取 Gmail 邮箱邮件。",
+  "collection": {
+    "id": "sources",
+    "name": "信源",
+    "order": 10,
+    "i18n": {
+      "zh": "信源",
+      "en": "Sources",
+      "ja": "情報ソース",
+      "zh-Hant": "信源"
+    }
+  },
+  "aliases": [
+    "email_gmail-source",
+    "source-email-gmail"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Source-Gmail/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Gmail 邮箱采集",
+      "description": "通过 IMAP 协议拉取 Gmail 邮箱邮件。"
+    },
+    "en": {
+      "display_name": "Gmail Source",
+      "description": "通过 IMAP 协议拉取 Gmail 邮箱邮件。"
+    },
+    "ja": {
+      "display_name": "Gmail 収集",
+      "description": "通过 IMAP 协议拉取 Gmail 邮箱邮件。"
+    },
+    "zh-Hant": {
+      "display_name": "Gmail 信箱採集",
+      "description": "通过 IMAP 协议拉取 Gmail 邮箱邮件。"
+    }
+  },
+  "data_dirs": [
+    "cache"
+  ],
+  "skills": [
+    "skills"
+  ],
+  "toolsets": [
+    {
+      "key": "email_gmail-source",
+      "label": "Gmail 邮箱",
+      "description": "Check status and collect Gmail messages via IMAP into the unified Plobi source pool.（`email_gmail_status` / `email_gmail_collect`）"
+    }
+  ],
+  "settings_schema": [
+    {
+      "key": "username",
+      "label": "Gmail 账号",
+      "type": "string",
+      "required": true
+    },
+    {
+      "key": "password",
+      "label": "应用专用密码",
+      "type": "password",
+      "required": true,
+      "description": "Google 账号两步验证下的应用专用密码。"
+    },
+    {
+      "key": "folder",
+      "label": "监听标签",
+      "type": "string",
+      "default": "INBOX"
+    }
+  ],
+  "mcp": {
+    "transport": "stdio",
+    "command": "python3",
+    "args": [
+      "mcp_server.py"
+    ]
+  }
+}

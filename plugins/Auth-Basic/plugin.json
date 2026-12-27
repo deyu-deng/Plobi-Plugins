@@ -1,0 +1,52 @@
+{
+  "name": "Auth-Basic",
+  "display_name": "面板密码登录",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "core",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "NousResearch",
+  "description": "给面板加一道账号密码，只放自己人进来。",
+  "collection": {
+    "id": "dashboard-auth",
+    "name": "面板鉴权",
+    "order": 40,
+    "i18n": {
+      "zh": "面板鉴权",
+      "en": "Dashboard Authentication",
+      "ja": "ダッシュボード認証",
+      "zh-Hant": "面板驗證"
+    }
+  },
+  "aliases": [
+    "auth-basic",
+    "basic"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Auth-Basic/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "面板密码登录",
+      "description": "给面板加一道账号密码，只放自己人进来。"
+    },
+    "en": {
+      "display_name": "Panel Password Sign-in",
+      "description": "给面板加一道账号密码，只放自己人进来。"
+    },
+    "ja": {
+      "display_name": "パネルのパスワードログイン",
+      "description": "给面板加一道账号密码，只放自己人进来。"
+    },
+    "zh-Hant": {
+      "display_name": "面板密碼登入",
+      "description": "给面板加一道账号密码，只放自己人进来。"
+    }
+  },
+  "requires_env": [
+    "PLOBI_DASHBOARD_BASIC_AUTH_USERNAME"
+  ]
+}

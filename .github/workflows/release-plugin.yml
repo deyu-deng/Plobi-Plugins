@@ -135,7 +135,7 @@ jobs:
               continue
             fi
 
-            if [ "$name" = "office" ] && [ -f "$dir/genoffice-build.mjs" ]; then
+            if [ "${name,,}" = "office" ] && [ -f "$dir/genoffice-build.mjs" ]; then
               echo "Building GenOffice engine for office plugin..."
               rm -rf "$dir/.genoffice"
               git clone --depth 1 https://github.com/genspark-ai/genoffice.git "$dir/.genoffice/src"
@@ -188,7 +188,7 @@ jobs:
               "download_url": "$dl_url",
               "sha256": "$sha256",
           }
-          for opt in ("display_name", "developer", "kind", "icon", "collection", "toolsets", "skills"):
+          for opt in ("display_name", "developer", "kind", "origin", "category", "runtime", "icon", "collection", "toolsets", "skills", "i18n", "upstream", "aliases"):
               val = manifest.get(opt)
               if val is not None:
                   entry[opt] = val

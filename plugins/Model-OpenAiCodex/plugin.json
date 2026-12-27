@@ -1,0 +1,57 @@
+{
+  "name": "Model-OpenAiCodex",
+  "display_name": "OpenAI Codex",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Nous Research",
+  "description": "用 ChatGPT 账号登录后调用 OpenAI Codex 模型。",
+  "collection": {
+    "id": "provider-accounts",
+    "name": "账号",
+    "order": 10,
+    "i18n": {
+      "zh": "账号",
+      "en": "Accounts",
+      "ja": "アカウント",
+      "zh-Hant": "帳號"
+    }
+  },
+  "aliases": [
+    "openai-codex-provider",
+    "provider-openai-codex"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-OpenAiCodex/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "OpenAI Codex",
+      "description": "用 ChatGPT 账号登录后调用 OpenAI Codex 模型。"
+    },
+    "en": {
+      "display_name": "OpenAI Codex",
+      "description": "Call OpenAI Codex models using your ChatGPT account sign-in."
+    },
+    "ja": {
+      "display_name": "OpenAI Codex",
+      "description": "ChatGPT アカウントログインで OpenAI Codex モデルを呼び出します。"
+    },
+    "zh-Hant": {
+      "display_name": "OpenAI Codex",
+      "description": "用 ChatGPT 帳號登入後呼叫 OpenAI Codex 模型。"
+    }
+  },
+  "provider": {
+    "slug": "openai-codex",
+    "auth": "oauth_device_code",
+    "flow": "device_code",
+    "cli_command": "plobi auth add openai-codex",
+    "disconnect_command": "plobi auth remove openai-codex",
+    "docs_url": "https://platform.openai.com/docs"
+  }
+}

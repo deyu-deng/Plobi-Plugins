@@ -1,0 +1,50 @@
+{
+  "name": "Hello",
+  "display_name": "示例插件",
+  "version": "0.1.0",
+  "origin": "system",
+  "category": "core",
+  "runtime": "ui-only",
+  "kind": "ui",
+  "developer": "Plobi",
+  "description": "示例插件：往工作区加一枚演示页签，默认不开启。",
+  "aliases": [
+    "hello"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Hello/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "示例插件",
+      "description": "示例插件：往工作区加一枚演示页签，默认不开启。"
+    },
+    "en": {
+      "display_name": "Sample Plugin",
+      "description": "Sample plugin: adds a demo tab to the workspace (disabled by default)."
+    },
+    "ja": {
+      "display_name": "サンプルプラグイン",
+      "description": "サンプルプラグイン：ワークスペースにデモタブを追加します（既定は無効）。"
+    },
+    "zh-Hant": {
+      "display_name": "範例外掛",
+      "description": "範例外掛：往工作區加一枚示範頁籤，預設不開啟。"
+    }
+  },
+  "slots": [
+    {
+      "id": "hello",
+      "slot": "workspace/tabs/hello",
+      "icon": "plug",
+      "label": "你好插件",
+      "order": 70,
+      "view": "plugin:hello"
+    }
+  ],
+  "engines": {
+    "plobi": ">=0.3.0"
+  }
+}

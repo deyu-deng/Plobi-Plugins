@@ -1,0 +1,71 @@
+{
+  "name": "Model-ZaiCn",
+  "display_name": "智谱 GLM（国内）",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Plobi",
+  "description": "智谱 GLM（中国大陆 BigModel 账号）模型接入。",
+  "collection": {
+    "id": "provider-api-keys",
+    "name": "API 密钥",
+    "order": 20,
+    "i18n": {
+      "zh": "API 密钥",
+      "en": "API Keys",
+      "ja": "API キー",
+      "zh-Hant": "API 金鑰"
+    }
+  },
+  "aliases": [
+    "provider-zai-cn",
+    "zai-cn-provider"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-ZaiCn/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "智谱 GLM（国内）",
+      "description": "智谱 GLM（中国大陆 BigModel 账号）模型接入。"
+    },
+    "en": {
+      "display_name": "Zhipu GLM China",
+      "description": "Zhipu GLM (Mainland China BigModel account) model integration."
+    },
+    "ja": {
+      "display_name": "Zhipu GLM 中国",
+      "description": "Zhipu GLM（中国本土 BigModel アカウント）接続。"
+    },
+    "zh-Hant": {
+      "display_name": "智譜 GLM（國內）",
+      "description": "智譜 GLM（中國大陸 BigModel 帳號）模型接入。"
+    }
+  },
+  "env_vars": [
+    {
+      "key": "GLM_CN_API_KEY",
+      "provider": "zai-cn",
+      "provider_label": "Z.AI / GLM (China)",
+      "category": "provider",
+      "description": "智谱 GLM（中国大陆 BigModel 账号）模型接入。",
+      "url": "https://open.bigmodel.cn/",
+      "advanced": false,
+      "is_password": true
+    },
+    {
+      "key": "GLM_CN_BASE_URL",
+      "provider": "zai-cn",
+      "provider_label": "Z.AI / GLM (China)",
+      "category": "provider",
+      "description": "智谱 GLM（中国大陆 BigModel 账号）模型接入。",
+      "url": "https://open.bigmodel.cn/",
+      "advanced": true,
+      "is_password": false
+    }
+  ]
+}

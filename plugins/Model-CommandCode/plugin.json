@@ -1,0 +1,71 @@
+{
+  "name": "Model-CommandCode",
+  "display_name": "CommandCode",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Nous Research",
+  "description": "CommandCode 模型接入。",
+  "collection": {
+    "id": "provider-api-keys",
+    "name": "API 密钥",
+    "order": 20,
+    "i18n": {
+      "zh": "API 密钥",
+      "en": "API Keys",
+      "ja": "API キー",
+      "zh-Hant": "API 金鑰"
+    }
+  },
+  "aliases": [
+    "commandcode-provider",
+    "provider-commandcode"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-CommandCode/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "CommandCode",
+      "description": "CommandCode 模型接入。"
+    },
+    "en": {
+      "display_name": "CommandCode",
+      "description": "CommandCode model integration."
+    },
+    "ja": {
+      "display_name": "CommandCode",
+      "description": "CommandCode モデル接続。"
+    },
+    "zh-Hant": {
+      "display_name": "CommandCode",
+      "description": "CommandCode 模型接入。"
+    }
+  },
+  "env_vars": [
+    {
+      "key": "COMMANDCODE_API_KEY",
+      "provider": "commandcode",
+      "provider_label": "CommandCode",
+      "category": "provider",
+      "description": "CommandCode 模型接入。",
+      "url": "https://commandcode.ai/",
+      "advanced": false,
+      "is_password": true
+    },
+    {
+      "key": "COMMANDCODE_BASE_URL",
+      "provider": "commandcode",
+      "provider_label": "CommandCode",
+      "category": "provider",
+      "description": "CommandCode 模型接入。",
+      "url": "https://commandcode.ai/",
+      "advanced": true,
+      "is_password": false
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Model-QwenAcp",
+  "display_name": "Qwen Code（免费额度）",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Plobi",
+  "description": "借本机 Qwen Code 用它的免费登录额度。",
+  "collection": {
+    "id": "provider-subscriptions",
+    "name": "额度聚合",
+    "order": 30,
+    "i18n": {
+      "zh": "额度聚合",
+      "en": "Quota Relays",
+      "ja": "クォータ集約",
+      "zh-Hant": "額度聚合"
+    }
+  },
+  "aliases": [
+    "provider-qwen-acp",
+    "qwen-acp-provider"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-QwenAcp/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Qwen Code（免费额度）",
+      "description": "借本机 Qwen Code 用它的免费登录额度。"
+    },
+    "en": {
+      "display_name": "Qwen Code (Free Tier)",
+      "description": "Use free sign-in quota through a local Qwen Code process."
+    },
+    "ja": {
+      "display_name": "Qwen Code（無料枠）",
+      "description": "ローカルの Qwen Code の無料ログイン枠を利用します。"
+    },
+    "zh-Hant": {
+      "display_name": "Qwen Code（免費額度）",
+      "description": "借本機 Qwen Code 用它的免費登入額度。"
+    }
+  },
+  "provider": {
+    "slug": "qwen-acp",
+    "auth": "external_process",
+    "flow": "external",
+    "cli_command": "plobi auth add qwen-acp",
+    "disconnect_command": null,
+    "docs_url": "https://github.com/QwenLM/qwen-code"
+  }
+}

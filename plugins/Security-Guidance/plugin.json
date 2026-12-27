@@ -1,0 +1,41 @@
+{
+  "name": "Security-Guidance",
+  "display_name": "写入安全提示",
+  "version": "0.1.0",
+  "origin": "system",
+  "category": "core",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "NousResearch",
+  "description": "写文件时碰上危险写法，会提醒助手及时改掉。",
+  "aliases": [
+    "security-guidance"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Security-Guidance/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "写入安全提示",
+      "description": "写文件时碰上危险写法，会提醒助手及时改掉。"
+    },
+    "en": {
+      "display_name": "Write Safety Hints",
+      "description": "Warns the assistant when writing files with risky patterns so they can be fixed promptly."
+    },
+    "ja": {
+      "display_name": "書き込み安全ヒント",
+      "description": "危険な書き方でファイルを書き込む際に警告し、すぐ修正できるよう案内します。"
+    },
+    "zh-Hant": {
+      "display_name": "寫入安全提示",
+      "description": "寫檔時碰上危險寫法，會提醒助手及時改掉。"
+    }
+  },
+  "hooks": [
+    "transform_tool_result",
+    "pre_tool_call"
+  ]
+}

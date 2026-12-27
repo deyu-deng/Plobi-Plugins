@@ -1,0 +1,80 @@
+{
+  "name": "Model-Marvis",
+  "display_name": "Marvis 额度桥接",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Plobi",
+  "description": "通过社区 Magpie 桥接（MYCF711/magpie-marvis）复用本机 Marvis 额度作为模型来源。注意：该桥接属社区逆向协议，可能触发上游 403 或风控限制，相关风险由用户自行承担。",
+  "collection": {
+    "id": "provider-subscriptions",
+    "name": "额度聚合",
+    "order": 95,
+    "i18n": {
+      "zh": "额度聚合",
+      "en": "Quota Relays",
+      "ja": "クォータ集約",
+      "zh-Hant": "額度聚合"
+    }
+  },
+  "aliases": [
+    "marvis-provider",
+    "provider-marvis"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-Marvis/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Marvis 额度桥接",
+      "description": "通过社区 Magpie 桥接（MYCF711/magpie-marvis）复用本机 Marvis 额度作为模型来源。注意：该桥接属社区逆向协议，可能触发上游 403 或风控限制，相关风险由用户自行承担。"
+    },
+    "en": {
+      "display_name": "Marvis Quota Bridge",
+      "description": "Reuse local Marvis quota via the community Magpie bridge (MYCF711/magpie-marvis). Note: unofficial reverse-engineered bridge; may trigger upstream 403 or rate limits at your own risk."
+    },
+    "ja": {
+      "display_name": "Marvis クォータブリッジ",
+      "description": "コミュニティの Magpie ブリッジ（MYCF711/magpie-marvis）経由でローカルの Marvis 枠を再利用。注意：非公式ブリッジのため 403 や制限のリスクは自己責任となります。"
+    },
+    "zh-Hant": {
+      "display_name": "Marvis 額度橋接",
+      "description": "透過社群 Magpie 橋接（MYCF711/magpie-marvis）重複使用本機 Marvis 額度。注意：該橋接屬社群逆向協議，可能觸發上游 403 或風控限制，風險由使用者自行承擔。"
+    }
+  },
+  "provider": {
+    "slug": "marvis",
+    "auth": "oauth_external",
+    "flow": "external",
+    "cli_command": "plobi auth add marvis",
+    "disconnect_command": "plobi auth remove marvis",
+    "docs_url": ""
+  },
+  "env_vars": [
+    {
+      "key": "MARVIS_BASE_URL",
+      "provider": "marvis",
+      "provider_label": "Marvis（Magpie 桥接）",
+      "category": "provider",
+      "description": "通过社区 Magpie 桥接（MYCF711/magpie-marvis）复用本机 Marvis 额度作为模型来源。注意：该桥接属社区逆向协议，可能触发上游 403 或风控限制，相关风险由用户自行承担。",
+      "url": null,
+      "advanced": true,
+      "is_password": false
+    },
+    {
+      "key": "MARVIS_API_KEY",
+      "provider": "marvis",
+      "provider_label": "Marvis（Magpie 桥接）",
+      "category": "provider",
+      "description": "通过社区 Magpie 桥接（MYCF711/magpie-marvis）复用本机 Marvis 额度作为模型来源。注意：该桥接属社区逆向协议，可能触发上游 403 或风控限制，相关风险由用户自行承担。",
+      "url": null,
+      "advanced": true,
+      "is_password": true
+    }
+  ],
+  "software_id": "marvis"
+}

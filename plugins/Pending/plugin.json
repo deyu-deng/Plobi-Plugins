@@ -1,0 +1,55 @@
+{
+  "name": "Pending",
+  "display_name": "待放行",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "productivity",
+  "runtime": "ui-only",
+  "kind": "ui",
+  "developer": "Plobi",
+  "description": "SuperAgent 调度与裁决台：集中处理委派工单（Ticket）、异常升级（Escalation）、人工裁决与授权规则（Lesson）。",
+  "aliases": [
+    "pending"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Pending/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "待放行",
+      "description": "SuperAgent 调度与裁决台：集中处理委派工单（Ticket）、异常升级（Escalation）、人工裁决与授权规则（Lesson）。"
+    },
+    "en": {
+      "display_name": "Pending Inbox",
+      "description": "SuperAgent dispatch and triage desk: handle delegated tickets, escalations, human approvals, and authorization lessons in one place."
+    },
+    "ja": {
+      "display_name": "承認待ち受信箱",
+      "description": "SuperAgent のディスパッチ・裁定デスク：委任チケット、エスカレーション、人間による承認、権限ルールを一元管理します。"
+    },
+    "zh-Hant": {
+      "display_name": "待放行",
+      "description": "SuperAgent 調度與裁決台：集中處理委派工單（Ticket）、異常升級（Escalation）、人工裁決與授權規則（Lesson）。"
+    }
+  },
+  "slots": [
+    {
+      "id": "pending",
+      "slot": "chat-card/top-right/pending",
+      "position": "chat-card",
+      "region": "top-right",
+      "kind": "entry-row",
+      "order": 20,
+      "shape": {
+        "icon": true,
+        "label": false
+      },
+      "icon": "inbox",
+      "labelKey": "surface.pendingTickets",
+      "view": "pending",
+      "badge": "pending-inbox"
+    }
+  ]
+}

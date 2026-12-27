@@ -1,0 +1,59 @@
+{
+  "name": "Magpie",
+  "display_name": "Magpie 额度聚合",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Plobi",
+  "description": "由 magpie-community 注册表驱动的实时额度中继与多账号网关插件。",
+  "icon": "plug",
+  "collection": {
+    "id": "provider-subscriptions",
+    "name": "额度聚合",
+    "order": 30,
+    "i18n": {
+      "zh": "额度聚合",
+      "en": "Quota Relays",
+      "ja": "クォータ集約",
+      "zh-Hant": "額度聚合"
+    }
+  },
+  "aliases": [
+    "magpie"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Magpie/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Magpie 额度聚合",
+      "description": "由 magpie-community 注册表驱动的实时额度中继与多账号网关插件。"
+    },
+    "en": {
+      "display_name": "Magpie Quota Relay",
+      "description": "Live quota relay and multi-account gateway plugin powered by the magpie-community registry."
+    },
+    "ja": {
+      "display_name": "Magpie クォータ集約",
+      "description": "magpie-community レジストリ駆動のリアルタイムクォータ中継・マルチアカウントゲートウェイプラグイン。"
+    },
+    "zh-Hant": {
+      "display_name": "Magpie 額度聚合",
+      "description": "由 magpie-community 註冊表驅動的即時額度中繼與多帳號閘道外掛。"
+    }
+  },
+  "catalog": {
+    "command": "python3",
+    "args": [
+      "__init__.py",
+      "catalog"
+    ]
+  },
+  "engines": {
+    "plobi": ">=0.3.0"
+  }
+}

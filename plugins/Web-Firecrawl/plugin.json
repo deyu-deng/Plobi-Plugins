@@ -1,0 +1,51 @@
+{
+  "name": "Web-Firecrawl",
+  "display_name": "Firecrawl 搜索",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "sources",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "NousResearch",
+  "description": "Firecrawl 搜索并抓取网页内容，适合批量取正文。",
+  "collection": {
+    "id": "web-search",
+    "name": "联网搜索与抓取",
+    "order": 15,
+    "i18n": {
+      "zh": "联网搜索与抓取",
+      "en": "Web Search & Fetch",
+      "ja": "Web 検索・取得",
+      "zh-Hant": "聯網搜尋與擷取"
+    }
+  },
+  "aliases": [
+    "web-firecrawl"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Web-Firecrawl/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Firecrawl 搜索",
+      "description": "Firecrawl 搜索并抓取网页内容，适合批量取正文。"
+    },
+    "en": {
+      "display_name": "Firecrawl Search",
+      "description": "Firecrawl 搜索并抓取网页内容，适合批量取正文。"
+    },
+    "ja": {
+      "display_name": "Firecrawl 検索",
+      "description": "Firecrawl 搜索并抓取网页内容，适合批量取正文。"
+    },
+    "zh-Hant": {
+      "display_name": "Firecrawl 搜尋",
+      "description": "Firecrawl 搜索并抓取网页内容，适合批量取正文。"
+    }
+  },
+  "provides_web_providers": [
+    "firecrawl"
+  ]
+}

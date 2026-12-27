@@ -1,0 +1,71 @@
+{
+  "name": "Model-OpenAI",
+  "display_name": "OpenAI",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Plobi",
+  "description": "OpenAI GPT 与 o 系列模型供应商插件。",
+  "collection": {
+    "id": "provider-api-keys",
+    "name": "API 密钥",
+    "order": 20,
+    "i18n": {
+      "zh": "API 密钥",
+      "en": "API Keys",
+      "ja": "API キー",
+      "zh-Hant": "API 金鑰"
+    }
+  },
+  "aliases": [
+    "openai-provider",
+    "provider-openai"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-OpenAI/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "OpenAI",
+      "description": "OpenAI GPT 与 o 系列模型供应商插件。"
+    },
+    "en": {
+      "display_name": "OpenAI",
+      "description": "OpenAI GPT and o-series model provider plugin."
+    },
+    "ja": {
+      "display_name": "OpenAI",
+      "description": "OpenAI GPT / o シリーズプロバイダープラグイン。"
+    },
+    "zh-Hant": {
+      "display_name": "OpenAI",
+      "description": "OpenAI GPT 與 o 系列模型供應商外掛。"
+    }
+  },
+  "env_vars": [
+    {
+      "key": "OPENAI_API_KEY",
+      "provider": "openai",
+      "provider_label": "OpenAI",
+      "category": "provider",
+      "description": "API key for OpenAI GPT and o-series models",
+      "url": "https://platform.openai.com/api-keys",
+      "advanced": false,
+      "is_password": true
+    },
+    {
+      "key": "OPENAI_BASE_URL",
+      "provider": "openai",
+      "provider_label": "OpenAI",
+      "category": "provider",
+      "description": "Optional OpenAI-compatible API base URL override",
+      "url": "https://platform.openai.com/docs/api-reference",
+      "advanced": true,
+      "is_password": false
+    }
+  ]
+}

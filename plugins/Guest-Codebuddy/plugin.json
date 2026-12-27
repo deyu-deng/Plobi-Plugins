@@ -1,0 +1,142 @@
+{
+  "name": "Guest-Codebuddy",
+  "display_name": "CodeBuddy",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "agents",
+  "runtime": "acp-guest",
+  "kind": "guest-surface",
+  "developer": "NousResearch",
+  "description": "在客席设置里挂上 CodeBuddy，首席可以指挥它里面的会话。",
+  "collection": {
+    "id": "guest-surfaces",
+    "name": "客席终端",
+    "order": 40,
+    "i18n": {
+      "zh": "客席终端",
+      "en": "Guest Surfaces",
+      "ja": "ゲスト端末",
+      "zh-Hant": "客席終端"
+    }
+  },
+  "aliases": [
+    "codebuddy-guest",
+    "guest-codebuddy"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Guest-Codebuddy/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "CodeBuddy",
+      "description": "在客席设置里挂上 CodeBuddy，首席可以指挥它里面的会话。"
+    },
+    "en": {
+      "display_name": "CodeBuddy",
+      "description": "在客席设置里挂上 CodeBuddy，首席可以指挥它里面的会话。"
+    },
+    "ja": {
+      "display_name": "CodeBuddy",
+      "description": "在客席设置里挂上 CodeBuddy，首席可以指挥它里面的会话。"
+    },
+    "zh-Hant": {
+      "display_name": "CodeBuddy",
+      "description": "在客席设置里挂上 CodeBuddy，首席可以指挥它里面的会话。"
+    }
+  },
+  "projection": {
+    "skills_dir": "~/.codebuddy/skills",
+    "skills_strategy": "symlink"
+  },
+  "guest": {
+    "id": "codebuddy",
+    "blurb": "Tencent CodeBuddy 编码助手：支持 CLI 与 ACP 派活及本地会话读取。",
+    "binary_name": "codebuddy",
+    "command_env": "PLOBI_OFFLOAD_CODEBUDDY_COMMAND",
+    "extra_args_env": "PLOBI_OFFLOAD_CODEBUDDY_EXTRA_ARGS",
+    "install": {
+      "command": "npm i -g @tencent-ai/codebuddy-code",
+      "package": "@tencent-ai/codebuddy-code",
+      "homepage": "https://cnb.cool/codebuddy/codebuddy-code",
+      "binary": "codebuddy",
+      "verified": true
+    },
+    "permission_modes": [
+      "acceptEdits",
+      "bypassPermissions",
+      "default",
+      "plan",
+      "dontAsk",
+      "auto"
+    ],
+    "default_permission_mode": "bypassPermissions",
+    "permission_mode_env": "PLOBI_OFFLOAD_CODEBUDDY_PERMISSION_MODE",
+    "permission_prefix": [
+      "-y"
+    ],
+    "login_probe": [
+      "doctor"
+    ],
+    "login_hints": [
+      "~/.codebuddy/local_storage"
+    ],
+    "acp_registry_id": "codebuddy-code",
+    "acp_args": [
+      "--acp"
+    ],
+    "acp_note": "11-14 现核：给了会话（登录着）",
+    "legs": [
+      "cli",
+      "acp"
+    ],
+    "prefer_leg": "cli",
+    "resume_argv": [
+      "--resume",
+      "{session_id}",
+      "--open"
+    ],
+    "session": {
+      "vendor": "codebuddy",
+      "shape": "jsonl-dir",
+      "transcript_shape": "jsonl-dialogue",
+      "order": 2,
+      "sendable_mode": "capability",
+      "root_rule": {
+        "candidates": [
+          "env:CODEBUDDY_CONFIG_DIR|projects",
+          "home:.codebuddy|projects"
+        ]
+      },
+      "root_resolver": "codebuddy_root",
+      "title_source": "jsonl-role",
+      "title_write": "jsonl-record",
+      "title_record_type": "ai-title",
+      "title_record_field": "aiTitle",
+      "title_strip_wrapper": "user_query",
+      "project_mode": "jsonl-field",
+      "project_field": "cwd",
+      "accept_types": [
+        "message"
+      ],
+      "accept_roles": [
+        "user",
+        "assistant"
+      ],
+      "ts_field": "timestamp",
+      "transcript_glob": "*/{session_id}.jsonl"
+    },
+    "accounts_rule": {
+      "files": [
+        "localappdata:LOCALAPPDATA|CodeBuddyExtension/Data/Public/auth/Tencent-Cloud.coding-copilot.info",
+        "localappdata:LOCALAPPDATA|CodeBuddyExtension/Data/Public/auth/workbuddy-desktop.info",
+        "localappdata:LOCALAPPDATA|CodeBuddyExtension/Data/Public/auth/workbuddy-desktop-ai.info"
+      ],
+      "credential_env": "CODEBUDDY_AUTH_SNAPSHOT_PATH",
+      "credential_kind": "session"
+    }
+  },
+  "software_id": "codebuddy",
+  "order": 0
+}

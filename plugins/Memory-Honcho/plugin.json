@@ -1,0 +1,55 @@
+{
+  "name": "Memory-Honcho",
+  "display_name": "Honcho Memory",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "knowledge",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "Plobi",
+  "description": "跨会话记住你的偏好，越用越懂你。",
+  "collection": {
+    "id": "memory",
+    "name": "记忆后端",
+    "order": 10,
+    "i18n": {
+      "zh": "记忆后端",
+      "en": "Memory Backends",
+      "ja": "メモリバックエンド",
+      "zh-Hant": "記憶後端"
+    }
+  },
+  "aliases": [
+    "honcho",
+    "memory-honcho"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Memory-Honcho/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "Honcho Memory",
+      "description": "跨会话记住你的偏好，越用越懂你。"
+    },
+    "en": {
+      "display_name": "Honcho Memory",
+      "description": "跨会话记住你的偏好，越用越懂你。"
+    },
+    "ja": {
+      "display_name": "Honcho メモリ",
+      "description": "跨会话记住你的偏好，越用越懂你。"
+    },
+    "zh-Hant": {
+      "display_name": "Honcho 記憶",
+      "description": "跨会话记住你的偏好，越用越懂你。"
+    }
+  },
+  "hooks": [
+    "on_session_end"
+  ],
+  "pip_dependencies": [
+    "honcho-ai"
+  ]
+}

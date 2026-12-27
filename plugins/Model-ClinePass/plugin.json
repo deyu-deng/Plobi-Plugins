@@ -1,0 +1,79 @@
+{
+  "name": "Model-ClinePass",
+  "display_name": "ClinePass",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "models",
+  "runtime": "provider",
+  "kind": "model-provider",
+  "developer": "Plobi",
+  "description": "ClinePass 订阅套餐的模型接入。",
+  "collection": {
+    "id": "provider-subscriptions",
+    "name": "额度聚合",
+    "order": 30,
+    "i18n": {
+      "zh": "额度聚合",
+      "en": "Quota Relays",
+      "ja": "クォータ集約",
+      "zh-Hant": "額度聚合"
+    }
+  },
+  "aliases": [
+    "clinepass-provider",
+    "provider-clinepass"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Model-ClinePass/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "ClinePass",
+      "description": "ClinePass 订阅套餐的模型接入。"
+    },
+    "en": {
+      "display_name": "ClinePass",
+      "description": "ClinePass subscription model integration."
+    },
+    "ja": {
+      "display_name": "ClinePass",
+      "description": "ClinePass サブスクリプション接続。"
+    },
+    "zh-Hant": {
+      "display_name": "ClinePass",
+      "description": "ClinePass 訂閱方案的模型接入。"
+    }
+  },
+  "provider": {
+    "slug": "clinepass",
+    "auth": "oauth_external",
+    "flow": "external",
+    "cli_command": "plobi auth add clinepass",
+    "disconnect_command": "plobi auth remove clinepass",
+    "docs_url": "https://cline.bot/"
+  },
+  "env_vars": [
+    {
+      "key": "CLINE_API_KEY",
+      "provider": "clinepass",
+      "provider_label": "ClinePass",
+      "category": "provider",
+      "description": "ClinePass 订阅套餐的模型接入。",
+      "url": "https://cline.bot/",
+      "advanced": false,
+      "is_password": true
+    },
+    {
+      "key": "CLINEPASS_API_KEY",
+      "provider": "clinepass",
+      "provider_label": "ClinePass",
+      "category": "provider",
+      "description": "ClinePass 订阅套餐的模型接入。",
+      "url": "https://cline.bot/",
+      "advanced": true,
+      "is_password": true
+    }
+  ]
+}

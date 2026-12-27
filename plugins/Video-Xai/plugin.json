@@ -1,0 +1,51 @@
+{
+  "name": "Video-Xai",
+  "display_name": "xAI 出视频",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "media",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "NousResearch",
+  "description": "用 xAI 生成视频，支持文生与图生视频。",
+  "collection": {
+    "id": "media-gen",
+    "name": "图像与视频生成",
+    "order": 30,
+    "i18n": {
+      "zh": "图像与视频生成",
+      "en": "Image & Video Generation",
+      "ja": "画像・動画生成",
+      "zh-Hant": "圖像與影片生成"
+    }
+  },
+  "aliases": [
+    "video-gen-xai"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Video-Xai/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "xAI 出视频",
+      "description": "用 xAI 生成视频，支持文生与图生视频。"
+    },
+    "en": {
+      "display_name": "xAI Video",
+      "description": "用 xAI 生成视频，支持文生与图生视频。"
+    },
+    "ja": {
+      "display_name": "xAI 動画生成",
+      "description": "用 xAI 生成视频，支持文生与图生视频。"
+    },
+    "zh-Hant": {
+      "display_name": "xAI 生成影片",
+      "description": "用 xAI 生成视频，支持文生与图生视频。"
+    }
+  },
+  "requires_env": [
+    "XAI_API_KEY"
+  ]
+}

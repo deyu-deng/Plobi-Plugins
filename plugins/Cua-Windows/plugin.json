@@ -1,0 +1,49 @@
+{
+  "name": "Cua-Windows",
+  "display_name": "桌面操控（Windows）",
+  "version": "0.1.0",
+  "origin": "official",
+  "category": "core",
+  "runtime": "ui-only",
+  "kind": "backend",
+  "developer": "Plobi",
+  "description": "Windows 平台 Computer-Use 桌面控制官方插件（支持 CDP WebSocket、pywinauto UI Automation 与 PowerShell UIA / SendKeys 多通道）。",
+  "aliases": [
+    "cua-driver-windows"
+  ],
+  "upstream": {
+    "repo": "deyu-deng/Plobi-Plugins",
+    "branch": "main",
+    "manifest_path": "plugins/Cua-Windows/plugin.json"
+  },
+  "i18n": {
+    "zh": {
+      "display_name": "桌面操控（Windows）",
+      "description": "Windows 平台 Computer-Use 桌面控制官方插件（支持 CDP WebSocket、pywinauto UI Automation 与 PowerShell UIA / SendKeys 多通道）。"
+    },
+    "en": {
+      "display_name": "Computer Use (Windows)",
+      "description": "Official Windows Computer-Use desktop control plugin (supports CDP WebSocket, pywinauto UI Automation, and PowerShell UIA / SendKeys)."
+    },
+    "ja": {
+      "display_name": "デスクトップ操作（Windows）",
+      "description": "Windows 向け公式 Computer-Use プラグイン（CDP WebSocket、pywinauto UI Automation、PowerShell UIA / SendKeys 対応）。"
+    },
+    "zh-Hant": {
+      "display_name": "桌面操控（Windows）",
+      "description": "Windows 平台 Computer-Use 桌面控制官方外掛（支援 CDP WebSocket、pywinauto UI Automation 與 PowerShell UIA / SendKeys 多通道）。"
+    }
+  },
+  "platform": "win32",
+  "toolsets": [
+    {
+      "key": "computer_use_windows",
+      "label": "Windows 桌面控制",
+      "description": "基于 UI Automation / pywinauto / CDP 的 Windows 桌面操作工具。"
+    }
+  ],
+  "skills": [
+    "skills"
+  ],
+  "binary": "bin/cua-driver-windows"
+}
