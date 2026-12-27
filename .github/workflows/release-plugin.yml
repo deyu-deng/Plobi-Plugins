@@ -1,4 +1,4 @@
-name: Release Single Plugin
+name: Release Plugins
 
 on:
   workflow_dispatch:
@@ -7,6 +7,11 @@ on:
         description: 'Plugin directory name under plugins/ (e.g. office), or "all" to rebuild full index'
         required: false
         default: 'all'
+        type: string
+      release_tag:
+        description: 'Batch release tag (defaults to plugins-YYYY.MM.DD in UTC)'
+        required: false
+        default: ''
         type: string
   push:
     branches:
@@ -42,6 +47,7 @@ jobs:
           set -euo pipefail
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             INPUT="${{ github.event.inputs.plugin }}"
+            TAG_INPUT="${{ github.event.inputs.release_tag }}"
             if [ -z "$INPUT" ] || [ "$INPUT" = "all" ]; then
               ALL=$(find plugins -mindepth 1 -maxdepth 1 -type d ! -name '__pycache__' ! -name '.*' -exec basename {} \; | sort | tr '\n' ' ')
               echo "plugins=$ALL" >> "$GITHUB_OUTPUT"
@@ -50,18 +56,35 @@ jobs:
               echo "plugins=$INPUT" >> "$GITHUB_OUTPUT"
               echo "is_full=false" >> "$GITHUB_OUTPUT"
             fi
+            if [ -n "$TAG_INPUT" ]; then
+              BATCH_TAG="$TAG_INPUT"
+            else
+              BATCH_TAG="plugins-$(date -u +%Y.%m.%d)"
+            fi
           else
             CHANGED=$(git diff --name-only HEAD~1 HEAD -- plugins/ | awk -F/ 'NF>=2 {print $2}' | sort -u | tr '\n' ' ')
             echo "plugins=$CHANGED" >> "$GITHUB_OUTPUT"
             echo "is_full=false" >> "$GITHUB_OUTPUT"
+            BATCH_TAG="plugins-$(date -u +%Y.%m.%d)"
           fi
+          echo "batch_tag=$BATCH_TAG" >> "$GITHUB_OUTPUT"
+          echo "Resolved batch_tag=$BATCH_TAG"
 
-      - name: Package and publish each plugin
+      - name: Package and publish plugins
+        id: publish
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
+          PLUGINS="${{ steps.detect.outputs.plugins }}"
+          BATCH_TAG="${{ steps.detect.outputs.batch_tag }}"
+          if [ -z "${PLUGINS// /}" ]; then
+            echo "No plugin changes detected; skipping packaging and release."
+            echo "published_count=0" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
           retry_gh() {
             local attempt=1
             local max_attempts=5
@@ -83,6 +106,9 @@ jobs:
 
           mkdir -p dist
           INDEX_FILE="dist/plugins-index.json"
+          PUBLISHED_FILE="dist/published.txt"
+          : > "$PUBLISHED_FILE"
+
           if [ "${{ steps.detect.outputs.is_full }}" = "true" ]; then
             echo "Full rebuild: initializing fresh plugins-index.json"
             echo "{\"version\":1,\"repository\":\"${{ github.repository }}\",\"plugins\":[]}" > "$INDEX_FILE"
@@ -94,7 +120,8 @@ jobs:
             echo "{\"version\":1,\"repository\":\"${{ github.repository }}\",\"plugins\":[]}" > "$INDEX_FILE"
           fi
 
-          for name in ${{ steps.detect.outputs.plugins }}; do
+          ARCHIVES=()
+          for name in $PLUGINS; do
             dir="plugins/$name"
             manifest=""
             for cand in "$dir/plugin.json" "$dir/manifest.json"; do
@@ -133,21 +160,15 @@ jobs:
 
             version=$(python3 -c "import json; d=json.load(open('$manifest')); print(d.get('version','0.0.0'))")
             archive="dist/${name}-${version}.tar.gz"
-            tag="plugin-${name}-v${version}"
 
             tar --exclude='.git' --exclude='__pycache__' \
               --exclude="$name/node_modules" \
               -czf "$archive" -C plugins "$name"
             sha256=$(sha256sum "$archive" | awk '{print $1}')
-            dl_url="https://github.com/${{ github.repository }}/releases/download/${tag}/${name}-${version}.tar.gz"
+            dl_url="https://github.com/${{ github.repository }}/releases/download/${BATCH_TAG}/${name}-${version}.tar.gz"
 
-            if gh release view "$tag" >/dev/null 2>&1; then
-              retry_gh gh release upload "$tag" "$archive" --clobber
-            else
-              retry_gh gh release create "$tag" "$archive" \
-                --title "${name} v${version}" \
-                --notes "Single-plugin release for \`${name}\` (v${version}). SHA-256: \`${sha256}\`"
-            fi
+            ARCHIVES+=("$archive")
+            echo "${name}@${version}" >> "$PUBLISHED_FILE"
 
             python3 - <<PY
           import json
@@ -178,20 +199,86 @@ jobs:
           with open(path, "w", encoding="utf-8") as f:
               json.dump(data, f, ensure_ascii=False, indent=2)
           PY
-            sleep 0.5
+          done
+
+          PUBLISHED_COUNT="${#ARCHIVES[@]}"
+          echo "published_count=$PUBLISHED_COUNT" >> "$GITHUB_OUTPUT"
+          if [ "$PUBLISHED_COUNT" -eq 0 ]; then
+            echo "No plugins packaged; skipping release upload."
+            exit 0
+          fi
+
+          # Generate release notes summary
+          NOTES_FILE="dist/release-notes.md"
+          {
+            echo "## Plobi Plugins \`${BATCH_TAG}\`"
+            echo ""
+            echo "Batch release containing **${PUBLISHED_COUNT}** plugin package(s) and updated \`plugins-index.json\`."
+            echo ""
+            if [ "${{ steps.detect.outputs.is_full }}" = "true" ] || [ "$PUBLISHED_COUNT" -gt 50 ]; then
+              echo "Full index rebuild — see \`plugins-index.json\` for the complete list, versions, and SHA-256 checksums."
+              echo ""
+              echo "Sample packages:"
+              head -n 50 "$PUBLISHED_FILE" | sed 's/^/- `/' | sed 's/$/`/'
+              if [ "$PUBLISHED_COUNT" -gt 50 ]; then
+                echo "- ... and $((PUBLISHED_COUNT - 50)) more"
+              fi
+            else
+              echo "Updated packages:"
+              sed 's/^/- `/' "$PUBLISHED_FILE" | sed 's/$/`/'
+            fi
+          } > "$NOTES_FILE"
+
+          if ! gh release view "$BATCH_TAG" >/dev/null 2>&1; then
+            retry_gh gh release create "$BATCH_TAG" \
+              --title "Plobi Plugins ${BATCH_TAG#plugins-}" \
+              --notes-file "$NOTES_FILE"
+          fi
+
+          ALL_ASSETS=("${ARCHIVES[@]}" "$INDEX_FILE")
+          TOTAL="${#ALL_ASSETS[@]}"
+          CHUNK_SIZE=20
+          echo "Uploading $TOTAL assets to release $BATCH_TAG in chunks of $CHUNK_SIZE..."
+          for ((i = 0; i < TOTAL; i += CHUNK_SIZE)); do
+            chunk=("${ALL_ASSETS[@]:i:CHUNK_SIZE}")
+            echo "Uploading chunk $((i / CHUNK_SIZE + 1)) (${#chunk[@]} files)..."
+            retry_gh gh release upload "$BATCH_TAG" "${chunk[@]}" --clobber
+            if [ $((i + CHUNK_SIZE)) -lt "$TOTAL" ]; then
+              sleep 1
+            fi
           done
 
       - name: Publish updated plugins-index.json release asset
+        if: steps.publish.outputs.published_count != '0'
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
+          retry_gh() {
+            local attempt=1
+            local max_attempts=5
+            local delay=5
+            while true; do
+              if "$@"; then
+                return 0
+              fi
+              if [ "$attempt" -ge "$max_attempts" ]; then
+                echo "Command failed after $attempt attempts: $*" >&2
+                return 1
+              fi
+              echo "Attempt $attempt failed, retrying in ${delay}s: $*" >&2
+              sleep "$delay"
+              delay=$((delay * 2))
+              attempt=$((attempt + 1))
+            done
+          }
+
           INDEX_TAG="plugins-index-latest"
           if gh release view "$INDEX_TAG" >/dev/null 2>&1; then
-            gh release upload "$INDEX_TAG" dist/plugins-index.json --clobber
+            retry_gh gh release upload "$INDEX_TAG" dist/plugins-index.json --clobber
           else
-            gh release create "$INDEX_TAG" dist/plugins-index.json \
+            retry_gh gh release create "$INDEX_TAG" dist/plugins-index.json \
               --title "Plobi Plugins Index" \
-              --notes "Latest single-plugin release index for on-demand updates."
+              --notes "Latest plugin release index for on-demand updates."
           fi
