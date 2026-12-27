@@ -29,6 +29,78 @@ const esbuild = require('esbuild')
 
 fs.mkdirSync(outDir, { recursive: true })
 
+function resolveExportTarget(target) {
+  if (typeof target === 'string') return target
+  if (target && typeof target === 'object') {
+    for (const key of ['default', 'import', 'types']) {
+      const resolved = resolveExportTarget(target[key])
+      if (resolved) return resolved
+    }
+  }
+  return null
+}
+
+function resolveGenofficePackage(pkg, subpath) {
+  const pkgDir = path.join(srcRoot, 'packages', pkg)
+  if (!fs.existsSync(pkgDir)) return null
+
+  const exportKey = subpath ? `./${subpath}` : '.'
+  const pkgJsonPath = path.join(pkgDir, 'package.json')
+  if (fs.existsSync(pkgJsonPath)) {
+    const pkgJson = JSON.parse(fs.readFileSync(pkgJsonPath, 'utf8'))
+    const exportsField = pkgJson.exports
+    if (exportsField && typeof exportsField === 'object') {
+      const rawTarget =
+        exportKey in exportsField
+          ? exportsField[exportKey]
+          : !subpath && !Object.keys(exportsField).some((k) => k.startsWith('.'))
+            ? exportsField
+            : null
+      const targetRel = resolveExportTarget(rawTarget)
+      if (targetRel) {
+        const candidate = path.resolve(pkgDir, targetRel)
+        if (fs.existsSync(candidate) && fs.statSync(candidate).isFile()) {
+          return candidate
+        }
+      }
+    }
+  }
+
+  const fallbacks = subpath
+    ? [
+        path.join(pkgDir, 'src', `${subpath}.ts`),
+        path.join(pkgDir, 'src', subpath, 'index.ts'),
+        path.join(pkgDir, `${subpath}.ts`),
+      ]
+    : [
+        path.join(pkgDir, 'src', 'index.ts'),
+        path.join(pkgDir, 'index.ts'),
+      ]
+
+  for (const candidate of fallbacks) {
+    if (fs.existsSync(candidate) && fs.statSync(candidate).isFile()) {
+      return candidate
+    }
+  }
+  return null
+}
+
+const genofficeWorkspacePlugin = {
+  name: 'genoffice-workspace-resolve',
+  setup(build) {
+    build.onResolve({ filter: /^@genoffice\/([^/]+)(?:\/(.+))?$/ }, (args) => {
+      const match = /^@genoffice\/([^/]+)(?:\/(.+))?$/.exec(args.path)
+      if (!match) return null
+      const [, pkg, subpath] = match
+      const resolved = resolveGenofficePackage(pkg, subpath)
+      if (resolved) {
+        return { path: resolved }
+      }
+      return null
+    })
+  },
+}
+
 const start = Date.now()
 await esbuild.build({
   entryPoints: [entryFile],
@@ -41,28 +113,7 @@ await esbuild.build({
   logLevel: 'info',
   // Keep Node built-ins external; everything else (jszip, fast-xml-parser, opentype.js, etc.) bundled in.
   external: ['node:*'],
-  alias: {
-    '@genoffice/pptx-engine/table-grid': path.join(srcRoot, 'packages/pptx-engine/src/table-grid.ts'),
-    '@genoffice/pptx-engine/identity': path.join(srcRoot, 'packages/pptx-engine/src/identity.ts'),
-    '@genoffice/pptx-engine/background-promote': path.join(srcRoot, 'packages/pptx-engine/src/background-promote.ts'),
-    '@genoffice/pptx-engine/chart-subkind': path.join(srcRoot, 'packages/pptx-engine/src/chart-subkind.ts'),
-    '@genoffice/pptx-engine/custgeom': path.join(srcRoot, 'packages/pptx-engine/src/custgeom.ts'),
-    '@genoffice/pptx-engine/chart-workbook': path.join(srcRoot, 'packages/pptx-engine/src/chart-workbook.ts'),
-    '@genoffice/pptx-engine/chartex-build': path.join(srcRoot, 'packages/pptx-engine/src/chartex-build.ts'),
-    '@genoffice/pptx-engine/dgm-hier': path.join(srcRoot, 'packages/pptx-engine/src/dgm-hier.ts'),
-    '@genoffice/pptx-engine/dgm-parts': path.join(srcRoot, 'packages/pptx-engine/src/dgm-parts.ts'),
-    '@genoffice/pptx-engine/model3d': path.join(srcRoot, 'packages/pptx-engine/src/model3d.ts'),
-    '@genoffice/pptx-engine/named-action': path.join(srcRoot, 'packages/pptx-engine/src/named-action.ts'),
-    '@genoffice/pptx-engine/transition-kinds': path.join(srcRoot, 'packages/pptx-engine/src/transition-kinds.ts'),
-    '@genoffice/pptx-engine/anim-presets': path.join(srcRoot, 'packages/pptx-engine/src/anim-presets.ts'),
-    '@genoffice/pptx-engine/anim-behaviors': path.join(srcRoot, 'packages/pptx-engine/src/anim-behaviors.ts'),
-    '@genoffice/pptx-engine': path.join(srcRoot, 'packages/pptx-engine/src/index.ts'),
-    '@genoffice/pptx-render': path.join(srcRoot, 'packages/pptx-render/src/index.ts'),
-    '@genoffice/docx-engine': path.join(srcRoot, 'packages/docx-engine/src/index.ts'),
-    '@genoffice/zip-gate': path.join(srcRoot, 'packages/zip-gate/src/index.ts'),
-    '@genoffice/agent-core/redact-range': path.join(srcRoot, 'packages/agent-core/src/redact-range.ts'),
-    '@genoffice/agent-core': path.join(srcRoot, 'packages/agent-core/src/index.ts'),
-  },
+  plugins: [genofficeWorkspacePlugin],
 })
 
 const stat = fs.statSync(outFile)
